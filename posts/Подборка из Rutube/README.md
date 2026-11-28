@@ -35080,3 +35080,509 @@
     <i class="smaller3">2026-11-22</i>
   </div>
 </div><!--n:Тайны/Лесные службы США тайно охраняют порталы и места обитания Снежного Человека:s:3022982:e:845-->
+<!----><!--2026-11-22 17:33:18-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/provokaciya_nad_kaliningradom_-_litva_poshla_v_otkaz">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/628d708e6c50356ee4a41df2af4454ad/" src="http://pic.rtbcdn.ru/video/2026-11-22/d1/b2/d1b2eef41762b9266335fa075b9b3b69.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/provokaciya_nad_kaliningradom_-_litva_poshla_v_otkaz">Провокация над Калининградом - Литва пошла в отказ!</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-22</i>
+  </div>
+</div><!--n:СВО/Провокация над Калининградом - Литва пошла в отказ:s:3024004:e:740-->
+<!----><!--2026-11-23 10:08:01-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_yanvar_2020_metel_v_ssha_edu_v_samuju_burju_kak_muchajutsya_immigranty_na_rabote_v_ssha">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/25c3cc5c16c0829bf32622d1367b9763/" src="http://pic.rtbcdn.ru/video/2026-11-23/d0/54/d0542ddb91790789ef7ef2ba0d9be980.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_yanvar_2020_metel_v_ssha_edu_v_samuju_burju_kak_muchajutsya_immigranty_na_rabote_v_ssha">Воспоминания (январь 2020): МЕТЕЛЬ в США, еду в самую БУРЮ! КАК мучаются иммигранты на РАБОТЕ В США</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-23</i>
+  </div>
+</div><!--n:Одни из лучших/Воспоминания (январь 2020) МЕТЕЛЬ в США, еду в самую БУРЮ КАК мучаются иммигранты на РАБОТЕ В США:s:3024869:e:941-->
+<!----><!--2026-11-23 10:21:09-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/samsebeskazal_denis_progulka_pod_osennim_dojdem_po_staromu_pensilvanskomu_gorodku_vest-chester">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/c873183d995a17cac3c7c5e333a65dfd/" src="http://pic.rtbcdn.ru/video/2026-11-23/d2/8b/d28bb2560cfd81a6345accc21ce7b309.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/samsebeskazal_denis_progulka_pod_osennim_dojdem_po_staromu_pensilvanskomu_gorodku_vest-chester">Samsebeskazal Denis: прогулка под осенним дождем по старому пенсильванскому городку Вест-Честер</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-23</i>
+  </div>
+</div><!--n:Одни из лучших/Samsebeskazal Denis прогулка под осенним дождем по старому пенсильванскому городку Вест-Честер:s:3026034:e:914-->
+<!----><!--2026-11-23 10:05:01-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/otec_zakopal_11-mesyachnogo_syna_jivem_rebenok_provel_pod_zemlej_sutki">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/4aaf5fcc3af11c7cc65fe410f557caf2/" src="http://pic.rtbcdn.ru/video/2026-11-23/8f/c9/8fc9a67c2d0896123bdfa110ed756942.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/otec_zakopal_11-mesyachnogo_syna_jivem_rebenok_provel_pod_zemlej_sutki">Отец закопал 11-месячного сына живьем. Ребенок провел под землей сутки</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-23</i>
+  </div>
+</div><!--n:Одни из лучших/Отец закопал 11-месячного сына живьем. Ребенок провел под землей сутки:s:3027160:e:833-->
+<!----><!--2026-11-23 19:47:45-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/yadernyj_udar_po_francii_i_chem_budut_shturmovat_aden">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/66f4bfc13415d0aa214f013dc08e8169/" src="http://pic.rtbcdn.ru/video/2026-11-23/7c/7a/7c7a400e12717b5a78e75d0cf53bd3f8.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/yadernyj_udar_po_francii_i_chem_budut_shturmovat_aden">Ядерный удар по Франции и чем будут штурмовать Аден</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-23</i>
+  </div>
+</div><!--n:СВО/Ядерный удар по Франции и чем будут штурмовать Аден:s:3028173:e:743-->
+<!----><!--2026-11-23 19:56:25-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_odessa_i_dnepr_neprigodny_dlya_jizni_rjutte_-_ssha_voevat_ne_budet_23_11_26">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/3ac7a84bd17bb797c986987cbf649d52/" src="http://pic.rtbcdn.ru/video/2026-11-23/b2/dc/b2dcb4ac0d2c1f7d9d2de60d35251263.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_odessa_i_dnepr_neprigodny_dlya_jizni_rjutte_-_ssha_voevat_ne_budet_23_11_26">Украинский фронт - Одесса и Днепр непригодны для жизни. Рютте - США воевать не будет. 23.11.26</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-11-23</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - Одесса и Днепр непригодны для жизни. Рютте - США воевать не будет. 23.11.26:s:3029043:e:891-->
+<!----><!--2026-11-24 09:25:11-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_v_kaliforniju_privez_stulchiki_a_obratno_povezu_unitazy_no_est_njuans">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/3954d2e817be20a6d1dee5a2a35d9482/" src="http://pic.rtbcdn.ru/video/2026-11-24/32/0a/320a4f19c35648994f1be4919a8b0438.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_v_kaliforniju_privez_stulchiki_a_obratno_povezu_unitazy_no_est_njuans">Новое: в Калифорнию привёз стульчики, а обратно повезу УНИТАЗЫ! Но есть нюанс..!!!</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-24</i>
+  </div>
+</div><!--n:Одни из лучших/Новое в Калифорнию привёз стульчики, а обратно повезу УНИТАЗЫ Но есть нюанс..:s:3030128:e:861-->
+<!----><!--2026-11-24 09:21:40-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/kak_nelegal_bez_grinkarty_smog_stat_policejskim_ssha">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/ba69192d8ecefc0318c484201268b05c/" src="http://pic.rtbcdn.ru/video/2026-11-24/77/63/7763ecd6adebee85bd5fcec9d4d35fcc.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/kak_nelegal_bez_grinkarty_smog_stat_policejskim_ssha">Как нелегал без гринкарты смог стать полицейским США?</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-24</i>
+  </div>
+</div><!--n:Одни из лучших/Как нелегал без гринкарты смог стать полицейским США:s:3031182:e:768-->
+<!----><!--2026-11-23 18:45:07-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/vsem_parnyam_p_s_ya_ljublju_tebya_film_2020_to_all_the_boys_p_s_i_still_love_you">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/27a9600644f095dc6f19ff715a4c1315/" src="http://pic.rtbcdn.ru/video/2026-11-23/26/7f/267ff1faa3a7e5e668193e2089f5cb5f.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/vsem_parnyam_p_s_ya_ljublju_tebya_film_2020_to_all_the_boys_p_s_i_still_love_you">Всем парням: P.S. Я люблю тебя (фильм 2020) / To All the Boys: P.S. I Still Love You</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-23</i>
+  </div>
+</div><!--n:Мир кино/Всем парням P.S. Я люблю тебя (фильм 2020) To All the Boys P.S. I Still Love You:s:3032100:e:812-->
+<!----><!--2026-11-23 21:19:08-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/g_i_joe_brosok_kobry_snejk_ajz_film_2021_snake_eyes_g_i_joe_origins">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/8b214deb84d3ac6372d6d1e1c575870d/" src="http://pic.rtbcdn.ru/video/2026-11-23/91/53/915388b3db6a7129d5bbc21b7fec86d3.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/g_i_joe_brosok_kobry_snejk_ajz_film_2021_snake_eyes_g_i_joe_origins">G. I. Joe. Бросок кобры: Снейк Айз (фильм 2021) / Snake Eyes: G.I. Joe Origins</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-23</i>
+  </div>
+</div><!--n:Мир кино/G. I. Joe. Бросок кобры Снейк Айз (фильм 2021) Snake Eyes G.I. Joe Origins:s:3033059:e:779-->
+<!----><!--2026-11-23 19:00:27-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/vsem_parnyam_s_ljubovju_film_2021_to_all_the_boys_always_and_forever">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/bb4cae1b97fc797970b69429370e5e5a/" src="http://pic.rtbcdn.ru/video/2026-11-23/d8/0f/d80f9505f5ae79f4071b5e05952188d9.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/vsem_parnyam_s_ljubovju_film_2021_to_all_the_boys_always_and_forever">Всем парням: С любовью... (фильм 2021) / To All the Boys: Always and Forever</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-23</i>
+  </div>
+</div><!--n:Мир кино/Всем парням С любовью... (фильм 2021) To All the Boys Always and Forever:s:3033978:e:778-->
+<!----><!--2026-11-24 20:32:24-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_kiev_pusteet_tck_vo_lvoe_po_2_dushi_v_den_na_gruppu_poteri_70_mlrd_v_mesyac_24">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/ab1d981f9350fd6cca13cf364e1414dc/" src="http://pic.rtbcdn.ru/video/2026-11-24/80/28/8028569c2632a2c7de82c25de143465d.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_kiev_pusteet_tck_vo_lvoe_po_2_dushi_v_den_na_gruppu_poteri_70_mlrd_v_mesyac_24">Украинский фронт - Киев пустеет. ТЦК во Львое по 2 души в день на группу. Потери 70 млрд в месяц. 24</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-11-24</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - Киев пустеет. ТЦК во Львое по 2 души в день на группу. Потери 70 млрд в месяц. 24:s:3034893:e:907-->
+<!----><!--2026-11-24 19:47:19-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/platforma_minoborony_svod_kak_baza_dlya_ii_v_russkoj_armii">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/2edfc57e44531c77e237e9e69dfd199d/" src="http://pic.rtbcdn.ru/video/2026-11-24/6c/96/6c96839938dc6e26ecd54c3abe0c1955.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/platforma_minoborony_svod_kak_baza_dlya_ii_v_russkoj_armii">Платформа Минобороны «СВОД» как база для ИИ в Русской армии</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-24</i>
+  </div>
+</div><!--n:СВО/Платформа Минобороны СВОД как база для ИИ в Русской армии:s:3036004:e:768-->
+<!----><!--2026-11-25 09:57:52-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_yanvar_2020_odin_den_raboty_v_ssha_dalnobojshchikom_ne_puskajut_na_granice_chto_delat">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/3d2603f54be71ff863e4b29db2ab9a96/" src="http://pic.rtbcdn.ru/video/2026-11-25/7b/8c/7b8c0d6389a08d0be1b99dc9b73b90ef.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_yanvar_2020_odin_den_raboty_v_ssha_dalnobojshchikom_ne_puskajut_na_granice_chto_delat">Воспоминания (январь 2020): ОДИН ДЕНЬ Работы в США дальнобойщиком! Не пускают на границе ЧТО ДЕЛАТЬ?</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-25</i>
+  </div>
+</div><!--n:Одни из лучших/Воспоминания (январь 2020) ОДИН ДЕНЬ Работы в США дальнобойщиком Не пускают на границе ЧТО ДЕЛАТЬ:s:3036910:e:941-->
+<!----><!--2026-11-25 10:06:28-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/kovalev_jizn_kurera_v_ssha_kak_ya_otdyhaju_na_vyhodnyh_v_amerike">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/713cdbc10a9beea12e14dc0c9856f02d/" src="http://pic.rtbcdn.ru/video/2026-11-25/57/0c/570c8b1d648f865ee385c01252d686bf.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/kovalev_jizn_kurera_v_ssha_kak_ya_otdyhaju_na_vyhodnyh_v_amerike">Ковалёв: жизнь курьера в США. Как я отдыхаю на выходных в Америке</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-25</i>
+  </div>
+</div><!--n:Одни из лучших/Ковалёв жизнь курьера в США. Как я отдыхаю на выходных в Америке:s:3038078:e:811-->
+<!----><!--2026-11-25 10:22:53-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/dva_brata_iz_rossii_95_tysyach_tabletok_i_smertelnye_peredozirovki_v_ssha">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/1c3b0def22e8773188f973cb0e83653c/" src="http://pic.rtbcdn.ru/video/2026-11-25/18/c2/18c27e70c9c16863fdaf27448d5ff37e.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/dva_brata_iz_rossii_95_tysyach_tabletok_i_smertelnye_peredozirovki_v_ssha">Два брата из России, 95 тысяч таблеток и смертельные передозировки в США</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-25</i>
+  </div>
+</div><!--n:Одни из лучших/Два брата из России, 95 тысяч таблеток и смертельные передозировки в США:s:3039058:e:842-->
+<!----><!--2026-11-24 17:22:07-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/legenda_o_vox_machina_-_2_sezon_12_seriya_multserial_2022_the_legend_of_vox_machina">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/aef4de3d67f3b07fa651283800762a53/" src="http://pic.rtbcdn.ru/video/2026-11-24/87/c9/87c984b6f7a78a5cf621185a81ded68e.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/legenda_o_vox_machina_-_2_sezon_12_seriya_multserial_2022_the_legend_of_vox_machina">Легенда о Vox Machina - 2 сезон 12 серия (мультсериал 2022) / The Legend of Vox Machina</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-24</i>
+  </div>
+</div><!--n:Мир кино/Легенда о Vox Machina - 2 сезон 12 серия (мультсериал 2022) The Legend of Vox Machina:s:3040083:e:825-->
+<!----><!--2026-11-24 17:20:06-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/legenda_o_vox_machina_-_2_sezon_10_seriya_multserial_2022_the_legend_of_vox_machina">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/2ca7691587ac6432af2debfa017c5345/" src="http://pic.rtbcdn.ru/video/2026-11-24/46/74/46741ee42a7a1f45babad7d17fbef9bb.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/legenda_o_vox_machina_-_2_sezon_10_seriya_multserial_2022_the_legend_of_vox_machina">Легенда о Vox Machina - 2 сезон 10 серия (мультсериал 2022) / The Legend of Vox Machina</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-24</i>
+  </div>
+</div><!--n:Мир кино/Легенда о Vox Machina - 2 сезон 10 серия (мультсериал 2022) The Legend of Vox Machina:s:3041064:e:825-->
+<!----><!--2026-11-24 17:21:08-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/legenda_o_vox_machina_-_2_sezon_11_seriya_multserial_2022_the_legend_of_vox_machina">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/dea214772a2a5c65b5c15ef484a28418/" src="http://pic.rtbcdn.ru/video/2026-11-24/1a/c4/1ac419cc35dc87c9afc274acd0aafeda.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/legenda_o_vox_machina_-_2_sezon_11_seriya_multserial_2022_the_legend_of_vox_machina">Легенда о Vox Machina - 2 сезон 11 серия (мультсериал 2022) / The Legend of Vox Machina</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-24</i>
+  </div>
+</div><!--n:Мир кино/Легенда о Vox Machina - 2 сезон 11 серия (мультсериал 2022) The Legend of Vox Machina:s:3042045:e:825-->
+<!----><!--2026-11-25 17:33:43-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/kak_deputatov_zelenskogo_finansiroval_narkokartel">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/b0709633d2abf76a357f09c9749dddef/" src="http://pic.rtbcdn.ru/video/2026-11-25/54/ba/54ba5b36db96b5593bfb38d1542661b7.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/kak_deputatov_zelenskogo_finansiroval_narkokartel">Как депутатов Зеленского финансировал наркокартель</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-25</i>
+  </div>
+</div><!--n:СВО/Как депутатов Зеленского финансировал наркокартель:s:3043026:e:737-->
+<!----><!--2026-11-25 20:08:56-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_estoniya_na_grani_vojny_s_rossiej_potujnyj_prodoljaet_eskalaciju_25_11_26">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/e20fa4b823cd6b26314142e4450c777b/" src="http://pic.rtbcdn.ru/video/2026-11-25/83/2a/832aa151475c9aad31e1bfa6038efaf9.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_estoniya_na_grani_vojny_s_rossiej_potujnyj_prodoljaet_eskalaciju_25_11_26">Украинский фронт - Эстония на грани войны с Россией. Потужный продолжает эскалацию. 25.11.26</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-11-25</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - Эстония на грани войны с Россией. Потужный продолжает эскалацию. 25.11.26:s:3043892:e:887-->
+<!----><!--2026-11-26 09:22:28-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_55_let_za_plechami_dominikana_zastavila_zadumatsya_o_jizni">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/bc8a7979b816679cfc0253630d237886/" src="http://pic.rtbcdn.ru/video/2026-11-26/ff/6d/ff6d7575d203c360285b68c87075fa00.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_55_let_za_plechami_dominikana_zastavila_zadumatsya_o_jizni">Новое: 55 лет за плечами… Доминикана заставила задуматься о жизни !!!</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-26</i>
+  </div>
+</div><!--n:Одни из лучших/Новое 55 лет за плечами Доминикана заставила задуматься о жизни:s:3044973:e:817-->
+<!----><!--2026-11-26 09:01:21-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/voditel_bolshegruza_smotrel_jutjub_za_rulem_rezultat_-_pogibli_mat_i_dva_syna">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/f7fd1f77edc95aff3a11bbee283ab786/" src="http://pic.rtbcdn.ru/video/2026-11-26/20/f4/20f40beaceaa28491d4ca7cbc89a52cf.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/voditel_bolshegruza_smotrel_jutjub_za_rulem_rezultat_-_pogibli_mat_i_dva_syna">Водитель большегруза смотрел ютюб за рулем? Результат - погибли мать и два сына</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-26</i>
+  </div>
+</div><!--n:Одни из лучших/Водитель большегруза смотрел ютюб за рулем Результат - погибли мать и два сына:s:3045958:e:864-->
+<!----><!--2026-11-26 15:28:07-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/superzlodei_za_dollar">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/afac2533faecc0af70ec95eb411cdcf2/" src="http://pic.rtbcdn.ru/video/2026-11-26/07/72/0772b01bc7685a4745553cfc253bf46b.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/superzlodei_za_dollar">Суперзлодеи за доллар</a></p>
+    <p><i class="smaller2">GreenGrass</i></p>
+    <i class="smaller3">2026-11-26</i>
+  </div>
+</div><!--n:Мир кино/Суперзлодеи за доллар:s:3047018:e:616-->
+<!----><!--2026-11-25 19:00:36-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/shvedskij_diplomat_film_2026_den_svenska_l_nken">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/c6439b97e3b991dc25a29473b213ab1e/" src="http://pic.rtbcdn.ru/video/2026-11-25/c4/8c/c48c8f20c90c2e9a52d511303228c825.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/shvedskij_diplomat_film_2026_den_svenska_l_nken">Шведский дипломат (фильм 2026) / Den svenska länken</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-25</i>
+  </div>
+</div><!--n:Мир кино/Шведский дипломат (фильм 2026) Den svenska l nken:s:3047716:e:710-->
+<!----><!--2026-11-25 18:00:45-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/moment_film_2026_the_moment">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/981551cb0108d61bed73f5f9a54a464d/" src="http://pic.rtbcdn.ru/video/2026-11-25/e2/7d/e27d65b0c58a9ad2a51c2bdc73421e7a.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/moment_film_2026_the_moment">Момент (фильм 2026) / The Moment</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-25</i>
+  </div>
+</div><!--n:Мир кино/Момент (фильм 2026) The Moment:s:3048538:e:640-->
+<!----><!--2026-11-25 21:00:06-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/shary_vverh_film_2026_balls_up">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/01542e276233fd310003a1a57fde2b46/" src="http://pic.rtbcdn.ru/video/2026-11-25/ef/82/ef82bd6b3259312098b27c49d56a2f2c.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/shary_vverh_film_2026_balls_up">Шары вверх (фильм 2026) / Balls Up</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-25</i>
+  </div>
+</div><!--n:Мир кино/Шары вверх (фильм 2026) Balls Up:s:3049261:e:651-->
+<!----><!--2026-11-26 21:04:55-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_pochem_kupili_ukrainu_i_gruziju_sliv_usaid_26_11_26">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/70a0448ca5cb65adf255260666b05c61/" src="http://pic.rtbcdn.ru/video/2026-11-26/a6/b6/a6b6facc7a5bb47947b0e62bb4180381.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_pochem_kupili_ukrainu_i_gruziju_sliv_usaid_26_11_26">Украинский фронт - почем купили Украину и Грузию. Слив USAID. 26.11.26</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-11-26</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - почем купили Украину и Грузию. Слив USAID. 26.11.26:s:3050000:e:796-->
+<!----><!--2026-11-26 18:42:51-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/drony_amfibii_v_russkoj_armii_i_udar_vks_rf_po_sbu">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/9ec3b22f8e3d909f380a205b2aef15ea/" src="http://pic.rtbcdn.ru/video/2026-11-26/5a/f2/5af20564d917780166da1bf304c4c1f9.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/drony_amfibii_v_russkoj_armii_i_udar_vks_rf_po_sbu">Дроны «амфибии» в Русской армии и удар ВКС РФ по СБУ</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-26</i>
+  </div>
+</div><!--n:СВО/Дроны амфибии в Русской армии и удар ВКС РФ по СБУ:s:3050943:e:737-->
+<!----><!--2026-11-27 13:26:10-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/dispetcher_911_slyshal_kak_pyatiletnij_rebenok_umolyal_otca_ne_strelyat">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/6efd630e55abd2d7ac9e7605820c70f8/" src="http://pic.rtbcdn.ru/video/2026-11-27/6f/a7/6fa72556138a6155c884def0ba78a95a.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/dispetcher_911_slyshal_kak_pyatiletnij_rebenok_umolyal_otca_ne_strelyat">Диспетчер 911 слышал, как пятилетний ребенок умолял отца не стрелять</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Одни из лучших/Диспетчер 911 слышал, как пятилетний ребенок умолял отца не стрелять:s:3051803:e:831-->
+<!----><!--2026-11-27 12:05:44-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_fevral_2020_ya_ne_mogu_kupit_dom_v_ssha_pochemu_amerikancy_jivut_v_semnom_jile">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/2e75ad482c019e02849c73bfe4c8f817/" src="http://pic.rtbcdn.ru/video/2026-11-27/b8/cc/b8cc07ab7a786039a0ae1a035b7e2bd9.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_fevral_2020_ya_ne_mogu_kupit_dom_v_ssha_pochemu_amerikancy_jivut_v_semnom_jile">Воспоминания (февраль 2020): Я НЕ МОГУ КУПИТЬ ДОМ В США? Почему американцы живут в СЬЕМНОМ ЖИЛЬЕ?</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Одни из лучших/Воспоминания (февраль 2020) Я НЕ МОГУ КУПИТЬ ДОМ В США Почему американцы живут в СЬЕМНОМ ЖИЛЬЕ:s:3052810:e:920-->
+<!----><!--2026-11-27 00:17:26-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/porochnyj_krug_film_2025_vicious">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/55f9aaf72c848cba06fe7f1f6af83bd0/" src="http://pic.rtbcdn.ru/video/2026-11-26/86/0e/860ed78e76ac6143212833fbabcb0f10.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/porochnyj_krug_film_2025_vicious">Порочный круг (фильм 2025) / Vicious</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Мир кино/Порочный круг (фильм 2025) Vicious:s:3053950:e:660-->
+<!----><!--2026-11-26 18:07:09-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/jestokie_ruki_film_2026_cruel_hands">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/d9626cb55032e3557345224b422279c0/" src="http://pic.rtbcdn.ru/video/2026-11-26/95/0e/950e3b89ed9afe228739929c72341cbb.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/jestokie_ruki_film_2026_cruel_hands">Жестокие руки (фильм 2026) / Cruel Hands</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-26</i>
+  </div>
+</div><!--n:Мир кино/Жестокие руки (фильм 2026) Cruel Hands:s:3054703:e:670-->
+<!----><!--2026-11-26 21:00:17-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/proekt_vedma_film_2025_project_mkhexe">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/9147419e8e6be68bad34ea680e41063e/" src="http://pic.rtbcdn.ru/video/2026-11-26/e1/0b/e10b908809de3c309ec34a7346c6b1b1.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/proekt_vedma_film_2025_project_mkhexe">Проект «Ведьма» (фильм 2025) / Project MKHEXE</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-26</i>
+  </div>
+</div><!--n:Мир кино/Проект Ведьма (фильм 2025) Project MKHEXE:s:3055470:e:681-->
+<!----><!--2026-11-27 15:23:08-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/ssha_raskryli_sekretnye_arhivy_o_snejnom_cheloveke_i_mnogoletnih_rassledovaniyah_ego_sushchestvovaniya">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/05fb450a5a61b80a58bd4fa2801648e1/" src="http://pic.rtbcdn.ru/video/2026-11-27/48/15/4815ece41f12c381978f52e5cd3ee69f.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/ssha_raskryli_sekretnye_arhivy_o_snejnom_cheloveke_i_mnogoletnih_rassledovaniyah_ego_sushchestvovaniya">США раскрыли секретные архивы о Снежном человеке и многолетних расследованиях его существования</a></p>
+    <p><i class="smaller2">Свидетель Windows</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Тайны/США раскрыли секретные архивы о Снежном человеке и многолетних расследованиях его существования:s:3056251:e:927-->
+<!----><!--2026-11-27 11:43:26-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/staraya_basmannaya">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/cd9e4b31a8e8d708f37445fc937d6e4d/" src="http://pic.rtbcdn.ru/video/2026-11-27/8e/6f/8e6ff45c7094f2893062e06a477f3b92.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/staraya_basmannaya">СТАРАЯ БАСМАННАЯ</a></p>
+    <p><i class="smaller2">ДИГГЕР ДАНИИЛ ДАВЫДОВ</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Тайны/СТАРАЯ БАСМАННАЯ:s:3057394:e:625-->
+<!----><!--2026-11-27 15:22:11-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/pentagon_rassekretil_video_diskovidnogo_nlo_proletevshego_pryamo_pered_amerikanskim_avianoscem">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/0d6b9ae89485a9325b77aa2aa43141c2/" src="http://pic.rtbcdn.ru/video/2026-11-27/9b/d3/9bd38deaa4f2074f703b2842bfa970d4.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/pentagon_rassekretil_video_diskovidnogo_nlo_proletevshego_pryamo_pered_amerikanskim_avianoscem">Пентагон рассекретил видео дисковидного НЛО пролетевшего прямо перед американским авианосцем</a></p>
+    <p><i class="smaller2">Свидетель Windows</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Тайны/Пентагон рассекретил видео дисковидного НЛО пролетевшего прямо перед американским авианосцем:s:3058087:e:907-->
+<!----><!--2026-11-27 15:22:40-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/pentagon_rassekretil_zagadochnyj_snimok_gigantskogo_korablya_nlo_zamaskirovannogo_v_nebe">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/83813bdcbdbf4bbad893e25a695d0049/" src="http://pic.rtbcdn.ru/video/2026-11-27/b7/b5/b7b525bb2d5a3cff86a5b64ee4e53675.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/pentagon_rassekretil_zagadochnyj_snimok_gigantskogo_korablya_nlo_zamaskirovannogo_v_nebe">Пентагон рассекретил загадочный снимок гигантского корабля НЛО замаскированного в небе?</a></p>
+    <p><i class="smaller2">Свидетель Windows</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Тайны/Пентагон рассекретил загадочный снимок гигантского корабля НЛО замаскированного в небе:s:3059206:e:884-->
+<!----><!--2026-11-27 20:15:26-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_bjudjet_provalen_25_mlrd_ne_dali_vajdel_-_ukraina_proigrala_17-letnik_na_front">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/a0704b2fdaf23937d4d02d1216559a45/" src="http://pic.rtbcdn.ru/video/2026-11-27/e5/b9/e5b9fa7b5aa06ca907111d4939dc8139.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_bjudjet_provalen_25_mlrd_ne_dali_vajdel_-_ukraina_proigrala_17-letnik_na_front">Украинский фронт - бюджет провален 25 млрд не дали. Вайдель - Украина проиграла. 17-летник на фронт</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - бюджет провален 25 млрд не дали. Вайдель - Украина проиграла. 17-летник на фронт:s:3060290:e:910-->
+<!----><!--2026-11-27 19:25:05-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/koaliciya_epshtejna_prignala_5_brigad_nato_na_granicu_rossii">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/77970eb13ba24cea10009e05856af08b/" src="http://pic.rtbcdn.ru/video/2026-11-27/01/f4/01f42e66c4417748bcdd93484b31c034.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/koaliciya_epshtejna_prignala_5_brigad_nato_na_granicu_rossii">Коалиция Эпштейна пригнала 5 бригад НАТО на границу России</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:СВО/Коалиция Эпштейна пригнала 5 бригад НАТО на границу России:s:3061407:e:770-->
+<!----><!--2026-11-28 07:53:18-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/amerikanskie_boby_ya_poproboval_eto_za_vas">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/c591e07887ac4678016e634d72fd69c5/" src="http://pic.rtbcdn.ru/video/2026-11-28/da/9d/da9de1da43162b4255169e3f38a93458.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/amerikanskie_boby_ya_poproboval_eto_za_vas">АМЕРИКАНСКИЕ БОБЫ, я попробовал это за вас</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-28</i>
+  </div>
+</div><!--n:Одни из лучших/АМЕРИКАНСКИЕ БОБЫ, я попробовал это за вас:s:3062317:e:727-->
+<!----><!--2026-11-28 11:40:43-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_dalnobojshchik_na_vyhodnyh_otdyhat_nekogda_no_vodochku_nikto_ne_otmenyal">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/c8cae1c2c6a3b269b54dad58dfc2de41/" src="http://pic.rtbcdn.ru/video/2026-11-28/93/87/93873d6d1dabe925763b17f9145a186a.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_dalnobojshchik_na_vyhodnyh_otdyhat_nekogda_no_vodochku_nikto_ne_otmenyal">Новое: дальнобойщик на выходных. Отдыхать некогда, но водочку никто не отменял!</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-28</i>
+  </div>
+</div><!--n:Одни из лучших/Новое дальнобойщик на выходных. Отдыхать некогда, но водочку никто не отменял:s:3063174:e:866-->
+<!----><!--2026-11-27 19:00:27-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/priezjij_film_2026_the_incomer">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/86d4cde48cd146ce328313d5e3f78fe9/" src="http://pic.rtbcdn.ru/video/2026-11-27/12/84/12841d800bebb6085ab653486642e67b.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/priezjij_film_2026_the_incomer">Приезжий (фильм 2026) / The Incomer</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Мир кино/Приезжий (фильм 2026) The Incomer:s:3064235:e:651-->
+<!----><!--2026-11-27 20:00:31-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/zamena_film_1996_the_substitute">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/ca709c5bfd92024a5ab8df2a38ea6555/" src="http://pic.rtbcdn.ru/video/2026-11-27/d6/36/d636f09891cb8ea1a40635f923210689.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/zamena_film_1996_the_substitute">Замена (фильм 1996) / The Substitute</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Мир кино/Замена (фильм 1996) The Substitute:s:3064974:e:652-->
+<!----><!--2026-11-27 21:00:15-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/zamena_2_poslednij_urok_film_1998_the_substitute_2_school's_out">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/5ac10ddf625fbd087a103c3afae5782b/" src="http://pic.rtbcdn.ru/video/2026-11-27/be/17/be17017b716656d6f27b158cf985d8f3.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/zamena_2_poslednij_urok_film_1998_the_substitute_2_school's_out">Замена 2: Последний урок (фильм, 1998) / The Substitute 2: School's Out</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Мир кино/Замена 2 Последний урок (фильм, 1998) The Substitute 2 School's Out:s:3065713:e:764-->
+<!----><!--2026-11-28 10:16:54-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/voyadjer-1_zagadochno_zamolchal_na_rasstoyanii_26_mlrd_km_ot_zemli">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/d992c93e020bfa698d16ccae64f6ea42/" src="http://pic.rtbcdn.ru/video/2026-11-27/fb/21/fb2197196b586400dfa2420c25a6ed63.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/voyadjer-1_zagadochno_zamolchal_na_rasstoyanii_26_mlrd_km_ot_zemli">«Вояджер-1» загадочно замолчал на расстоянии 26 млрд км от Земли</a></p>
+    <p><i class="smaller2">Свидетель Windows</i></p>
+    <i class="smaller3">2026-11-28</i>
+  </div>
+</div><!--n:Тайны/Вояджер-1 загадочно замолчал на расстоянии 26 млрд км от Земли:s:3066610:e:791-->

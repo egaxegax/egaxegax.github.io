@@ -79407,3 +79407,1650 @@ Telegram-канал Baza. <p class="titl"><a href="https://moslenta.ru/news/city
   <p class="titl"><a href="https://moslenta.ru/news/city/moskvichei-predupredili-o-gololedice-22-11-2026.htm">Комплекс городского хозяйства Москвы предупредил о гололедице</a></p>
   <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
 </div><!--n:Московская хроника/Комплекс городского хозяйства Москвы предупредил о гололедице:s:15532294:e:879-->
+<!----><!--2026-11-22 14:36:39-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/e5/c5/d1/e5c5d10a03b8304cd65af0a865889ea2.png" /><p>Разбор 10 режимов отказа автономных агентов ИИ (F01–F10), открытый хаос-бенчмарк и линтер научной целостности sci-integrity-guard от EvoNova Labs.</p> <a href="https://habr.com/ru/articles/1110886/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1110886#habracut">Читать анатомию хаос-тестов &rarr;</a></div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1110886/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110886">Почему 24/7 ИИ-агенты ломаются за 4 часа: хаос-бенчмарк F01–F10 и открытый линтер Sci Integrity Guard</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Почему 24 7 ИИ-агенты ломаются за 4 часа хаос-бенчмарк F01 F10 и открытый линтер Sci Integrity Guard:s:15533352:e:1025-->
+<!----><!--2026-11-22 14:10:37-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/8e/f5/43/8ef5438307d6d5aae406c5c81d413d06.jpg" /><p>Вайб-кодинг хорош для прототипов, но кодом, за работу которого в проде кто-то отвечает, нужно <em>владеть</em> — а для этого его, как минимум, <strong>необходимо прочитать и понять</strong>.</p><p>Проблема в том, что читать сгенерированный код заметно тяжелее, чем код коллег. А ещё — его больше. Намного больше. Поэтому я сейчас пробую комбинированный подход из двух частей.</p><p>Первая...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1110878/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110878">Ревью кода от ИИ-агента: что можно не читать и как читать остальное</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Ревью кода от ИИ-агента что можно не читать и как читать остальное:s:15534581:e:1241-->
+<!----><!--2026-11-22 14:59:26-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/8a/4e/db/8a4edbff8858630c45d8bfd884844324.png" /><p>Я безработный кодер. Три месяца откликов: AppSec — отказ, Rust — отказ, даже вайб-кодером не взяли, вайб не тот. Зато площадка между отказами на ИБ-вакансии продала бы мне курс «Специалист по ИБ».</p><p>Пока ИИ-HR отсеивают людей, а школьники с ИИ-агентами выносят базы у компаний с «крутой инфрой», я сел и написал то, чего не было: проверку zero-knowledge доказательств на языке Fe....</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1110892/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110892">ZK-верификаторы на Fe: Groth16, PLONK, halo2 и STARK, которые проверяет компилятор</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/ZK-верификаторы на Fe Groth16, PLONK, halo2 и STARK, которые проверяет компилятор:s:15535991:e:1231-->
+<!----><!--2026-11-22 09:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Felfri FGS-011 — компактный ручной отпариватель, который выходит на рабочую температуру за 28 секунд и подает пар без задержек и капель. Функция вакуумной фиксации ткани позволяет обрабатывать вещи прямо на вешалке, а три режима — вакуум с паром, вакуум и сухое глажение — делают прибор пригодным и для разглаживания, и для очистки одежды от пыли и ворса. Впрочем, результаты практического тестирования оказались скромнее обещаний.</div>
+  <p class="titl"><a href="https://www.ixbt.com/home/felfri-fgs-011-review.html">Обзор вакуумного отпаривателя Felfri FGS-011</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор вакуумного отпаривателя Felfri FGS-011:s:15537393:e:1171-->
+<!----><!--2026-11-22 19:14:17-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/last_of_us_part_2/news/dlya_the_last_of_us_part_ii_remastered_vyshel_besplatnyj_multipleernyj_mod_twelve_weeks_s_boyami_4_na_4_i_14_kartami-1893005#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/u9IiaJmTYLxW9tCbmGxGTA.webp"></a>Для компьютерной версии The Last of Us Part II Remastered состоялся релиз масштабной модификации Twelve Weeks, добавляющей полноценный многопользовательский режим. Примечательно, что ещё в сентябре 2026 года Sony закрыла разработку другого проекта с аналогичной целью...</div>
+  <p class="titl"><a href="https://www.playground.ru/last_of_us_part_2/news/dlya_the_last_of_us_part_ii_remastered_vyshel_besplatnyj_multipleernyj_mod_twelve_weeks_s_boyami_4_na_4_i_14_kartami-1893005#utm_source=rss&utm_medium=referral&utm_campaign=news">Для The Last of Us Part II Remastered вышел бесплатный мультиплеерный мод Twelve Weeks с боями 4 на 4 и 14 картами</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Для The Last of Us Part II Remastered вышел бесплатный мультиплеерный мод Twelve Weeks с боями 4 на 4 и 14 картами:s:15538684:e:1424-->
+<!----><!--2026-11-22 18:54:27-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/fortnite/news/vyshel_trejler_chetvyortoj_nedeli_eventa_treasure_hunters_v_fortnite_komanda_oskara_vysadilas_na_ostrove-1893002#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/xLdWFw7X3iVJPgVE3eVqDw.jpeg"></a>Компания Epic Games представила новый геймплейный трейлер Fortnite, посвящённый четвёртой неделе события Treasure Hunters. На этот раз в центре внимания оказалась команда Оскара, которая прибыла на остров и готова принять участие в охоте за сокровищами.</div>
+  <p class="titl"><a href="https://www.playground.ru/fortnite/news/vyshel_trejler_chetvyortoj_nedeli_eventa_treasure_hunters_v_fortnite_komanda_oskara_vysadilas_na_ostrove-1893002#utm_source=rss&utm_medium=referral&utm_campaign=news">Вышел трейлер четвёртой недели эвента Treasure Hunters в Fortnite - Команда Оскара высадилась на острове</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Вышел трейлер четвёртой недели эвента Treasure Hunters в Fortnite - Команда Оскара высадилась на острове:s:15540335:e:1369-->
+<!----><!--2026-11-22 18:52:25-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/guilty_pleasures/news/guilty_pleasures_otkryta_zapis_na_plejtest-1893001#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/kjJfiViEB41SN1vtU6EFbg.png"></a>Мы уже показывали вам героинь и локации Guilty Pleasures. Теперь готовимся к вашему первому знакомству с игрой и приглашаем подать заявку на участие в плейтесте!</div>
+  <p class="titl"><a href="https://www.playground.ru/guilty_pleasures/news/guilty_pleasures_otkryta_zapis_na_plejtest-1893001#utm_source=rss&utm_medium=referral&utm_campaign=news">Guilty Pleasures - открыта запись на плейтест</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Guilty Pleasures - открыта запись на плейтест:s:15541936:e:1003-->
+<!----><!--2026-11-22 12:30:16-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/184985/"><img src="https://www.povarenok.ru/data/cache/2026nov/22/23/3248771_25464-640x480.jpg"></a>Таково название норвежского рыбного супа из белой рыбы с небольшой добавкой лосося, но делают и без него. Это нежный сливочный суп, где кусочки трески или палтуса отлично сочетаются с овощами. Можно разнообразить суп, добавив другие морепродукты (креветки, мидии) или картофельные клецки.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/184985/">Фискесуппе</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Фискесуппе:s:15543069:e:1020-->
+<!----><!--2026-11-22 12:41:33-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/184986/"><img src="https://www.povarenok.ru/data/cache/2026nov/22/43/3248794_99550-640x480.jpg"></a>Сулугунчики особенно хороши прямо со сковороды: снаружи - золотистая корочка, а внутри тесто остается нежным и влажным от расплавленного сулугуни. Получается что-то среднее между сырной лепешкой и ленивым хачапури, только готовить гораздо быстрее.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/184986/">Лепешки «Сулугунчики»</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Лепешки Сулугунчики:s:15544163:e:969-->
+<!----><!--2026-11-22 18:51:22-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/184987/"><img src="https://www.povarenok.ru/data/cache/2026nov/22/35/3248817_35970-640x480.jpg"></a>Вкусная, сочная и очень нежная колбаса из куриной грудки и филе бедра с добавлением сливок отлично подойдет как к завтраку, так и для ночного дожора в качестве быстрого перекуса.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/184987/">Рубленная колбаса из куриного мяса</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Рубленная колбаса из куриного мяса:s:15545222:e:862-->
+<!----><!--2026-11-17 13:26:00-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/avwv_c3gh2vppASr">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afc2ffdcde0876be9a404ab_6afc2ffd93fa1e3f6fed2299/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/avwv_c3gh2vppASr"><span class="inlbl">Школьников ждет новый обязательный экзамен: подробности</span></a>
+    <i class="trow smaller2"><span class="inlbl">ФЕДЕРАЛПРЕСС</span></i>
+    <i class="trow smaller3">2026-11-17</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Российским школьникам предстоит сдавать новый обязательный экзамен по истории. Первое испытание пройдет весной 2028 года и затронет всех выпускников девятых классов. Об этом 17 ноября сообщил глава Рособрнадзора Анзор Музаев. Экзамен будет устным, а его успешная сдача станет обязательным условием допуска к ОГЭ. Когда начнут действовать новые правила, какие задания предстоит выполнять школьникам и нужно ли будет сдавать историю одиннадцатиклассникам – в материале «ФедералПресс». Новый устный экзамен по истории появится в российских школах с 2027/2028 учебного года...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Школьников ждет новый обязательный экзамен подробности:s:15546201:e:1923-->
+<!----><!--2026-11-22 15:32:49-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awLkDdpA9EOJnQC5">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b02e40dda40f443899d00b9_6b02e40d20b7d6526f768c47/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awLkDdpA9EOJnQC5"><span class="inlbl">Медики объяснили, почему пожилым сложно согреться</span></a>
+    <i class="trow smaller2"><span class="inlbl">NAKED SCIENCE</span></i>
+    <i class="trow smaller3">2026-11-22</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Способность тела поддерживать температуру зависит не только от нервной системы и обмена веществ: важную роль играет взаимодействие жировых и иммунных клеток. Нарушение этой связи может объяснять, почему с возрастом сложнее приспосабливаться к холоду. К такому выводу пришла группа исследователей, изучившая работу бурой жировой ткани, помогающей организму вырабатывать тепло. Сотрудники Исследовательского института Бекмана (США), Уханьского университета (Китай) и других вузов провели эксперименты и...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Медики объяснили, почему пожилым сложно согреться:s:15548266:e:1786-->
+<!----><!--2026-08-08 00:00:32-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/anAi7q7YAVnQbaV4">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6a7022eeaed80159d06da578_6aef94fe1163a041fca43e8a/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/anAi7q7YAVnQbaV4"><span class="inlbl">Последнее убежище великого романтика: чем удивляет музей Делакруа</span></a>
+    <i class="trow smaller2"><span class="inlbl">ЖИЗНЬ КОРОТКА, ИСКУССТВО ВЕЧНО</span></i>
+    <i class="trow smaller3">2026-08-08</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Добрый день, уважаемые читатели! Дом, в котором Эжен Делакруа провел последние годы жизни, сегодня превращен в музей, посвященный его творчеству. Он расположен на тихой улице Фюрстенберг в Париже и почти незаметен для случайных прохожих. Со стороны улицы ничто не выдает его существование — лишь небольшая мемориальная табличка на арке указывает путь. Стоит пройти через нее, и шум Парижа остается позади: перед посетителем открывается уютный особняк с внутренним садом — именно здесь жил и работал один из величайших художников французского романтизма...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Последнее убежище великого романтика чем удивляет музей Делакруа:s:15550183:e:1949-->
+<!----><!--2026-11-19 11:22:55-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/avRdaIRoBWQn4jNS">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6af45d688468056427e23352_6af45d81ed32a9381815b1c7/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/avRdaIRoBWQn4jNS"><span class="inlbl">10 главных фантастических фильмов 2026 года, которые уже можно посмотреть</span></a>
+    <i class="trow smaller2"><span class="inlbl">ДЖЕДАЙ ИЗ ШИРА</span></i>
+    <i class="trow smaller3">2026-11-19</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Мужик заходит в забегаловку в Лос-Анджелесе и требует, чтобы несколько незнакомцев помогли ему спасти мир. Для людей за столиками это первый такой вечер. Для него уже сто семнадцатый. Я собрал десять фантастических фильмов, которые в 2026 году добрались до цифровых площадок. Тут и Пандора, где у семьи Салли появились враги среди самих нави, и придорожная закусочная, в которой пришельцы додумались прикрыть захват Земли продажей тако.  Школьный учитель Райленд Грейс приходит в себя на космическом корабле...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/10 главных фантастических фильмов 2026 года, которые уже можно посмотреть:s:15552292:e:1834-->
+<!----><!--2026-11-22 17:07:28-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awK1oxqYpBc-DdXQ">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b02b5a31a98a4173e0dd5d0_6b02be98bf87f1605cf1592f/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awK1oxqYpBc-DdXQ"><span class="inlbl">Есть 1,4 млн, что купить Ладу Гранту Cross или Ниву Легенд 1.8? Протестировал,...</span></a>
+    <i class="trow smaller2"><span class="inlbl">PROAVTO</span></i>
+    <i class="trow smaller3">2026-11-22</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Ещё недавно в России за 1,4 млн.руб. можно было купить иномарку, но теперь за эти деньги весь выбор среди новых автомобилей сводится к Ладам, причём к самым бюджетным. За 1,4 млн.руб. из автомобилей Волжского автомобильного завода можно купить Гранту, Ниву Легенд, Искру в небогатой комплектации. А вот на Ниву Тревел, Весту и Ларгус данной суммы будет недостаточно. Некоторые из автомобилистов, имея 1,4 млн.руб., выбирают между Ладой Грантой Cross и Нивой Легенд. Я протестировал оба эти автомобиля,...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Есть 1,4 млн, что купить Ладу Гранту Cross или Ниву Легенд 1.8 Протестировал, сравнил, что лучше Обзор:s:15554295:e:1789-->
+<!----><!--2026-10-26 06:43:57-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/at3RNaca6RJHkJcC">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6addd135a71ae91247909702_6ade406163b27e51e1351d84/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/at3RNaca6RJHkJcC"><span class="inlbl">Самый странный остров Земли: как Мадагаскар дважды «переворачивался» и менял сво...</span></a>
+    <i class="trow smaller2"><span class="inlbl">АЛЕКСАНДР ДОЛГИХ</span></i>
+    <i class="trow smaller3">2026-10-26</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Мадагаскар принято считать классическим примером «спокойной» пассивной континентальной окраины. Мол, откололся от континента, встал на якорь в Индийском океане и тихо себе существует. А теперь внимательно посмотрите на карту Мадагаскара.  Крутая зелёная стена на востоке, пологие плато на западе и реки, которые текут так, будто резко передумали посреди дороги. Это не причуды природы, а следы двух тектонических катастроф с интервалом в 80 миллионов лет. Остров дважды менял положение и каждый раз буквально с нуля переписывал свой рельеф, а вместе с ним и судьбы рек, гор и живых существ...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Самый странный остров Земли как Мадагаскар дважды переворачивался и менял свою географию:s:15556297:e:2012-->
+<!----><!--2026-11-22 17:03:00-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awImqjl6DS7mK86M">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0226aa397a0d2ee62bce8c_6b0236f8cd21ad0860877d01/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awImqjl6DS7mK86M"><span class="inlbl">Сколько заплатит водитель за старые шины у мусорных баков и куда их отвезти...</span></a>
+    <i class="trow smaller2"><span class="inlbl">В ДВИЖЕНИИ</span></i>
+    <i class="trow smaller3">2026-11-22</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Сотрудники регионального оператора в Свердловской области за неполный 2022 год нашли 1100 контейнерных площадок, на которых лежали старые шины. Баки после приезда мусоровоза пустые, а резина как стояла рядом, так и стоит. К одинокой покрышке вскоре подкладывают ещё пару, следом появляется целый комплект, и возле дома растёт стихийная свалка. Водитель, который оставил колёса у баков, обычно уверен, что поступил правильно и коммунальщики их увезут. На деле мусоровоз эти шины не возьмёт, а самому водителю за них положен штраф...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Сколько заплатит водитель за старые шины у мусорных баков и куда их отвезти бесплатно:s:15558513:e:1872-->
+<!----><!--2026-11-20 17:01:31-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/avtU4PWpglfpgbJ_">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afb54e0f5a98257e981b27f_6afb56a0cb3e691c0057479a/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/avtU4PWpglfpgbJ_"><span class="inlbl">Почему вариатор не стал коробкой для всех машин, хотя умеет держать мотор на...</span></a>
+    <i class="trow smaller2"><span class="inlbl">В ДВИЖЕНИИ</span></i>
+    <i class="trow smaller3">2026-11-20</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Чтобы улучшить вариатор, Toyota добавила в него обычную зубчатую передачу. Машина трогается на ней, и только потом в работу вступает ремень. Звучит странно, ведь вариатор как раз и ценят за то, что ему не нужны привычные первая, вторая и третья. Он плавно меняет передаточное соотношение и держит двигатель на подходящих оборотах, пока растёт скорость. Почему тогда такую коробку не поставили везде? Выбирать обороты двигателя и передавать его тягу это две разные задачи. С первой вариатор справляется очень удобно, а за свободу во второй приходится платить...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Почему вариатор не стал коробкой для всех машин, хотя умеет держать мотор на нужных оборотах:s:15560581:e:1926-->
+<!----><!--2026-11-17 14:45:38-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/avw_Lc3gh2vppGrR">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afc3f2dcde0876be9a46ad1_6afc3f2d9bbc14564fd96c8c/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/avw_Lc3gh2vppGrR"><span class="inlbl">Раздельное питание под одной крышей: в России растет число «пищевых разводов»</span></a>
+    <i class="trow smaller2"><span class="inlbl">RUNEWS24.RU</span></i>
+    <i class="trow smaller3">2026-11-17</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">В российских семьях набирает обороты кулинарный тренд под названием «пищевой развод». Как выяснили журналисты в ходе опроса, из-за разницы во вкусах и неумения договариваться 7% россиян уже перешли на раздельное питание: каждый покупает и готовит еду только для себя. Однако большинство соотечественников (60%) придерживаются традиционных ценностей за столом. У них принято готовить общие блюда на всю семью, где пожелания учитываются, но отдельного меню нет. «Ем что дают. Сам не готовлю, поэтому и не привередничаю», — признается один из участников опроса KP...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Раздельное питание под одной крышей в России растет число пищевых разводов:s:15562715:e:1928-->
+<!----><!--2026-11-21 08:29:30-->
+<div class="yb">
+  <div class="rss mw_f scroll yaplakal">30 фото девушек.<br><br>1. <br><br><a href="https://www.yaplakal.com/forum2/topic3144097.html" target="_blank"><img src="https://r00.yaplakal.ru/pics/pics_preview/3/7/6/21416673.jpg" border="0"></a></div>
+  <p class="titl"><a href="https://www.yaplakal.com/forum2/topic3144097.html">Американская "деревенщина" v.2</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.yaplakal.com/news.xml">ЯПлакал</a></i></div>
+</div><!--n:Блоги/Американская деревенщина v.2:s:15564820:e:578-->
+<!----><!--2026-11-23 00:33:43-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/na-pyatnickom-shosse-perekryli-tri-polosy-iz-chetyrekh-iz-za-dtp-23-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/22/21/7022940/4223a4d1b8c9e7ec97841c761dbf2f8abb389378.jpg"></a>В Москве на Пятницком шоссе произошло дорожно-транспортное происшествие (ДТП) с участием нескольких автомобилей. Об этом сообщил столичный Дептранс в Telegram-канале.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/na-pyatnickom-shosse-perekryli-tri-polosy-iz-chetyrekh-iz-za-dtp-23-11-2026.htm">Движение на Пятницком шоссе в Москве затруднено из-за ДТП</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Движение на Пятницком шоссе в Москве затруднено из-за ДТП:s:15565487:e:1011-->
+<!----><!--2026-11-23 01:19:27-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/v-zaryade-ustanovyat-installyaciyu-iz-bolee-chem-400-kamnei-23-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/22/22/7022943/88263fbd101399777231b4332125d1734c0a5fa6.jpg"></a>В столичном парке «Зарядье» захотели установить инсталляцию из более чем 400 искусственных камней. Об этом сообщает Telegram-канал «Осторожно, Москва».</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/v-zaryade-ustanovyat-installyaciyu-iz-bolee-chem-400-kamnei-23-11-2026.htm">В «Зарядье» установят инсталляцию из 414 искусственных камней</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/В Зарядье установят инсталляцию из 414 искусственных камней:s:15566667:e:978-->
+<!----><!--2026-11-22 23:37:25-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/lyudi/v-moskve-prostilis-s-osnovatelem-odnoi-iz-pervykh-reggi-grupp-v-rossii-23-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/22/20/7022937/41e48766f6ed82b6093b74ec81c13517ce663f67.jpg"></a>В Москве состоялась церемония прощания с музыкантом Гербертом Моралесом, основателем одной из первых регги-групп в России Jah Division. Об этом сообщают «Известия».</div>
+  <p class="titl"><a href="https://moslenta.ru/news/lyudi/v-moskve-prostilis-s-osnovatelem-odnoi-iz-pervykh-reggi-grupp-v-rossii-23-11-2026.htm">В Москве простились с основателем регги-группы Jah Division Гербертом Моралесом</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/В Москве простились с основателем регги-группы Jah Division Гербертом Моралесом:s:15567816:e:1050-->
+<!----><!--2026-11-23 10:34:00-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803129><img src="https://i.artfile.ru/s/1803129_231126_58_ArtFile_ru.jpg"></a><br>Разрешение 2560x1912<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 23.11.2026 - 10:34</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=29">Раздел Векторная графика (вагон, люди, пассажиры, сумки, девушка, книги, цветок, телефон, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Векторная графика (вагон, люди, пассажиры, сумки, девушка, книги, цветок, телефон, ):s:15569067:e:716-->
+<!----><!--2026-11-23 10:34:39-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803130><img src="https://i.artfile.ru/s/1803130_231126_30_ArtFile_ru.jpg"></a><br>Разрешение 2560x1433<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 23.11.2026 - 10:34</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=27">Раздел Мультфильмы (корабль, палуба, воины, река, скалы, лес, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Мультфильмы (корабль, палуба, воины, река, скалы, лес, ):s:15569978:e:665-->
+<!----><!--2026-11-23 10:34:49-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803131><img src="https://i.artfile.ru/s/1803131_231126_36_ArtFile_ru.jpg"></a><br>Разрешение 2560x1440<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=16350>НИНЭЛЬ</a> 23.11.2026 - 10:34</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=12">Раздел Праздничные (новогодняя, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Праздничные (новогодняя, ):s:15570787:e:612-->
+<!----><!--2026-11-23 14:45:15-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><p>23 ноября совет директоров NVIDIA единогласно проголосовал за возвращение Дженсена Хуанга. Сооснователь компании снова стал её президентом и генеральным директором, а также вернулся в совет. Его председателем остаётся Харви Джонс.&nbsp;<a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director" rel="noopener nofollow">Заявление NVIDIA</a></p> <a...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1111394/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111394">Дженсен Хуанг вернулся на пост гендиректора NVIDIA через 12 дней после отставки</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Дженсен Хуанг вернулся на пост гендиректора NVIDIA через 12 дней после отставки:s:15571493:e:1101-->
+<!----><!--2026-11-23 14:41:09-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/99/55/9f/99559f0b106be7d98ab5f04e6a086125.png" /><p>Вы с командой на плоту посреди океана. Оставить можно только что-то одно. Репеллент от акул, астролябию или спасжилеты на всех. Договориться нужно единогласно за 10 минут.</p><p>Теперь посадим на этот плот 32 агента GPT-6.2 Astra. Боюсь, спасжилеты понадобятся раньше, чем они договорятся 🙂</p> <a...</div>
+  <p class="titl"><a href="https://habr.com/ru/companies/spring_aio/articles/1111390/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111390">[Перевод] Больше агентов не значит лучше</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Перевод Больше агентов не значит лучше:s:15572782:e:1058-->
+<!----><!--2026-11-23 14:35:57-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/01/ed/3f/01ed3f395aafb98e63a416954d065e50.jpg" /><p>50-летнего пациента привезли в больницу с признаками инсульта. Врачи собирались ввести препарат для растворения тромба, но сначала нужно было исключить кровоизлияние: в этом случае лекарство могло усилить кровотечение. Рентгенолог изучил КТ и не увидел крови. Пациент получил препарат, его состояние ухудшилось, а повреждение мозга оказалось необратимым. Так начиналось вымышленное дело,...</div>
+  <p class="titl"><a href="https://habr.com/ru/companies/speshu_ai/articles/1111386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111386">[Перевод] ИИ оказался внимательнее и заметил кровоизлияние, а врач — нет</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Перевод ИИ оказался внимательнее и заметил кровоизлияние, а врач нет:s:15573960:e:1313-->
+<!----><!--2026-11-23 15:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Redmond KG272 Zoom — бюджетный стеклянный чайник с лаконичным дизайном и умеренным шумом во время закипания. Вода в колбу заливается сверху, без необходимости снимать крышку. Открывающийся одним движением руки механизм со стеклянными лепестками действительно делает процесс наполнения чайника более комфортным. Управление сводится к одному механическому переключателю: никаких режимов и настроек, только кипячение. При скромной стоимости (около 2,5 тысяч рублей) и с учетом качества сборки и характеристик устройство представляет собой достойный вариант для повседневного использования.</div>
+  <p class="titl"><a href="https://www.ixbt.com/home/redmond-kg272-zoom-review.html">Обзор чайника Redmond KG272 Zoom</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор чайника Redmond KG272 Zoom:s:15575448:e:1440-->
+<!----><!--2026-11-23 18:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Это игровой монитор очень высокого класса. Технология OLED в ее разновидности QD-OLED, с помощью которой формируется изображение на экране данного монитора, позволяет получить картинку высочайшего качества с настоящим черным цветом, насыщенными яркими цветами, отличными углами обзора и без каких-либо артефактов в динамике. У монитора большой широкоформатный экран с соотношением сторон 21:9 и высоким разрешением, есть поддержка частоты обновления до 360 Гц включительно и AMD FreeSync Premium Pro, а также отличная реализация HDR. Традиционно для игровых мониторов Gigabyte, присутствует набор игровых функций. Монитор хорош для любых игр и, например, для просмотра кино, при этом изогнутый дисплей способствует лучшему погружению в происходящее на экране. Не исключено использование монитора для работы с большим количеством информации.</div>
+  <p class="titl"><a href="https://www.ixbt.com/3dv/gigabyte-mo34wqc36-review.html">Обзор 34-дюймового изогнутого игрового QD-OLED-монитора Gigabyte MO34WQC36</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор 34-дюймового изогнутого игрового QD-OLED-монитора Gigabyte MO34WQC36:s:15576981:e:1940-->
+<!----><!--2026-11-23 09:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Technics SL-40CBT рассчитан на тех, кто ценит качество изготовления, сдержанный дизайн и хочет получить всё необходимое в одном устройстве. Первоначальную сборку и настройку, конечно, никто не отменял, но особых сложностей они не вызывают. А потом и вовсе можно просто нажимать кнопку, ставить тонарм и слушать. При этом SL-40CBT подойдет как совсем новичку, так и более опытному любителю винила, решившему сменить бюджетный проигрыватель на аппарат классом выше, но не желающему глубоко погружаться в технические тонкости.</div>
+  <p class="titl"><a href="https://www.ixbt.com/ds/technics-sl-40-cbt-review.html">Обзор проигрывателя винила Technics SL-40 CBT</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор проигрывателя винила Technics SL-40 CBT:s:15579084:e:1328-->
+<!----><!--2026-11-23 19:10:17-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/gta_6/news/sozdatel_leonida_oznakomilsya_s_exe_fajlom_gta_6_i_zayavil_chto_na_portirovanie_igry_na_pc_ponadobitsya_okolo_nedeli-1893255#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/tFdUDZxrO142hecGhVuaUw.png"></a>Создатель проекта Leonida, неофициального порта GTA 6 на PC, сообщил, что команде потребуется как минимум неделя, чтобы добиться заметного результата и обеспечить возможность играть в GTA 6 на PC.</div>
+  <p class="titl"><a href="https://www.playground.ru/gta_6/news/sozdatel_leonida_oznakomilsya_s_exe_fajlom_gta_6_i_zayavil_chto_na_portirovanie_igry_na_pc_ponadobitsya_okolo_nedeli-1893255#utm_source=rss&utm_medium=referral&utm_campaign=news">Создатель Leonida ознакомился с EXE-файлом GTA 6 и заявил, что на портирование игры на PC понадобится около недели</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Создатель Leonida ознакомился с EXE-файлом GTA 6 и заявил, что на портирование игры на PC понадобится около недели:s:15580530:e:1313-->
+<!----><!--2026-11-23 19:14:15-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/gta_6/news/arestovannyj_za_vzlom_rockstar_games_haker_lapsus_poluchil_sem_let_tyurmy_no_byl_osvobozhdyon_v_tot_zhe_den-1893256#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/_ySzO5pkqqF6tMC1q19ilQ.png"></a>Арьон Куртай, известный участием в масштабных кибератаках на Rockstar Games, Uber и Revolut, получил семилетний срок лишения свободы, однако покинул тюрьму в день вынесения приговора. Суд посчитал, что время, проведённое им в психиатрической клинике и...</div>
+  <p class="titl"><a href="https://www.playground.ru/gta_6/news/arestovannyj_za_vzlom_rockstar_games_haker_lapsus_poluchil_sem_let_tyurmy_no_byl_osvobozhdyon_v_tot_zhe_den-1893256#utm_source=rss&utm_medium=referral&utm_campaign=news">Арестованный за взлом Rockstar Games хакер Lapsus$ получил семь лет тюрьмы, но был освобождён в тот же день</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Арестованный за взлом Rockstar Games хакер Lapsus получил семь лет тюрьмы, но был освобождён в тот же день:s:15582098:e:1378-->
+<!----><!--2026-11-23 19:15:32-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/gta_6/news/igroki_gta_6_sporyat_o_sisteme_kriminalnogo_profilya_kotoraya_nakazyvaet_za_samooboronu-1893257#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/9AqrasaljOHXy_QNk44pww.png"></a>В GTA 6 появилась система криминального профиля, которая оценивает стиль игры Джейсона и Люсии - от осторожного профессионального преступника до безжалостного психопата. Она оказалась сложнее привычной шкалы "добро и зло", но не все игроки понимают...</div>
+  <p class="titl"><a href="https://www.playground.ru/gta_6/news/igroki_gta_6_sporyat_o_sisteme_kriminalnogo_profilya_kotoraya_nakazyvaet_za_samooboronu-1893257#utm_source=rss&utm_medium=referral&utm_campaign=news">Игроки GTA 6 спорят о системе криминального профиля, которая наказывает за самооборону</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Игроки GTA 6 спорят о системе криминального профиля, которая наказывает за самооборону:s:15583713:e:1333-->
+<!----><!--2026-11-23 20:29:40-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/184996/"><img src="https://www.povarenok.ru/data/cache/2026nov/23/04/3249071_32504-640x480.jpg"></a>Цветная капуста «Диско» — фирменное блюдо британской кухни, ставшее знаменитым благодаря ливерпульскому ресторану Maray.
+В нем сочетается хрустящая, но нежная цветная капуста, приправленная куркумой, с насыщенными соусами ближневосточной и североафриканской кухни и хрустящими гарнирами.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/184996/">Цветная капуста "Диско" с тремя соусами</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Цветная капуста Диско с тремя соусами:s:15585264:e:1075-->
+<!----><!--2026-11-23 17:00:31-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/184995/"><img src="https://www.povarenok.ru/data/cache/2026nov/06/43/3246245_36012-640x480.jpg"></a>Представляю вашему вниманию гуакамоле. В классический мексиканский рецепт я добавила нашу тыкву. Получилось очень колоритно, оригинально и вкусно. Отличная закуска по любому поводу.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/184995/">Гуакамоле с тыквой</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Гуакамоле с тыквой:s:15586462:e:842-->
+<!----><!--2026-11-23 15:41:36-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/184994/"><img src="https://www.povarenok.ru/data/cache/2026nov/23/39/3249050_70162-640x480.jpg"></a>Отличный вариант для быстрого ужина. Мелкие макаронные изделия ( паста &quot;Орзо&quot;) с овощами, которые готовятся в одной сковороде. Получается сочно, ароматно и очень гармонично. Во время приготовления макаронные изделия вбирают в себя вкус и аромат остальных ингредиентов, овощи придают сочность, а творожно- сливочный сыр...</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/184994/">Паста "Орзо" с овощами и творожным сыром</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Паста Орзо с овощами и творожным сыром:s:15587391:e:1139-->
+<!----><!--2026-11-23 09:21:00-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awPc-jTgv3nkeSyA">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b03dcfa34e0bf79e4792c80_6b03dcfa20b7d6526f76a5ee/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awPc-jTgv3nkeSyA"><span class="inlbl">Сотни рейсов задерживаются по всей России: в каких российских аэропортах ввели...</span></a>
+    <i class="trow smaller2"><span class="inlbl">MEN TODAY</span></i>
+    <i class="trow smaller3">2026-11-23</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Ночью и ранним утром 23 ноября Росавиация ограничила прием и выпуск самолетов в 15 регионах России. В понедельник, 23 ноября, российские аэропорты столкнулись с массовыми задержками и отменами рейсов на фоне временных ограничений, которые Росавиация вводила в целях безопасности полетов в 15 регионах страны. Масштабная волна ограничений началась поздно вечером 22 ноября и продолжилась утром следующего дня, затронув сотни пассажиров в Поволжье, на Урале и в центральных воздушных гаванях. По данным...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Сотни рейсов задерживаются по всей России в каких российских аэропортах ввели ограничения 23 ноября:s:15588654:e:1823-->
+<!----><!--2026-11-18 10:12:58-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/av1IRbfyaS37hrSw">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afd4845b7f2692dfb86b4b0_6afd4f018aa0591853e3c57d/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/av1IRbfyaS37hrSw"><span class="inlbl">Перед «закатом» Granta, или как Lada Iskra начала теснить бестселлер</span></a>
+    <i class="trow smaller2"><span class="inlbl">ПРОАВТОБИЗНЕС</span></i>
+    <i class="trow smaller3">2026-11-18</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Удивительно, но сегодня можно констатировать тот факт, что бестселлер АвтоВАЗа – семейство Granta теряет свои рыночные позиции. Кто же стал теснить автомобили с самым низким ценником на российском авторынке? Для того, чтобы проиллюстрировать выявленную тенденцию обратим внимание на сухую статистику, которую систематизировал наш канал. И здесь все встает на свои места. Для изучения ситуации нами взяты три легковых семейства АвтоВАЗа – Granta, Iskra и Vesta. За скобками оставлены внедорожное семейство и универсал Lada Largus...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Перед закатом Granta, или как Lada Iskra начала теснить бестселлер:s:15590699:e:1834-->
+<!----><!--2026-11-23 17:20:02-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awRMDzTgv3nke-rL">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b044c0f34e0bf79e47beacb_6b044c0f87851a5c7de07584/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awRMDzTgv3nke-rL"><span class="inlbl">В Петербурге во время ремонта квартиры под полом нашли кости в извести</span></a>
+    <i class="trow smaller2"><span class="inlbl">LIFE</span></i>
+    <i class="trow smaller3">2026-11-23</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Разобраться в происхождении находки самостоятельно жильцы не смогли и обратились в правоохранительные органы. Сначала в квартиру приехал участковый, затем следователь с помощником. Для осмотра костей потребовалось вызвать судебно-медицинского эксперта. Однако специалиста пришлось ждать около пяти часов. После прибытия он сфотографировал обнаруженные фрагменты, составил протокол и изъял их для дальнейшего исследования. Экспертиза может занять от двух недель до нескольких месяцев. Только после неё станет понятно, кому принадлежали кости и как давно они оказались под полом...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/В Петербурге во время ремонта квартиры под полом нашли кости в извести:s:15592679:e:1956-->
+<!----><!--2026-10-11 18:35:36-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/asus3IhyeVtzNjg2">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6acbacdc8872795b73363836_6acbacdc2099590fb153e4cb/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/asus3IhyeVtzNjg2"><span class="inlbl">Тонкая талия: Сжижение висцерального жира и техника правильного выполнения...</span></a>
+    <i class="trow smaller2"><span class="inlbl">ТОП 100 ВРАЧЕЙ | ЗДОРОВЬЕ И ДОЛГОЛЕТИЕ</span></i>
+    <i class="trow smaller3">2026-10-11</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">После 50 лет многие из нас начинают замечать, как талия «расплывается», а живот становится более округлым. Это не просто косметическая проблема. Зачастую это сигнал о накоплении висцерального жира – скрытого врага вашего здоровья, который обволакивает внутренние органы. Почему этот жир так опасен именно в зрелом возрасте и как с ним эффективно бороться, не изнуряя себя диетами? Давайте разбираться вместе. В отличие от подкожного жира, который мы видим и можем ущипнуть, висцеральный жир находится глубоко внутри брюшной полости...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Тонкая талия Сжижение висцерального жира и техника правильного выполнения упражнения Вакуум:s:15594803:e:1936-->
+<!----><!--2026-11-19 13:22:14-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/av7NssGjQSZAxcot">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afecdb2c1a3412640c5ca2d_6afecdbd3d13414441ff6f35/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/av7NssGjQSZAxcot"><span class="inlbl">Пожаловался банку на ошибочный перевод, хотя сам купил товар - продавцу...</span></a>
+    <i class="trow smaller2"><span class="inlbl">ЮРИДИЧЕСКАЯ КОНСУЛЬТАЦИЯ ГЕННАДИЯ ЕФРЕМОВА</span></i>
+    <i class="trow smaller3">2026-11-19</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Представьте ситуацию: человек дистанционно покупает товар у продавца, переводит ему деньги на карту, получает оплаченный товар, а затем обращается в свой банк и заявляет, что якобы ошибочно перевёл деньги незнакомому человеку. Банк воспринимает обращение как возможное мошенничество. В результате счёт получателя попадает под ограничения по 161-ФЗ, а сведения о нём в базу ЦБ. Продавец оказывается в неприятной ситуации: сделка состоялась, деньги получены законно, товар отправлен покупателю, но теперь приходится доказывать банку, что мошенничества не было...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Пожаловался банку на ошибочный перевод, хотя сам купил товар - продавцу заблокировали все счета по 161-ФЗ. Чем закончилась такая история:s:15596950:e:1990-->
+<!----><!--2026-11-17 12:44:19-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/avwih7TmP0dR85NK">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afc2287b4e63f4751f3934a_6afc2288a477007388219294/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/avwih7TmP0dR85NK"><span class="inlbl">5 полезных средств для объемной укладки в стиле супермоделей 90-х</span></a>
+    <i class="trow smaller2"><span class="inlbl">TIME OUT</span></i>
+    <i class="trow smaller3">2026-11-17</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Пышные волосы с приподнятыми корнями и крупные локоны, мягко обрамляющие лицо, — укладка в духе Синди Кроуфорд и Клаудии Шиффер снова в центре внимания. Повторить прическу супермоделей можно и дома: понадобятся хороший фен или мультистайлер, правильный шампунь и несколько средств для объема и текстуры. Собрали пять помощников, с которыми получится добиться нужной пышности без ощущения волос, застывших от лака. Объемный blowout, мягкие волны и подкрученные концы можно сделать с помощью нового фена-стайлера REMEZ Model S Sensor V...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/5 полезных средств для объемной укладки в стиле супермоделей 90-х:s:15599225:e:1834-->
+<!----><!--2026-11-23 20:29:11-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awR4Wcd-fTJLh-oG">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b047859c77e7d324b87ea06_6b0478599450671536b0dfe0/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awR4Wcd-fTJLh-oG"><span class="inlbl">Для неофициального порта GTA VI на ПК назвали первые системные требования: RTX 3...</span></a>
+    <i class="trow smaller2"><span class="inlbl">PLAYGROUND.RU</span></i>
+    <i class="trow smaller3">2026-11-23</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Разработчики проекта Leonida, занимающиеся неофициальным переносом Grand Theft Auto VI с Xbox Series X|S на компьютеры под управлением Windows, представили предварительные минимальные системные требования. Создатель проекта под ником REXD поделился ориентировочными характеристиками оборудования, необходимого для запуска игры на низких настройках графики. Согласно опубликованной информации, минимальная конфигурация выглядит следующим образом: Видеокарта: NVIDIA GeForce RTX 30-й серии с 8 ГБ видеопамяти или аналогичная модель AMD...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Для неофициального порта GTA VI на ПК назвали первые системные требования RTX 30 с 8 ГБ, Ryzen 5 5600X и 16 ГБ ОЗУ:s:15601215:e:1834-->
+<!----><!--2026-11-18 17:18:52-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/av20GrTmP0dR_bcV">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afdb41ab4e63f4751fdb715_6afdb41b93fa1e3f6fed7404/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/av20GrTmP0dR_bcV"><span class="inlbl">Ноутбук, который не придется выбрасывать: в продажу вышла модель, где процессор...</span></a>
+    <i class="trow smaller2"><span class="inlbl">HI-TECH MAIL</span></i>
+    <i class="trow smaller3">2026-11-18</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Немецкая компания MNT Research из Берлина начала отправлять покупателям модульный ноутбук Reform Next. Первые 16 устройств в старшей версии Hyper сотрудники компании уже передали краудфандинговой площадке Crowd Supply, на которой собирали деньги на проект. Еще 25 ноутбуков компания отправит в начале и середине ноября, а за ними последуют новые партии. Главная особенность Reform Next в том, что процессор стоит на отдельной съемной плате RCORE. Если через несколько лет начинка устареет, владелец сможет заменить только эту плату и оставить прежними корпус, экран и клавиатуру...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Ноутбук, который не придется выбрасывать в продажу вышла модель, где процессор меняют как батарейку:s:15603269:e:1923-->
+<!----><!--2026-10-23 17:06:34-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/atqPSpFVSyRnMzIA">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6ada8f4a91554b2467333200_6ada960808dabf010598a31a/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/atqPSpFVSyRnMzIA"><span class="inlbl">Под Средиземным морем лежит миллион кубических километров соли. Откуда она...</span></a>
+    <i class="trow smaller2"><span class="inlbl">ПОПУЛЯРНАЯ НАУКА</span></i>
+    <i class="trow smaller3">2026-10-23</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Геологи бурили дно Средиземного моря, а подняли породы с трещинами, как на дне пересохшей лужи. Только над этой «лужей» было почти три километра воды.  Если распределить соленосные породы из-под Средиземного моря по всей России, получится слой высотой почти 60 метров. Примерно с двадцатиэтажный дом. Напрашивается объяснение: древнее море высохло, соль осталась. Но тут не сходится арифметика — одного моря для таких залежей слишком мало. Откуда же взялось остальное? Следы этой истории нашли в образцах со дна, под руслом Нила и в скалах Сицилии...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Под Средиземным морем лежит миллион кубических километров соли. Откуда она взялась:s:15605414:e:1922-->
+<!----><!--2026-11-18 09:06:09-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/av1AIBT-52lDv8km">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afd402014fee76943bfc926_6afd402241ac2431124a9b98/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/av1AIBT-52lDv8km"><span class="inlbl">Московские ученые предложили новый способ повышать эффективность лекарств в...</span></a>
+    <i class="trow smaller2"><span class="inlbl">SPUTNIK КАЗАХСТАН</span></i>
+    <i class="trow smaller3">2026-11-18</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Ученые РУДН нашли новый, более простой способ получения "строительных блоков", которые обеспечивают лекарству большую стабильность и эффективность Новый способ повышать эффективность лекарств и их устойчивость в организме предложили ученые РУДН. Специалисты нашли простой и быстрый метод внедрения в молекулу-предшественник действующего вещества атомов фтора. Он позволит создавать улучшенные версии современных медикаментов и разрабатывать новые биологически активные соединения, рассказали РИА Новости в пресс-службе университета...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Московские ученые предложили новый способ повышать эффективность лекарств в организме:s:15607528:e:1917-->
+<!----><!--2026-06-28 11:01:04-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/ajfFU60krnWGw3oK">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6a37c553ad24ae7586c37a0a_6a3bf8f6af2fc57ce09b56f7/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/ajfFU60krnWGw3oK"><span class="inlbl">Как СМЕРШ вычислил до роты "бандеровцев" в стрелковом полку Красной Армии</span></a>
+    <i class="trow smaller2"><span class="inlbl">БЛИНДАЖ</span></i>
+    <i class="trow smaller3">2026-06-28</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Здравствуйте! Весной и летом 1944 года Красная армия стремительно продвигалась на запад. Освобождались города, сёла, Ж/Д узлы, районы, которые несколько лет жили под немецкой оккупационной администрацией. Но в такие моменты открываются дополнительные фронты. Можно сказать невидимые. Пока одни части шли в наступление, другие – доукомплектовывались и пополнялись мобилизованными. В освобождённых районах Западной Украины начиналась мобилизация. Тысячи мужчин направлялись в запасные полки, проходили проверку контрразведки, получали форму, им выдавали оружие и распределяли...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Как СМЕРШ вычислил до роты бандеровцев в стрелковом полку Красной Армии:s:15609645:e:1959-->
+<!----><!--2026-11-24 05:31:08-->
+<div class="yb">
+  <div class="rss mw_f scroll yaplakal">В десятом классе над моим пятибалльным аттестатом нависла вполне реальная угроза — четвёрка по физкультуре. Когда я подошёл с этим вопросом к нашему физруку, Владимиру Абдуллаеву, он хитро прищурился и выдал ультиматум: «Хочешь пятёрку — выручай школу, иди на городские соревнования по вольной борьбе». Ему позарез нужны были зачётные баллы, которые начислялись команде за каждого заявленного участника.<br> <br>Вообще-то, борьба была для меня делом знакомым: с шестого по девятый класс я честно отпахал в серьёзной секции ставропольского общества «Спартак», где воспитывали будущих чемпионов России. Правда, к десятому классу я всё это дело благополучно забросил и ушёл в модное тогда карате. Но деваться было некуда — не из-за физ-ры же аттестат портить. Пришлось соглашаться.<br> <br>Соревнования есть соревнования: лёгкий мандраж всё равно пробирает, но для человека с опытом это привычный рабочий адреналин. Главная засада поджидала меня дома, когда я полез в дальний угол шкафа за экипировкой. За последний год я прилично вымахал — под метр восемьдесят пять. Достаю своё настоящее, тёмно-синее шерстяное трико с гордой нашивкой «Спартака» — а оно, зараза, всё в дырах, начисто сожрано молью&#33; Достаю борцовки — нога в них уже не лезет, и здесь подрос...<br><br>В те времена на борцовском сленге новичков презрительно называли «мешками» — в честь старых мешков - манекенов, на которых в залах до седьмого пота отрабатывали броски. Настоящая форма стоила приличных денег, родители не спешили тратиться, пока пацан не втянется, поэтому неопытные ребята приходили на турниры в обычных спортивных трусах и босиком — правила это не запрещали. Делать нечего: на городское первенство я заявился в спортивной форме «мешка».<br> <br>На взвешивании стрелка предательски качнулась чуть выше восьмидесяти двух килограммов, и меня автоматически закинули в категорию до 87 кг — среди настоящих тяжей. На старых дрожжах и остатках былой техники я как-то проскочил несколько кругов и неожиданно для себя...</div>
+  <p class="titl"><a href="https://www.yaplakal.com/forum7/topic3145024.html">Мужик!</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.yaplakal.com/news.xml">ЯПлакал</a></i></div>
+</div><!--n:Блоги/Мужик:s:15611775:e:3954-->
+<!----><!--2026-11-23 16:27:36-->
+<div class="yb">
+  <div class="rss mw_f scroll yaplakal"><b>1</b> картинка. <br><br><a href="https://www.yaplakal.com/forum2/topic3144857.html" target="_blank"><img src="https://r00.yaplakal.ru/pics/pics_preview/7/2/1/21422127.jpg" border="0"></a></div>
+  <p class="titl"><a href="https://www.yaplakal.com/forum2/topic3144857.html">Активный и спортивный Парень в 42 жалуется — с женой только супружеский долг 1-2 раза в месяц, но хочется большего</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.yaplakal.com/news.xml">ЯПлакал</a></i></div>
+</div><!--n:Блоги/Активный и спортивный Парень в 42 жалуется с женой только супружеский долг 1-2 раза в месяц, но хочется большего:s:15615778:e:718-->
+<!----><!--2026-11-24 02:25:05-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/v-stolichnykh-parkakh-otkrylas-pochta-deda-moroza-24-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/23/23/7023229/0c8eb7834e4a7b4efdf0f93528c815a80e47f5a4.jpg"></a>В Москве открылась новогодняя почта Деда Мороза. Почтовые ящики, в которых можно оставить письма для волшебника, установлены в двенадцати городских парках. Об этом рассказал руководитель столичного департамента культуры Алексей Фурсин в беседе с ТАСС.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/v-stolichnykh-parkakh-otkrylas-pochta-deda-moroza-24-11-2026.htm">В 12 парках Москвы заработала новогодняя почта Деда Мороза</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/В 12 парках Москвы заработала новогодняя почта Деда Мороза:s:15616734:e:1147-->
+<!----><!--2026-11-24 05:42:02-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/v-centre-moskvy-proizoshla-ponozhovshina-24-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/24/02/7023232/8e9c5b924ffe877251a181ba233a3f1bc7502601.jpg"></a>Возле бара в центре Москвы на Покровском бульваре произошла поножовщина. Об этом сообщает «Московский комсомолец».</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/v-centre-moskvy-proizoshla-ponozhovshina-24-11-2026.htm">Мужчина получил ножевое ранение в ходе драки возле бара в центре Москвы</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Мужчина получил ножевое ранение в ходе драки возле бара в центре Москвы:s:15618051:e:902-->
+<!----><!--2026-11-24 06:54:52-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/izvestnyi-rezhisser-nazval-otlichie-moskvy-ot-berlina-24-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/24/03/7023241/388d562666db30af514bb872f599d0f9eb1bc397.jpg"></a>Российский режиссер Алексей Попогребский указал на преимущество Москвы перед Берлином. О нем он высказался в интервью «Москвич Mag».</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/izvestnyi-rezhisser-nazval-otlichie-moskvy-ot-berlina-24-11-2026.htm">Режиссер Попогребский: В Москве электронные сервисы развиты лучше, чем в Берлине</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Режиссер Попогребский В Москве электронные сервисы развиты лучше, чем в Берлине:s:15619147:e:975-->
+<!----><!--2026-11-24 14:14:03-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/6b/8e/47/6b8e4701ef438ba7bff5915f9800a266.jpg" /><p>В двух предыдущих частях я придумал замечательно простой способ реализации одномерных клеточных автоматов «в железе» и построил электронную схему, которая выводит клеточный автомат «Правило 110» на экран осциллографа.</p><p>В этой части я хочу, во-первых, рассказать про само «Правило 110», а во-вторых, на примерах продемонстрировать, что моя схема работает корректно. Для этого многие...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1107316/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107316">Клеточный автомат на микросхемах мелкой логики. Часть 3 — Щупаем «Правило 110»</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Клеточный автомат на микросхемах мелкой логики. Часть 3 Щупаем Правило 110:s:15620332:e:1288-->
+<!----><!--2026-11-24 14:34:57-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/5a/bc/4d/5abc4d10f789d5f0a7a4eae51124578a.png" /><p><br><br>20 и 22 ноября<a href="https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/"> GitLab</a> и<a href="https://docs.github.com/en/enterprise-server@3.22/admin/release-notes"> GitHub</a> выпустили исправления для self-managed версий своих платформ, которые обновляют встроенный интерпретатор Ruby. Главная причина — уязвимость Ruby2Shell (CVE-2026-132825),...</div>
+  <p class="titl"><a href="https://habr.com/ru/companies/codescoring/articles/1111870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111870">Обновление системного Ruby не защищает GitLab и GitHub Enterprise Server от уязвимости Ruby2Shell</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Обновление системного Ruby не защищает GitLab и GitHub Enterprise Server от уязвимости Ruby2Shell:s:15621802:e:1110-->
+<!----><!--2026-11-24 14:11:57-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/15/06/a1/1506a1d09e0d11cbd5db638e5dcad4a2.jpg" /><p>Привет, Хабр!<br><br>20–21 ноября НИУ ВШЭ провела в Москве двухдневный очный интенсив «Кибербезопасность как стратегия». От нас выступили президент ГК InfoWatch Наталья Касперская и руководитель группы консалтинга Илья Башкиров. Программа была ориентирована на топ-менеджеров, отвечающих за информационную безопасность и посвящена построению киберустойчивой организации — от оценки...</div>
+  <p class="titl"><a href="https://habr.com/ru/companies/infowatch/articles/1111862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111862">Эксперты InfoWatch выступили на интенсиве НИУ ВШЭ «Кибербезопасность как стратегия»</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Эксперты InfoWatch выступили на интенсиве НИУ ВШЭ Кибербезопасность как стратегия:s:15623101:e:1309-->
+<!----><!--2026-11-24 10:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Разработчики «Яндекс Пина» настаивают, что больше всего смысла в нем при постоянном ношении. И мы вынуждены с ними согласиться. Устройство легко закрепить на одежде, а заряда обычно хватает на рабочий день. Утром включаешь запись — и дальше можешь спокойно заниматься своими делами. Алиса сама подготовит расшифровки разговоров и краткие сводки, к которым можно вернуться в удобный момент. Заранее решать, что именно стоит запомнить, тоже не приходится. А важность сказанного, как мы все хорошо знаем, порой становится очевидной гораздо позже.</div>
+  <p class="titl"><a href="https://www.ixbt.com/ds/yandex-pin-review.html">Обзор носимого ИИ-диктофона «Яндекс Пин»</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор носимого ИИ-диктофона Яндекс Пин:s:15624603:e:1385-->
+<!----><!--2026-11-24 18:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Ocypus Gamma C54 ARGB подойдет для офисного компьютера (причем отнюдь не начального уровня) или недорогого домашнего, не претендующего всерьез на роль игрового. Ограниченные возможности для установки накопителей (до трех, один из которых 3,5-дюймовый) не являются сегодня чем-то необычным даже для более крупных корпусов, зато для видеокарт особых лимитов нет, разве что способ их установки единственный — горизонтальный. Есть три порта USB-A, причем лишь один из них USB 3.0, а разъема USB-C нет вовсе, что для современного корпуса весьма странно. Корпус явно бюджетный, но оснащен ARGB-контроллером и вентиляторами с подсветкой.</div>
+  <p class="titl"><a href="https://www.ixbt.com/supply/ocypus-gamma-c54-argb-review.html">Обзор недорогого корпуса Ocypus Gamma C54 ARGB под платы microATX и Mini-ITX</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор недорогого корпуса Ocypus Gamma C54 ARGB под платы microATX и Mini-ITX:s:15626108:e:1550-->
+<!----><!--2026-11-24 14:30:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">У полноразмерной стиральной машины Haier X9 HW105-B14387U1 современный внешний вид, неплохая вместимость и отличное качество стирки. 14 встроенных программ можно расширить множеством дополнительных на все случаи жизни: они доступны через встроенное мобильное приложение. Как и топовая модель Haier X11 HW120-BD14397SU1, которую мы рассматривали совсем недавно, наша машина оборудована прямым приводом, обеспечивающим тихую работу при стирке, полоскании и отжиме, системой вентиляции барабана и возможностью обработки белья ультрафиолетом. По сравнению с устройствами старшей линейки X11 стиральные машины серии X9 обладают незначительно меньшей вместимостью, но заметно более приятной ценой и более удобной, на наш взгляд, панелью управления.</div>
+  <p class="titl"><a href="https://www.ixbt.com/home/haier-x9-hw105-b14387u1-review.html">Обзор стиральной машины Haier X9 HW105-B14387U1 с системой вентиляции барабана</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор стиральной машины Haier X9 HW105-B14387U1 с системой вентиляции барабана:s:15627814:e:1781-->
+<!----><!--2026-11-24 19:18:32-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/misc/news/voices38_nabiraet_testirovschikov_dlya_proverki_novyh_vzlomov_igr_s_denuvo_obyavlen_masshtabnyj_nabor-1893541#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/KI4o0P_nfDj9mBxb8_DT4A.png"></a>На форуме CS RIN объявлен масштабный набор тестировщиков для Voices38, известного своей работой над обходом антипиратской защиты Denuvo. Инициатива может свидетельствовать о подготовке к расширенному тестированию новых взломов, однако конкретные игры и сроки их возможного...</div>
+  <p class="titl"><a href="https://www.playground.ru/misc/news/voices38_nabiraet_testirovschikov_dlya_proverki_novyh_vzlomov_igr_s_denuvo_obyavlen_masshtabnyj_nabor-1893541#utm_source=rss&utm_medium=referral&utm_campaign=news">Voices38 набирает тестировщиков для проверки новых взломов игр с Denuvo - объявлен масштабный набор</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Voices38 набирает тестировщиков для проверки новых взломов игр с Denuvo - объявлен масштабный набор:s:15629770:e:1409-->
+<!----><!--2026-11-24 19:11:02-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/misc/news/ken_kutaragi_rasskazal_kak_sotrudniki_sony_plakali_iz_za_sozdaniya_playstation-1893539#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/HQo-7g_m6SANGO4IAwSymg.jpeg"></a>Бывший глава Sony Computer Entertainment Кэн Кутараги в беседе с главным редактором The Game Business Кристофером Дрингом на конференции Game Republic New Horizons в британском Мидлсбро вспомнил атмосферу внутри корпорации перед запуском оригинальной PlayStation. По...</div>
+  <p class="titl"><a href="https://www.playground.ru/misc/news/ken_kutaragi_rasskazal_kak_sotrudniki_sony_plakali_iz_za_sozdaniya_playstation-1893539#utm_source=rss&utm_medium=referral&utm_campaign=news">Кэн Кутараги рассказал, как сотрудники Sony плакали из-за создания PlayStation</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Кэн Кутараги рассказал, как сотрудники Sony плакали из-за создания PlayStation:s:15631411:e:1259-->
+<!----><!--2026-11-24 19:20:43-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/mount_and_blade/news/originalnaya_mount_blade_poluchila_nativnyj_port_dlya_linux_macos_i_windows_x64_na_osnove_dekompilyatsii_koda-1893542#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/i7KIld48gWt3EqNZtIj8sA.png"></a>В репозитории mountandblade-decomp на GitHub разработчик Ноа Питерсон (NoahBPeterson) перевел проект декомпиляции оригинальной Mount & Blade версии 1.011 в статус playable и выпустил предварительную сборку v0.1.0 нативного порта. Изначально проект создавался для пересборки исполняемого файла...</div>
+  <p class="titl"><a href="https://www.playground.ru/mount_and_blade/news/originalnaya_mount_blade_poluchila_nativnyj_port_dlya_linux_macos_i_windows_x64_na_osnove_dekompilyatsii_koda-1893542#utm_source=rss&utm_medium=referral&utm_campaign=news">Оригинальная Mount & Blade получила нативный порт для Linux, macOS и Windows x64 на основе декомпиляции кода</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Оригинальная Mount Blade получила нативный порт для Linux, macOS и Windows x64 на основе декомпиляции кода:s:15632862:e:1435-->
+<!----><!--2026-11-24 21:44:54-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185006/"><img src="https://www.povarenok.ru/data/cache/2026nov/24/40/3249297_63493-640x480.jpg"></a>Тонкие блинчики из пшена — это необычное, но очень вкусное блюдо с характерной зернистой текстурой. Такие блинчики подходят тем, кто избегает глютена, а также для разнообразия повседневного рациона. Их мягкий, слегка сладковатый вкус прекрасно сочетается с различными добавками.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185006/">Блинчики пшенные</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Блинчики пшенные:s:15634525:e:1017-->
+<!----><!--2026-11-24 20:32:42-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185004/"><img src="https://www.povarenok.ru/data/cache/2026nov/22/35/3248888_80068-640x480.jpg"></a>Кто желает похрустеть? Приглашаю на сочный салат с дайконом, свежим огурчиком и крабовым мясом.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185004/">Салат с дайконом и крабовым мясом</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Салат с дайконом и крабовым мясом:s:15635627:e:708-->
+<!----><!--2026-11-24 21:10:33-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185005/"><img src="https://www.povarenok.ru/data/cache/2026nov/24/55/3249287_95174-640x480.jpg"></a>Очень вкусное блюдо для ужина выходного дня или праздника. По сути и приготовлению - это гуляш. Мясо получается мягким, очень ароматным. Мы ели с картофельным пюре. Соус ни у кого не остался на тарелке: либо собирали его пюре, либо вымазывали кусочком хлеба.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185005/">Праздничная свиная лопатка с красным вином (гуляш)</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Праздничная свиная лопатка с красным вином (гуляш):s:15636449:e:1031-->
+<!----><!--2026-07-05 07:02:06-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/akZFe1StahDLYxbv">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6a46457b54ad6a10cb6316ef_6a4646452564145841c4724f/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/akZFe1StahDLYxbv"><span class="inlbl">Джамал Ажигирей: что стало с кинозвездой боевиков «нулевых»?</span></a>
+    <i class="trow smaller2"><span class="inlbl">ЖИВАЯ СРЕДНЯЯ АЗИЯ</span></i>
+    <i class="trow smaller3">2026-07-05</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Если ваше детство пришлось на «нулевые», вы наверняка хорошо его помните. В то время многие отечественные кинематографисты дали «наш ответ» Брюсу Ли и Джеки Чану, и такие фильмы были весьма популярны. Но на фоне всех этих киношных ниндзя и летающих монахов выделялся один парень: спокойный, с пронзительным взглядом и техникой, от которой захватывало дух. Звали его Джамал Ажигирей. Джамал родился 14-го мая 1972-го года в Махачкале. По национальности он кумык – это один из коренных народов Дагестана, который принадлежит к тюркской группе и исторически проживает в центральной части республики...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Джамал Ажигирей что стало с кинозвездой боевиков нулевых:s:15637626:e:1983-->
+<!----><!--2026-11-21 15:15:00-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awGNAsd-fTJLeLrC">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b018d02c77e7d324b78bac2_6b018d0220b7d6526f76688b/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awGNAsd-fTJLeLrC"><span class="inlbl">Шесть спальных мест в прицепе длиной 3,7 метра: разбираем хитрую планировку NTR...</span></a>
+    <i class="trow smaller2"><span class="inlbl">ЗА РУЛЕМ</span></i>
+    <i class="trow smaller3">2026-11-21</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Производитель Hunter Nature представил модель NTR 4X – прицеп длиной всего 3,7 метра, который благодаря подъемной крыше и грамотной организации пространства способен разместить до шести человек. Концепция «4+2» распределяет спальные места по трем зонам: электрическая крыша дает полноценную двуспальную площадку, в передней части размещены две стационарные двухъярусные кровати, а в центре П-образная группа сидений с трансформируемым столом превращается в еще одно двуспальное место. Четверо путешественников...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Шесть спальных мест в прицепе длиной 3,7 метра разбираем хитрую планировку NTR 4X:s:15639753:e:1837-->
+<!----><!--2026-11-23 05:55:36-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awOrOdpA9EOJnst6">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b03ab39da40f443899ecb7a_6b03ab7287851a5c7de0482b/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awOrOdpA9EOJnst6"><span class="inlbl">Человек за портретом вождя: как Бортко раскрыл образ Сталина в новом сериале</span></a>
+    <i class="trow smaller2"><span class="inlbl">РЕН ТВ</span></i>
+    <i class="trow smaller3">2026-11-23</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Странное решение издательства "Просвещение": авторы школьного пособия по чтению для учеников третьего класса подвергли цензуре Александра Сергеевича Пушкина. Из стихотворения "Зимний вечер" вымарали знаменитые строки, обращенные к Арине Родионовне: "Выпьем с горя, где же кружка? Сердцу будет веселей". В издательстве решили сослаться на приказы Минпросвещения, которые устанавливают запрет на распространение информации, побуждающей детей к употреблению алкоголя. Под этот запрет подпадает львиная доля...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Человек за портретом вождя как Бортко раскрыл образ Сталина в новом сериале:s:15641771:e:1834-->
+<!----><!--2026-11-20 06:16:34-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/av6znUkr7WSMgy2t">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afeb39d492bed648c832dad_6aff292fea3ff22b551785d1/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/av6znUkr7WSMgy2t"><span class="inlbl">Китайцы называют нас боевым народом. Зашла в русский магазин в Пекине</span></a>
+    <i class="trow smaller2"><span class="inlbl">ПУТЕШЕСТВИЯ С ФОТОКАМЕРОЙ</span></i>
+    <i class="trow smaller3">2026-11-20</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Над входом на синей вывеске крупно написано Russia, рядом медведь в шарфе машет лапой, а чуть ниже по-русски выведено «Ура!». И все это в самом центре Пекина, в старом квартале, среди красный фонариков, черепичных крыш, резных фасадов квартала хутунов. В какой-то момент кажется, что это какая-то декорация. Над резным фасадом старого Пекина всё это смотрится как декорация к другому фильму. 19 ноября РБК сообщил, что россияне стали чаще бронировать новогодние туры в Китай и Вьетнам. При этом и сами...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Китайцы называют нас боевым народом. Зашла в русский магазин в Пекине:s:15643783:e:1828-->
+<!----><!--2026-07-15 10:01:13-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/alFBFJ2vqAcu6bAQ">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6a5141149dafa8072ee9b010_6a5142187cd0c57ca12c5a2a/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/alFBFJ2vqAcu6bAQ"><span class="inlbl">Топ-10: Лучшие боевые самолëты мира</span></a>
+    <i class="trow smaller2"><span class="inlbl">ОРУЖЕЙНОЕ СОДРУЖЕСТВО</span></i>
+    <i class="trow smaller3">2026-07-15</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Авиация остаётся одним из ключевых элементов военной мощи государств, а истребители — её остриём: именно они определяют способность страны контролировать воздушное пространство и демонстрировать силу на больших расстояниях. За десятилетия развития боевой авиации в мире появилось множество моделей самолётов, но лишь некоторые из них смогли не просто заявить о себе, а надолго закрепиться на вооружении десятков стран, выдержав испытание временем, конфликтами и сменой технологических эпох. Перед вами...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Топ-10 Лучшие боевые самол ты мира:s:15645777:e:1788-->
+<!----><!--2026-11-24 08:04:32-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awR67pbDcxvBaKBh">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b047aee96c3731bc168a061_6b051aa7ab2c62327ad76ab0/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awR67pbDcxvBaKBh"><span class="inlbl">Кто может получить 3 000 ₽ на продукты в «Пятёрочке»? Что для этого нужно и как...</span></a>
+    <i class="trow smaller2"><span class="inlbl">МАРШРУТЫ ВЫГОДНЫХ ПУТЕШЕСТВИЙ</span></i>
+    <i class="trow smaller3">2026-11-24</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">До 30 ноября можно подать заявку на бесплатную карту ПСБ и получить сертификат на продукты. Одной заявки для этого мало. Изучили акцию и рассказали, что нужно чтобы забрать 3000 рублей Допустим, вы зашли в магазин за продуктами на неделю. На кассе вышло 1 200 ₽. Вы оплачиваете их новой картой ПСБ, забираете продукты, а позже вам на почту присылают сертификат ещё на 3 000 ₽. Его можно потратить в «Пятёрочке». Именно так устроена ноябрьская акция по дебетовой карте от банк ПСБ. Обслуживание по карте бесплатное...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Кто может получить 3 000 на продукты в Пятёрочке Что для этого нужно и как не потерять сертификат еще при оформлении. Изучили акцию:s:15647664:e:1871-->
+<!----><!--2026-11-24 09:02:32-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awUiw6ssYjJ65a6g">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0522c3ab2c62327ae5aea0_6b05230496c3731bc169a3a9/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awUiw6ssYjJ65a6g"><span class="inlbl">В 2027 году россияне будут меньше покупать: ЦБ озвучил свой прогноз</span></a>
+    <i class="trow smaller2"><span class="inlbl">ВЕЛИКОРОСС</span></i>
+    <i class="trow smaller3">2026-11-24</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Наступающий 2027 год обещает стать периодом заметного замедления потребительской активности в России, согласно прогнозам Центрального банка. Это предсказание, хотя и не предвещает полного упадка, указывает на грядущие перемены, которые, вероятнее всего, сильнее всего отразятся на тех, кто находится в нижней части доходной шкалы. Для многих домохозяйств поддержание привычного уровня потребления уже сейчас становится непростой задачей, и ожидаемое охлаждение спроса может лишь усугубить эту тенденцию...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/В 2027 году россияне будут меньше покупать ЦБ озвучил свой прогноз:s:15649809:e:1820-->
+<!----><!--2026-11-24 13:50:00-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awVvI8d-fTJLjVQQ">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b056f23c77e7d324b8d5410_6b056f23a0e9c15ea270b659/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awVvI8d-fTJLjVQQ"><span class="inlbl">Штраф за занятую зарядку: BYD взыскал с водителя штраф</span></a>
+    <i class="trow smaller2"><span class="inlbl">АВТО MAIL</span></i>
+    <i class="trow smaller3">2026-11-24</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">BYD начал штрафовать тех, кто задерживается у его сверхбыстрых зарядок Flash Charger. Первый известный случай произошел в Китае: водитель получил штраф 300 юаней (около 3,7 тысячи рублей) за то, что оставил машину подключенной после окончания зарядки, сообщает CarNewsChina. Тариф за простой — 3 юаня в минуту (около 37 рублей). Он включается через 15 минут после завершения сессии, а суточный потолок — те же 300 юаней. Выходит, автомобиль простоял у станции почти два часа: за это время обычный электромобиль можно зарядить до 100 процентов не один раз...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Штраф за занятую зарядку BYD взыскал с водителя штраф:s:15651786:e:1829-->
+<!----><!--2026-10-27 12:02:47-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/at80d-3q8R0fojXq">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6adf3477edeaf11d1fa235ea_6adf362bcba82619cb192d1d/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/at80d-3q8R0fojXq"><span class="inlbl">Как понять, что на смартфоне включена скрытая переадресация звонков и СМС:...</span></a>
+    <i class="trow smaller2"><span class="inlbl">PEDANT.RU</span></i>
+    <i class="trow smaller3">2026-10-27</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Если на вашем телефоне кто-то тайно настроил переадресацию, ваши входящие звонки (в том числе от банка с кодами подтверждения) могут уходить на чужой номер. Обычно это делают либо ревнивые партнеры, получившие доступ к телефону на пару минут, либо телефонные мошенники, которые хитростью заставили вас набрать странную комбинацию клавиш. Проверить смартфон можно прямо сейчас, не копаясь в сложных настройках.  Откройте обычную «звонилку» (набор номера) и введите по очереди две безопасные комбинации...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Как понять, что на смартфоне включена скрытая переадресация звонков и СМС проверка за 1 минуту:s:15653749:e:1819-->
+<!----><!--2026-11-24 17:12:23-->
+<div class="yb">
+  <div class="rss mw_f scroll yaplakal">Не мое, с соседнего ресурса...<br>Но обхохотался ... <br><br><a href="https://www.yaplakal.com/forum2/topic3145244.html" target="_blank"><img src="https://r00.yaplakal.ru/pics/pics_preview/9/9/1/21425199.jpg" border="0"></a></div>
+  <p class="titl"><a href="https://www.yaplakal.com/forum2/topic3145244.html">Хуанг, такой Хуанг</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.yaplakal.com/news.xml">ЯПлакал</a></i></div>
+</div><!--n:Блоги/Хуанг, такой Хуанг:s:15655779:e:608-->
+<!----><!--2026-11-25 06:49:34-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/nazvano-razrastayusheesya-v-podmoskove-opasnoe-rastenie-25-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/25/03/7023656/1ff19f2b141a1dfb81c28c151541b4dd75553f7f.jpg"></a>Научный сотрудник кафедры биогеографии географического факультета МГУ имени М. В. Ломоносова Никита Кадетов в беседе с РИА Новости назвал опасное растение, разрастающееся в Московской области.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/nazvano-razrastayusheesya-v-podmoskove-opasnoe-rastenie-25-11-2026.htm">Облепиха крушиновидная вошла в список опасных инвазивных видов для Подмосковья</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Облепиха крушиновидная вошла в список опасных инвазивных видов для Подмосковья:s:15656458:e:1092-->
+<!----><!--2026-11-25 00:03:49-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/lyudi/na-borisovskikh-prudakh-spasli-muzhchinu-24-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/24/21/7023648/67617edfd221695b427e643ce1d91cf21f302817.jpg"></a>В Москве на Борисовских прудах спасли тонувшего мужчину. Об этом в своем официальном Telegram-канале сообщил Департамент по делам гражданской обороны, чрезвычайным ситуациям и пожарной безопасности (ГОЧСиПБ) столицы.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/lyudi/na-borisovskikh-prudakh-spasli-muzhchinu-24-11-2026.htm">ГОЧСиПБ: На Борисовских прудах спасли мужчину, его госпитализировали с переохлаждением</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/ГОЧСиПБ На Борисовских прудах спасли мужчину, его госпитализировали с переохлаждением:s:15657761:e:1114-->
+<!----><!--2026-11-25 03:19:36-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/avtomobilistov-moskvy-prizvali-peresest-na-metro-25-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/25/00/7023653/64bcfa15cde3647609613c788c2a86acf6e49607.jpg"></a>Департамент транспорта и развития дорожно-транспортной инфраструктуры Москвы призвал всех жителей столицы 25 ноября по возможности оставить автомобили дома. Пост был опубликован в официальном Telegram-канале Департамента.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/avtomobilistov-moskvy-prizvali-peresest-na-metro-25-11-2026.htm">Дептранс Москвы призвал водителей оставить машины дома из-за сильного снегопада</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Дептранс Москвы призвал водителей оставить машины дома из-за сильного снегопада:s:15659099:e:1127-->
+<!----><!--2026-11-25 04:31:25-->
+<div class="yb">
+  <div class="rss mw_f scroll prosto_linux">По умолчанию SSH-сервер в Linux настроен так, чтобы обеспечить максимальную совместимость, но не максимальную безопасность. Как только ваш сервер (например, Fedora Server 44 или Ubuntu Server) получает доступ в интернет, он практически сразу подвергается атакам ботов, которые перебирают пароли к учетной записи root. Чтобы защитить сервер, необходимо выполнить базовую, но критически важную настройку: перейти на [&#8230;]
+<p><a href="https://prosto-linux.ru/bezopasnost-ssh-nastrojka-klyuchej-zapret-root-logina-i-smena-porta.html" rel="nofollow">Источник</a></p></div>
+  <p class="titl"><a href="https://prosto-linux.ru/bezopasnost-ssh-nastrojka-klyuchej-zapret-root-logina-i-smena-porta.html">Безопасность SSH: настройка ключей, запрет root-логина и смена порта</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://prosto-linux.ru/feed">Prosto Linux</a></i></div>
+</div><!--n:Технологии/Безопасность SSH настройка ключей, запрет root-логина и смена порта:s:15660438:e:1359-->
+<!----><!--2026-11-25 00:44:05-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803408><img src="https://i.artfile.ru/s/1803408_251126_78_ArtFile_ru.jpg"></a><br>Разрешение 2560x1440<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 25.11.2026 - 00:44</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=22">Раздел Фэнтези (дракон, кристаллы, скалы, колонны, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Фэнтези (дракон, кристаллы, скалы, колонны, ):s:15661963:e:647-->
+<!----><!--2026-11-25 00:44:34-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803410><img src="https://i.artfile.ru/s/1803410_251126_70_ArtFile_ru.jpg"></a><br>Разрешение 3424x1960<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 25.11.2026 - 00:44</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=22">Раздел Фэнтези (девушка, эльфийка, блондинка, наряд, чулки, цветы, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Фэнтези (девушка, эльфийка, блондинка, наряд, чулки, цветы, ):s:15662736:e:675-->
+<!----><!--2026-11-25 00:44:19-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803409><img src="https://i.artfile.ru/s/1803409_251126_99_ArtFile_ru.jpg"></a><br>Разрешение 3840x2160<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 25.11.2026 - 00:44</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=22">Раздел Фэнтези (девушка, наряд, вода, озеро, горы, лес, деревья, осень, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Фэнтези (девушка, наряд, вода, озеро, горы, лес, деревья, осень, ):s:15663565:e:681-->
+<!----><!--2026-11-25 14:59:44-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/4f/6e/6d/4f6e6d3cf42fc6a08a478052b1689be9.png" /><p>Сегодня вышло обновление Umbera, и в нём звонки через Tor. Написать в списке изменений «IP скрыт» легко, а мне хотелось проверить это на живом телефоне. Сделал два звонка одному человеку, с Tor и без, и через adb без рута смотрел, куда стучится приложение, а на сервере писал tcpdump. В обычном звонке телефоны сразу обменялись всеми адресами, включая публичный IPv6. Через Tor наружу...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1112332/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112332">Позвонил через Tor и подсмотрел за собственным телефоном</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Позвонил через Tor и подсмотрел за собственным телефоном:s:15664406:e:1215-->
+<!----><!--2026-11-25 14:52:29-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/72/74/a8/7274a82a9cc8ec2b3200f7450fd0c178.jpeg" /><p>Одно изображение, одна русская реплика и пять секунд видео.&nbsp; Задача — оживить картинку так, чтобы персонаж произнес заранее озвученную мной реплику. Для этого модели нужно воспроизвести артикуляцию, синхронизировать её с аудио и  при этом сохранить узнаваемость персонажа. </p><p>Я решил потестировать опенсорсные генераторы говорящих аватаров, но проделать это на персонажах...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1112328/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112328">Оживляем картинки: тест аватаров от Kandinsky, Wan, InfiniteTalk и FantasyTalking</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Оживляем картинки тест аватаров от Kandinsky, Wan, InfiniteTalk и FantasyTalking:s:15665772:e:1253-->
+<!----><!--2026-11-25 14:45:20-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/a7/df/33/a7df333ac4109d3fb74ceaa5700b2dd5.png" /><p>Если в основе генерации лежит вероятностное предсказание последовательности символов, откуда берётся способность применять математические алгоритмы? И почему модель, которая только что решила сложное уравнение, иногда ошибается при сравнении двух десятичных дробей?</p> <a...</div>
+  <p class="titl"><a href="https://habr.com/ru/companies/speshu_ai/articles/1112272/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112272">Если ИИ не мыслит, как он решает математические задачи: разбираем механику вычислений в нейросетях</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Если ИИ не мыслит, как он решает математические задачи разбираем механику вычислений в нейросетях:s:15667185:e:1151-->
+<!----><!--2026-11-25 14:30:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Семь режимов, включая конвекцию и гриль, полноразмерная камера на 72 литра и пять уровней — для семьи, которая готовит регулярно и помногу, это оптимальный вариант. В ходе тестов мы готовили мясо и овощи, в том числе на двух противнях одновременно, выпекали штрудель и каждый раз получали неизменно отличный результат. Духовка стабильно держит заданную температуру, а замеченный нами в процессе измерений умеренный перепад температуры по плоскости противня не отразился на готовых блюдах. Всё доходило равномерно, без пригоревших краев и сырых середин. Заявленный паспортный максимум — 250 °C, но в положении нагрева Max камера разгоняется до 300—328 °C.</div>
+  <p class="titl"><a href="https://www.ixbt.com/home/rondell-reo-6471-bg-review.html">Обзор встраиваемого духового шкафа Rondell REO 6471 BG</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор встраиваемого духового шкафа Rondell REO 6471 BG:s:15668565:e:1602-->
+<!----><!--2026-11-25 09:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Asus ProArt B850-Creator WiFi Neo — не самая дорогая (по современным меркам) материнская плата на чипсете среднего уровня для платформы AMD AM5. Разъемов USB4 или других высокоскоростных портов у платы нет, но имеются USB 3.2 Gen2×2 и более медленные. Слотов формата PCIe х16 аж три штуки (не все, конечно, полноскоростные), слотов M.2 для установки SSD — три, из них два полноскоростные и с радиаторами. Сетевые возможности включают два проводных контроллера 5 Гбит/с и беспроводной Wi-Fi 7 + Bluetooth 5.4.</div>
+  <p class="titl"><a href="https://www.ixbt.com/platform/asus-proart-b850-creator-wifi-neo-review.html">Обзор материнской платы Asus ProArt B850-Creator WiFi Neo на чипсете AMD B850</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор материнской платы Asus ProArt B850-Creator WiFi Neo на чипсете AMD B850:s:15670301:e:1295-->
+<!----><!--2026-11-25 19:01:19-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/misc/news/entuziast_prevratil_playstation_5_pro_v_pk_s_zhidkostnym_ohlazhdeniem-1893827#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/BTdzbr4AnwhXiPvhjuU_IA.jpeg"></a>Швейцарский YouTube-энтузиаст Нико превратил PlayStation 5 Pro в кастомную сборку с жидкостным охлаждением и сделал это с впечатляющей точностью.</div>
+  <p class="titl"><a href="https://www.playground.ru/misc/news/entuziast_prevratil_playstation_5_pro_v_pk_s_zhidkostnym_ohlazhdeniem-1893827#utm_source=rss&utm_medium=referral&utm_campaign=news">Энтузиаст превратил PlayStation 5 Pro в ПК с жидкостным охлаждением</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Энтузиаст превратил PlayStation 5 Pro в ПК с жидкостным охлаждением:s:15671752:e:1043-->
+<!----><!--2026-11-25 18:52:55-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/misc/news/arcade_archives_dirt_dash_uzhe_dostupna_s_zaezdami_po_opasnym_trassam-1893825#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/-L3etm5q-VHrZPqAw-uDcQ.jpeg"></a>Hamster выпустила Arcade Archives Dirt Dash - аркадную гоночную игру, в которой предстоит мчаться по опасным дорогам от городских улиц до заснеженных гор.</div>
+  <p class="titl"><a href="https://www.playground.ru/misc/news/arcade_archives_dirt_dash_uzhe_dostupna_s_zaezdami_po_opasnym_trassam-1893825#utm_source=rss&utm_medium=referral&utm_campaign=news">Arcade Archives Dirt Dash уже доступна с заездами по опасным трассам</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Arcade Archives Dirt Dash уже доступна с заездами по опасным трассам:s:15672967:e:1043-->
+<!----><!--2026-11-25 19:01:23-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/misc/news/rasshirenie_adobe_acrobat_dlya_google_chrome_podozrevayut_v_uskorennom_iznose_ssd_bolee_300_gb_operatsij_zapisi_za_tri_dnya-1893828#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/5WzvUCKlpzPESsnXt-WsAg.jpeg"></a>После недавнего скандала, связанного с чрезмерной записью данных на SSD графическими драйверами AMD и NVIDIA, выяснилось, что даже seemingly безобидные расширения браузеров могут способствовать преждевременному износу накопителей. Один из пользователей Windows 11 обнаружил подозрительно высокую...</div>
+  <p class="titl"><a href="https://www.playground.ru/misc/news/rasshirenie_adobe_acrobat_dlya_google_chrome_podozrevayut_v_uskorennom_iznose_ssd_bolee_300_gb_operatsij_zapisi_za_tri_dnya-1893828#utm_source=rss&utm_medium=referral&utm_campaign=news">Расширение Adobe Acrobat для Google Chrome подозревают в ускоренном износе SSD - более 300 ГБ операций записи за три дня</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Расширение Adobe Acrobat для Google Chrome подозревают в ускоренном износе SSD - более 300 ГБ операций записи за три дня:s:15674176:e:1508-->
+<!----><!--2026-11-25 23:19:17-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185011/"><img src="https://www.povarenok.ru/data/cache/2026nov/25/19/3249402_45236-640x480.jpg"></a>Знакомые всем фаршированные перцы, но открытые и с сырной корочкой.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185011/">Перцы-лодочки с краснодарским рисом и фаршем</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Перцы-лодочки с краснодарским рисом и фаршем:s:15675936:e:678-->
+<!----><!--2026-11-25 13:24:11-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185009/"><img src="https://www.povarenok.ru/data/cache/2026nov/24/10/3249295_73636-640x480.jpg"></a>Знаю-знаю, на сайте много рецептов маринованного лука. Я предлагаю попробовать ещё один. С клюквой. Очень приятный на вкус лук подойдёт к мясным и рыбным блюдам, к супам, борщам, бутербродам и салатам. Рецепт нашла на кулинарном сайте.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185009/">Лук, маринованный с клюквой</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Лук, маринованный с клюквой:s:15676749:e:948-->
+<!----><!--2026-11-25 03:32:41-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185008/"><img src="https://www.povarenok.ru/data/cache/2026nov/25/07/3249312_45128-640x480.jpg"></a>Начинаем продумывать меню к Новому году.
+А я заглянула в свою кулинарную тетрадь, которую вела в 80-е и обнаружила там рецепт этого салата. 
+Салат &quot;Влашский&quot; из легендарного ресторана &quot;Прага&quot;. В нём его любили заказывать под крепкие напитки или шампанское, а также для того, чтобы разыгрался аппетит. Рецептов...</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185008/">Салат "Влашский" с яблоком</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Салат Влашский с яблоком:s:15677800:e:1100-->
+<!----><!--2026-10-06 15:03:24-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/asTiKB-0JDPEB9Fa">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6ac4e2281fb42433c407d15a_6ac4e25d5bf3d5320cee627a/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/asTiKB-0JDPEB9Fa"><span class="inlbl">Квашеная капуста на зиму в банках для длительного хранения.</span></a>
+    <i class="trow smaller2"><span class="inlbl">ИЗ КАЗАХСТАНА В РОССИЮ. ТАТЬЯНА ВОЛГА.</span></i>
+    <i class="trow smaller3">2026-10-06</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">**Ингредиенты:** - Белокочанная капуста – 1 кг - Морковь – 100 г - Каменная соль (без йода и добавок) – 20 г (1 ст. л. без горки) - Сахар (по желанию) – 1 ч. л. - Лавровый лист – 2–3 шт. - Чёрный перец горошком – 5–7 шт. **Приготовление:** 1. Нашинкуйте капусту тонкой соломкой. Морковь натрите на крупной тёрке. 2. Смешайте овощи в миске, добавьте соль и сахар. Аккуратно перемешайте и слегка помните руками, чтобы капуста начала выделять сок. 3. Плотно уложите смесь в стерилизованные банки, утрамбовывая каждый слой...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Квашеная капуста на зиму в банках для длительного хранения.:s:15678999:e:1835-->
+<!----><!--2026-11-21 22:23:27-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awHvvjTgv3nkb1ln">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b01efbe34e0bf79e46f5967_6b01efbe7b92a35b7f2decc7/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awHvvjTgv3nkb1ln"><span class="inlbl">АвтоВАЗ начнет продажи нового флагманского кроссовера Lada Azimut уже 1 декабря</span></a>
+    <i class="trow smaller2"><span class="inlbl">АВТОНОВОСТИ ДНЯ</span></i>
+    <i class="trow smaller3">2026-11-21</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">«АвтоВАЗ» объявил точную дату начала продаж нового флагманского кроссовера LADA Azimut в России — он состоится 1 декабря 2026 года. Как сообщил президент концерна Максим Соколов на «Транспортной неделе», первые автомобили уже едут к дилерам, а продажи начнутся в большинстве автосалонов марки. «Продажи LADA Azimut в большинстве дилерских центров нашей страны начнутся с 1 декабря, автовозы с новыми автомобилями уже в пути», — сказал Максим Соколов. Как уточнили в пресс-службе «АвтоВАЗа», сейчас завод выпускает около 50-ти «Азимутов» в сутки...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/АвтоВАЗ начнет продажи нового флагманского кроссовера Lada Azimut уже 1 декабря:s:15680982:e:1894-->
+<!----><!--2026-07-05 05:00:27-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/ake9r7q5zUfO1_WB">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6a47bdafbab9cd47ced7f581_6a47bdf44072a95d2c7b8782/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/ake9r7q5zUfO1_WB"><span class="inlbl">Почему опытные садоводы удаляют нижние листья у капусты и что это даёт?</span></a>
+    <i class="trow smaller2"><span class="inlbl">НАШ УЮТНЫЙ ДОМ</span></i>
+    <i class="trow smaller3">2026-07-05</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Выращивание капусты всегда требует внимания и соблюдения ряда важных правил, которые помогут получить действительно качественный урожай. Знаете ли вы, что удаление нижних листьев у капусты — одна из таких процедур, мало кто уделяет ей должное внимание? В этой статье я расскажу, почему этот простой приём помогает избежать многих трудностей и получить упругие и полезные кочаны.  Нижние листья у капусты — не просто декоративная зелень, они играют определённую роль, но порой становятся причиной проблем...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Почему опытные садоводы удаляют нижние листья у капусты и что это даёт:s:15683052:e:1836-->
+<!----><!--2026-11-25 18:01:23-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awbymjR_KkzDRyHE">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b06f29a347f2a4cc34721c4_6b06f7a3412ff90ddd903c66/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awbymjR_KkzDRyHE"><span class="inlbl">Модно и доступно: 5 трендов зимы 2027, которые подойдут абсолютно всем</span></a>
+    <i class="trow smaller2"><span class="inlbl">ОЛЬГА ВОЛКОНСКАЯ | СТИЛИСТ</span></i>
+    <i class="trow smaller3">2026-11-25</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">А знаете ли вы, что внимание к моде — это живая форма любопытства, которая держит ум в тонусе? Те, кто следит за модой, встречают перемены с интересом и азартом: "Что из этого мое, а что — нет?". Главное — чтобы интерес не превращался в гонку за тем, чтобы не отстать, и в зависимость от чужого мнения. Один из вариантов большого тренда зимы 2027 на меховые изделия — это шубы и пальто из каракуля или его имитации.  Если пушистые фактуры уже стали привычными, то рельефный мех с характерными завитками делает образ на их фоне более небанальным...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Модно и доступно 5 трендов зимы 2027, которые подойдут абсолютно всем:s:15685056:e:1902-->
+<!----><!--2026-11-21 15:49:01-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awGQKTl6DS7m4T2P">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b019029397a0d2ee6e13d8f_6b0190faab2c62327a9f4ce9/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awGQKTl6DS7m4T2P"><span class="inlbl">Шарлен, Шарлотта Казираги и Беатриче Борромео: кто оделся лучше всех на главном...</span></a>
+    <i class="trow smaller2"><span class="inlbl">СТИЛЬ С АННОЙ КИТЧ</span></i>
+    <i class="trow smaller3">2026-11-21</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">19 ноября княжеская семья Монако собралась на праздновании Национального дня княжества. Это одно из самых торжественных событий года, когда практически вся семья Гримальди появляется вместе. И, конечно, прекрасная возможность рассмотреть образы самых стильных представительниц европейских монарших домов. В программе были традиционная служба Te Deum в Кафедральном соборе Монако, официальная церемония во дворце и приветствие жителей княжества с балкона. Особенным этот день стал для детей князя Альбера...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Шарлен, Шарлотта Казираги и Беатриче Борромео кто оделся лучше всех на главном празднике Монако:s:15687119:e:1860-->
+<!----><!--2026-11-20 22:02:36-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awBnUJEffUU0qQox">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b006750911f7d4534a90a31_6b006801a4264217cee193e9/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awBnUJEffUU0qQox"><span class="inlbl">Названа лучшая авиакомпания мира на 2027 год</span></a>
+    <i class="trow smaller2"><span class="inlbl">ЯНДЕКС ПУТЕШЕСТВИЯ</span></i>
+    <i class="trow smaller3">2026-11-20</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">В первой десятке нового рейтинга лучших авиакомпаний мира 2027 года не оказалось ни одного европейского перевозчика. Исследование подготовил журнал TIME совместно с платформой Statista и компанией OAG на основе трёхлетних опросов пассажиров и данных о пунктуальности рейсов. В сентябре консалтинговая компания Skytrax также представила рейтинг лучших залов ожидания в аэропортах мира на основе опроса путешественников из более чем 100 стран. Первое место среди лаунжей бизнес-класса занял зал катарской Qatar Airways в Дохе, а на второй строчке расположился зал Air Canada в канадском Йеллоунайфе...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Названа лучшая авиакомпания мира на 2027 год:s:15689194:e:1922-->
+<!----><!--2026-10-31 18:05:16-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/auYEYuAcSRbSCL0X">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6ae60462e01c4916d208bd17_6ae60462a4770073881e170f/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/auYEYuAcSRbSCL0X"><span class="inlbl">Что врачи советуют проверить при частых головокружениях</span></a>
+    <i class="trow smaller2"><span class="inlbl">КЛУБ ЗДОРОВЬЯ И ДОЛГОЛЕТИЯ</span></i>
+    <i class="trow smaller3">2026-10-31</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">После 50 лет каждый из нас хотя бы раз сталкивался с ощущением «плывущей земли» под ногами или внезапной дурнотой при резком подъеме с кресла. Многие списывают это на усталость или магнитные бури, но врачи предупреждают: организм не подает сигналы просто так. Головокружение — это не болезнь, а симптом, который может указывать на скрытые сбои в работе систем, обеспечивающих питание головного мозга. В этом возрасте важно научиться отличать обычную секундную потерю равновесия от состояний, требующих немедленного медицинского вмешательства...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Что врачи советуют проверить при частых головокружениях:s:15691233:e:1903-->
+<!----><!--2026-11-24 20:11:00-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awXIuSaAsBK9GHEB">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b05c8b92680b012bd187101_6b05c8b9d48ca10b64a11716/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awXIuSaAsBK9GHEB"><span class="inlbl">Создатели Atomic Heart показали тизер MMO The Cube — игру переименовали</span></a>
+    <i class="trow smaller2"><span class="inlbl">IXBT GAMES</span></i>
+    <i class="trow smaller3">2026-11-24</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Теперь о связи новинки с Atomic Heart легко понять. Недавно студия Mundfish, известная по Atomic Heart, напомнила о своём новом проекте. Разработчики опубликовали тизер The Cube и объявили о смене названия. Теперь это Atomic Heart: The CUBE. Концепция игры остаётся прежней: это MMO (многопользовательский) RPG-шутер, в котором сочетается «уникальное построение мира, интригующий нарратив и захватывающие квесты». Разработчики обещают живой мир, который будет полон запоминающихся героев, а также будут разнообразные противники, в том числе могущественные боссы, и различные биомы...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Создатели Atomic Heart показали тизер MMO The Cube игру переименовали:s:15693279:e:1880-->
+<!----><!--2026-08-27 06:01:49-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/aD2VjVDhxW54Wd68">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_683d958d50e1c56e7859debc_6a70a4c5261cc919f9b9490f/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/aD2VjVDhxW54Wd68"><span class="inlbl">«Вульффоморгенталер»: Ироничные карикатуры о людях и мифических персонажах в...</span></a>
+    <i class="trow smaller2"><span class="inlbl">СМЕШНЫЕ КАРТИНКИ</span></i>
+    <i class="trow smaller3">2026-08-27</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">В очень большом количестве подборок комиксов и карикатур в этом блоге встречаются работы героев сегодняшней статьи - дуэта авторов, работающих над проектом WuMo. Оно и неудивительно, эта серия существует уже давно, тем для юмора там охвачено очень много, да и в целом эти карикатуры стабильно получаются смешными. Надеюсь, что они понравятся и вам! WuMo (англ. «Вумо») - это серия юмористических комиксов, созданная датскими авторами - сценаристом Микаэлем Вульффом (Mikael Wulff) и художником Андерсом Моргенталером (Anders Morgenthaler)...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Вульффоморгенталер Ироничные карикатуры о людях и мифических персонажах в комиксах дуэта датских авторов:s:15695306:e:1876-->
+<!----><!--2026-06-27 08:33:58-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/ajw029iljQq9-Yz5">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6a3c34dbd8a58d0abdf98cf9_6a3c359c5526c776bc95981a/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/ajw029iljQq9-Yz5"><span class="inlbl">Эволюция веры: как христианство, созданное в IV веке, изменило учение Иисуса</span></a>
+    <i class="trow smaller2"><span class="inlbl">СКАЗЫ ИСТОРИИ</span></i>
+    <i class="trow smaller3">2026-06-27</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Если бы Иисус из Назарета оказался в современном храме, он был бы весьма озадачен пышностью обрядов и сложной иерархией. Иисус не создавал институциональную религию в том виде, в котором мы её знаем. Он не основывал «церкви» в современном понимании (греческое слово «экклесия» означает «собрание» или «община», а не здание), не служил литургий в парчовых облачениях, не исповедовал и не причащал, не крестил и не венчал, не пел акафисты с тропарями и кондаками, не учреждал праздников в честь святых,...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Эволюция веры как христианство, созданное в IV веке, изменило учение Иисуса:s:15697417:e:1826-->
+<!----><!--2026-11-24 14:38:00-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awV3O8d-fTJLjYe0">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b05773bc77e7d324b8d87b4_6b05773b20b7d6526f76fccd/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awV3O8d-fTJLjYe0"><span class="inlbl">Мужчина нашёл в петербургском парке 2 млн рублей и может оставить их себе</span></a>
+    <i class="trow smaller2"><span class="inlbl">ФОНТАНКА.РУ</span></i>
+    <i class="trow smaller3">2026-11-24</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Прогулка в парке сделала петербуржца миллионером, однако путь к деньгам лежал через судебное разбирательство. О деталях тяжбы за бесхозную находку 24 ноября сообщила Дарья Лебедева, глава объединенной пресс-службы судов города. В конце ноября прошлого года Владимир, несмотря на утреннюю спешку, обратил внимание на ничейную сумку. Внутри лежали два миллиона рублей. Насколько велик был соблазн промолчать, не уточняется, но мужчина сразу же позвонил в соответствующие органы. Полиция разыскивала владельца, но безрезультатно...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Мужчина нашёл в петербургском парке 2 млн рублей и может оставить их себе:s:15699418:e:1875-->
+<!----><!--2026-11-26 03:00:06-->
+<div class="yb">
+  <div class="rss mw_f scroll yaplakal">Ну так как всем понравилась предыдущая тема про автофестиваль во Львове, решил сделать подборку по самому городу. <br><br>Все фото мои и защищены авторскими правами. Ну что выбралось, то выбралось.<br><br> Многое уже не помню, но попробую комментить.<br><br> Жаль не могу пиво сфоткать, но бутылку сохранил)) Город офигенный, тематика фото очень разная, от двориков и кафе до музея и панорам. <br><br>Примерно 40 штук <br><br><a href="https://www.yaplakal.com/forum43/topic3145749.html" target="_blank"><img src="https://r00.yaplakal.ru/pics/pics_preview/4/9/3/21428394.jpg" border="0"></a></div>
+  <p class="titl"><a href="https://www.yaplakal.com/forum43/topic3145749.html">Львов. 2018</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.yaplakal.com/news.xml">ЯПлакал</a></i></div>
+</div><!--n:Блоги/Львов. 2018:s:15701465:e:1233-->
+<!----><!--2026-11-26 03:43:39-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/v-podmoskovnoi-promzone-proizoshel-pozhar-26-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/26/00/7023962/8475bac61310f2701f8ca7073ab5a4e03557baa7.jpg"></a>Главное управление МЧС России по Московской области сообщило о возгорании в нежилом здании, расположенном в промышленной зоне «Силикатная» городского округа Котельники.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/v-podmoskovnoi-promzone-proizoshel-pozhar-26-11-2026.htm">МЧС: В Котельниках в промзоне произошел пожар</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/МЧС В Котельниках в промзоне произошел пожар:s:15702753:e:958-->
+<!----><!--2026-11-26 03:51:12-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/lyudi/v-moskve-devushka-bez-prav-na-arendovannoi-mashine-sbila-peshekhoda-26-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/26/00/7023965/204c72f235a0f60595e471f4349eeacb503d9111.jpg"></a>Прокуратура Москвы проинформировала о дорожно-транспортном происшествии на юге столицы, в результате которого пострадал пешеход. Согласно предварительным данным, опубликованным в официальном канале ведомства на платформе «Макс», инцидент произошел на 6-й Радиальной улице.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/lyudi/v-moskve-devushka-bez-prav-na-arendovannoi-mashine-sbila-peshekhoda-26-11-2026.htm">Прокуратура: В Москве девушка без прав на арендованной машине сбила пешехода</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Прокуратура В Москве девушка без прав на арендованной машине сбила пешехода:s:15703856:e:1262-->
+<!----><!--2026-11-26 03:57:18-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/moskvicham-napomnili-pravila-bezopasnosti-vo-vremya-meteli-i-gololeda-26-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/26/00/7023966/cb7e505c80699cfa91ceb08d621dad16779143bd.jpg"></a>В четверг на территории столицы ожидаются неблагоприятные метеорологические явления, включая порывы ветра, локальные снегопады и образование гололедицы. В связи с этим Департамент по делам гражданской обороны, чрезвычайным ситуациям и пожарной безопасности Москвы (ГОЧСиПБ) на странице во «ВКонтакте» напомнил основные правила безопасности.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/moskvicham-napomnili-pravila-bezopasnosti-vo-vremya-meteli-i-gololeda-26-11-2026.htm">Департамент ГОЧСиПБ напомнил москвичам правила безопасности в метель и гололед</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Департамент ГОЧСиПБ напомнил москвичам правила безопасности в метель и гололед:s:15705322:e:1397-->
+<!----><!--2026-11-26 00:53:06-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803458><img src="https://i.artfile.ru/s/1803458_261126_45_ArtFile_ru.jpg"></a><br>Разрешение 1927x1080<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 26.11.2026 - 00:53</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=22">Раздел Фэнтези (дерево, склоны, дома, город, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Фэнтези (дерево, склоны, дома, город, ):s:15706930:e:635-->
+<!----><!--2026-11-26 00:53:16-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803459><img src="https://i.artfile.ru/s/1803459_261126_16_ArtFile_ru.jpg"></a><br>Разрешение 3200x1828<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 26.11.2026 - 00:53</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=22">Раздел Фэнтези (замок, мост, закат, деревья, озеро, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Фэнтези (замок, мост, закат, деревья, озеро, ):s:15707679:e:647-->
+<!----><!--2026-11-26 14:52:51-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/f6/e4/b4/f6e4b4bf8c9cd2798a74b9ffbf775dbc.webp" /><p>Бизнес предложил допустить независимые лаборатории до&nbsp;проверок ИИ‑систем на&nbsp;полигонах, то есть в&nbsp;специальных средах. Это поможет заказчикам и владельцам информсистем оценить возможные риски использования нейросетей и принять решение о&nbsp;внедрении. Если ИИ‑система проходит проверку, способна справляться с&nbsp;определёнными задачами и соблюдает требования безопасности...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1112786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112786">В России предложили создать систему независимой проверки доверенного ИИ</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/В России предложили создать систему независимой проверки доверенного ИИ:s:15708452:e:1288-->
+<!----><!--2026-11-26 14:40:12-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/53/b5/19/53b5192f0451404eb53526ca9835bd3e.png" /><p>В первой смете моего гаражного эксперимента появилась установка за 3,6 млн рублей. Её задача состояла в том, чтобы напылить на кремний алюминий для трёх электродов. Для микросхемы с сотней соединений я бы ещё понял эту покупку. У меня задача скромнее: сделать один транзистор, подвести к нему провода и увидеть, как напряжение на затворе меняет ток стока.</p><p>В 2009 году Джери...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1112782/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112782">Можно ли сделать кремниевый транзистор в гараже без вакуумной установки?</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Можно ли сделать кремниевый транзистор в гараже без вакуумной установки:s:15709923:e:1260-->
+<!----><!--2026-11-26 14:36:07-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/f3/48/43/f348439393c2b320390b0e5f6779848b.png" /><p>Расшифровка на ИИ превращает записи звонков и встреч в текст с разметкой, кто что сказал, а языковая модель делает из него протокол, оценку разговора или запись в CRM. Это практическое руководство: три типовых сценария (колл-центр, встречи и продажи), выбор схемы и модели, требования к железу, наши замеры точности, опыт собственного анализатора встреч и ответы на частые вопросы...</div>
+  <p class="titl"><a href="https://habr.com/ru/companies/itglobalcom/articles/1112780/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112780">Расшифровка звонков и встреч на базе ИИ</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Расшифровка звонков и встреч на базе ИИ:s:15711365:e:1230-->
+<!----><!--2026-11-26 09:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">У ноутбука Acer резвый процессор Intel Core 7 240H, адекватная игровая видеокарта, 16 ГБ памяти, работающей в двухканальном режиме, и SSD вместимостью 1 ТБ. Плюс хороший набор портов для подключения периферии, поддержка проводной сети, кенсингтонский замок и клавиатура с цифровым блоком. Без доступа к электрической розетке можно набирать текст в течение почти пяти часов. В целом, это дееспособный игровой ноутбук, уверенно справляющийся со всеми испытаниями в среде реальных приложений и современных игр. А цена у него ниже, чем у конкурентов.</div>
+  <p class="titl"><a href="https://www.ixbt.com/mobilepc/acer-nitro-v16-n26q12-review.html">Обзор игрового ноутбука Acer Nitro V16 N26Q12</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор игрового ноутбука Acer Nitro V16 N26Q12:s:15712716:e:1373-->
+<!----><!--2026-11-26 14:30:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Xiaomi представила в России две модели: Xiaomi 18 Pro и Xiaomi 18 Pro Max. Обе получили дополнительный дисплей на задней панели, камеры Leica и аппаратную защиту экрана от любопытных посторонних взглядов. Модель 18 Pro рассчитана на тех, кому важен компактный корпус, а 18 Pro Max предлагает крупный экран, более ёмкий аккумулятор и несколько дополнительных возможностей. Рассказываем, как всё это устроено и за что предлагается доплатить.</div>
+  <p class="titl"><a href="https://www.ixbt.com/infopages/xiaomi-18-pro-xiaomi-18-pro-max.html">Уже в России: зачем Xiaomi 18 Pro и 18 Pro Max второй экран и чем ещё интересны новые флагманы</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Уже в России зачем Xiaomi 18 Pro и 18 Pro Max второй экран и чем ещё интересны новые флагманы:s:15714204:e:1244-->
+<!----><!--2026-11-26 14:50:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Dreame F21 Pro — качественный и хорошо сделанный пылесос начального уровня с отличным качеством навигации и удобным мобильным приложением — главными составляющими эффективной уборки. Лидар и фронтальная камера помогают устройству мгновенно ориентироваться в сложной обстановке, избегать препятствий и собирать мусор в самых труднодоступных участках дома. Фирменное приложение позволяет гибко настроить регулярную уборку, не отвлекаясь в дальнейшем на запуск робота вручную: от пользователя требуется только время от времени опорожнять контейнер для мусора, доливать воду в резервуар и следить за чистотой салфетки, щеток и датчиков.</div>
+  <p class="titl"><a href="https://www.ixbt.com/home/dreame-f21-pro-review.html">Обзор робота-пылесоса Dreame F21 Pro</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор робота-пылесоса Dreame F21 Pro:s:15715646:e:1542-->
+<!----><!--2026-11-26 19:19:56-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/rust/news/facepunch_otlozhila_platnuyu_kastomizatsiyu_personazhej_v_rust_iz_za_opasenij_za_edinoobrazie_vneshnosti-1894148#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/a3Kf0mv7t6tbRd4n8PVzJA.png"></a>Студия Facepunch сообщила, что решила повременить с внедрением системы кастомизации персонажей в Rust. Изначально разработчики хотели дать игрокам возможность менять внешность, если она их не устраивает, но опасались, что в итоге все персонажи станут одинаковыми...</div>
+  <p class="titl"><a href="https://www.playground.ru/rust/news/facepunch_otlozhila_platnuyu_kastomizatsiyu_personazhej_v_rust_iz_za_opasenij_za_edinoobrazie_vneshnosti-1894148#utm_source=rss&utm_medium=referral&utm_campaign=news">Facepunch отложила платную кастомизацию персонажей в Rust из-за опасений за единообразие внешности</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Facepunch отложила платную кастомизацию персонажей в Rust из-за опасений за единообразие внешности:s:15717292:e:1400-->
+<!----><!--2026-11-26 19:14:49-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/no_mans_sky/news/hello_games_anonsirovala_vozvraschenie_ekspeditsij_no_mans_sky_i_rasskazala_o_planah_na_2027_god-1894147#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/WDj6kjAN0Ovekh8DQfjOig.png"></a>Студия Hello Games опубликовала обращение к сообществу, в котором подвела итоги года No Man's Sky и анонсировала праздничные мероприятия. За прошедшие двенадцать месяцев игра получила пять крупных обновлений - Remnant, Xeno Arena, Swarm, Cosmos и...</div>
+  <p class="titl"><a href="https://www.playground.ru/no_mans_sky/news/hello_games_anonsirovala_vozvraschenie_ekspeditsij_no_mans_sky_i_rasskazala_o_planah_na_2027_god-1894147#utm_source=rss&utm_medium=referral&utm_campaign=news">Hello Games анонсировала возвращение экспедиций No Man's Sky и рассказала о планах на 2027 год</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Hello Games анонсировала возвращение экспедиций No Man's Sky и рассказала о планах на 2027 год:s:15718925:e:1310-->
+<!----><!--2026-11-26 18:59:18-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/misc/news/sotrudniki_rockstar_games_progolosovali_protiv_priznaniya_profsoyuza_kompaniya_vystupila_s_zayavleniem-1894143#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/5T-tT8WIXBsmXTM4R-cU1w.png"></a>Сотрудники британских подразделений Rockstar Games проголосовали против соглашения о признании профсоюза IWGB Game Workers Union. Против выступили 75,3% участников голосования, тогда как за признание профсоюза высказались 24,7%. После объявления результатов компания опубликовала официальное заявление.</div>
+  <p class="titl"><a href="https://www.playground.ru/misc/news/sotrudniki_rockstar_games_progolosovali_protiv_priznaniya_profsoyuza_kompaniya_vystupila_s_zayavleniem-1894143#utm_source=rss&utm_medium=referral&utm_campaign=news">Сотрудники Rockstar Games проголосовали против признания профсоюза - компания выступила с заявлением</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Сотрудники Rockstar Games проголосовали против признания профсоюза - компания выступила с заявлением:s:15720447:e:1449-->
+<!----><!--2026-11-26 16:09:01-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185018/"><img src="https://www.povarenok.ru/data/cache/2026nov/22/48/3248864_59708-640x480.jpg"></a>Блюдо палестинской кухни, сабанех или рагу из бараньих фрикаделек, шпината и нута известно благодаря своему насыщенному вкусу и простоте исполнения. Оно сочетает в себе пряные бараньи фрикадельки с нежным нутом и тушеной зеленью в ароматном бульоне с соусом &quot;адха&quot;.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185018/">Рагу из баранины, шпината и нута</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Рагу из баранины, шпината и нута:s:15722133:e:1027-->
+<!----><!--2026-11-26 21:21:41-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185020/"><img src="https://www.povarenok.ru/data/cache/2026nov/26/32/3249568_89757-640x480.jpg"></a>Полюбившийся нашей семье хлеб на закваске 100% гидратации с вяленой клюквой делаю по выходным, т. к. требует времени и внимания. Очень понятное и вкусное сочетание. Это именно хлеб, не булочка!
+Если вы работаете с пшеничной закваской, то рекомендую попробовать. Рецепт профессиональный, все ингредиенты указаны в гаммах</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185020/">Шоколадный хлеб с шоколадными каплями и клюквой</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Шоколадный хлеб с шоколадными каплями и клюквой:s:15723272:e:1140-->
+<!----><!--2026-11-26 17:39:13-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185019/"><img src="https://www.povarenok.ru/data/cache/2026nov/26/35/3249546_12677-640x480.jpg"></a>Снеки из тыквы — это отличная идея для полезного перекуса! Снеки, приготовленные в духовке — позволяет сохранить пользу, аромат и вкус овоща. 
+Такое блюдо можно презентовать гостям, собравшимся за праздничным столом — смотрится оно действительно весьма эффектно. Для снеки лучше всего подходят мускатные сорта: баттернат, кабоча,...</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185019/">Снеки из тыквы, приготовленные в духовке</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Снеки из тыквы, приготовленные в духовке:s:15724554:e:1156-->
+<!----><!--2026-10-31 16:47:19-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/auW-PeDRN1wZAEn2">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6ae5be3de0d1375c190049f6_6ae5ec45d2f43220dc860faa/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/auW-PeDRN1wZAEn2"><span class="inlbl">🌿 Петрушка или укроп: что полезнее есть каждый день?</span></a>
+    <i class="trow smaller2"><span class="inlbl">ФИТНЕС С GOODLOOKER</span></i>
+    <i class="trow smaller3">2026-10-31</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Петрушка и укроп – привычная зелень, которую мы добавляем в салаты, супы, гарниры и другие блюда. Они придают пище аромат, делают ее вкуснее и помогают разнообразить рацион. Но какая зелень полезнее? Петрушка считается особенно богатой витамином C, а укроп содержит свои ценные вещества. Давайте сравним их состав и выясним, кому стоит отдать предпочтение. Регулярное добавление зелени в блюда – простой способ разнообразить рацион. При этом не стоит рассчитывать, что несколько веточек зелени восполнят все потребности организма в витаминах...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Петрушка или укроп что полезнее есть каждый день:s:15725838:e:1869-->
+<!----><!--2026-11-24 18:31:28-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awWuZiaAsBK9F9aH">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b05ae662680b012bd17d687_6b05ae669d327f0eb045ccd4/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awWuZiaAsBK9F9aH"><span class="inlbl">Меню Суворова: как великий полководец укреплял тело едой и закаливанием</span></a>
+    <i class="trow smaller2"><span class="inlbl">РОССИЙСКАЯ ГАЗЕТА</span></i>
+    <i class="trow smaller3">2026-11-24</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Александру Васильевичу Суворову скоро исполнится 300 лет, и хотя круглая дата будет отмечаться в 2030 году, подготовка уже идет полным ходом. Пока музеи и киностудии готовят выставки и фильмы, московские рестораторы решили поднять архивы и воссоздать суворовский обед. И это не просто гастрономический аттракцион: рацион Суворова - окно в историю русской культуры и быта XVIII века, а еще любопытный опыт человека, который из болезненного ребенка с помощью закаливания, физнагрузок и здоровой еды превратил себя в полководца, не знавшего поражений...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Меню Суворова как великий полководец укреплял тело едой и закаливанием:s:15727835:e:1912-->
+<!----><!--2026-11-07 21:03:49-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/auw2mnKKmiqeYngK">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6aec369a728a9a2a9e62780a_6aec369d7997df2856d988c5/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/auw2mnKKmiqeYngK"><span class="inlbl">Почему в СССР делали пододеяльники с отверстием посередине?</span></a>
+    <i class="trow smaller2"><span class="inlbl">ОКНО В РОССИЮ</span></i>
+    <i class="trow smaller3">2026-11-07</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Пододеяльники с вырезом в виде ромба или квадрата – одни из самых узнаваемых предметов советского быта. У этого дизайна было сразу несколько вполне рациональных объяснений. ЭЛЕОНОРА ГОЛЬДМАН Пододеяльники во всем мире стали шить только после Второй Мировой войны, когда стало развиваться фабричное массовое производство тканей. До того вместо них использовали простынь, к которой пристегивали одеяло (обычное шерстяное). Чехлы для одеял были известны, в основном, в странах с холодным климатом, однако это не было распространено повсеместно...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Почему в СССР делали пододеяльники с отверстием посередине:s:15729917:e:1884-->
+<!----><!--2026-06-09 08:38:36-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/ZbJeByOr4186ptSE">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_65b25e0723abe35f3aa6d484_65b2671fd021d969f4687eaa/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/ZbJeByOr4186ptSE"><span class="inlbl">Тест: угадаете значение слов из сказок Пушкина?</span></a>
+    <i class="trow smaller2"><span class="inlbl">БЕРЕЧЬ РЕЧЬ</span></i>
+    <i class="trow smaller3">2026-06-09</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Я когда-то рассказывала вам об устаревших словах из сказок Пушкина. Даже если не читали мои статьи, ничего страшного. Проверите свои знания, а это всегда интересно. Кто читал — проверите, как усвоили. Напоминаю, что правильные ответы находятся в разделе с соответствующим названием, который появится после объявления результата. 💡Этот тест был создан больше года назад и всё это время лежал в черновиках...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Тест угадаете значение слов из сказок Пушкина:s:15731949:e:1600-->
+<!----><!--2026-11-26 16:30:27-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awg1FDTgv3nkitCB">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b08351434e0bf79e48ad081_6b083514d48ca10b64a191d2/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awg1FDTgv3nkitCB"><span class="inlbl">В Китае представили человекоподобного робота с 1500 датчиками осязания</span></a>
+    <i class="trow smaller2"><span class="inlbl">НАУКА</span></i>
+    <i class="trow smaller3">2026-11-26</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Китайская компания XPeng представила человекоподобного робота IRON, рассчитанного на выполнение практических задач в магазинах и других рабочих пространствах. Его оснастили 76 степенями свободы и более чем 1500 датчиками осязания, которые помогают машине чувствовать прикосновения. О разработке компания сообщила 25 ноября на мероприятии XPeng AI Day. Датчики покрывают более 80% основных участков тела робота. Благодаря им IRON сможет точнее взаимодействовать с предметами и окружающими людьми. За работу искусственного интеллекта и управление движениями отвечают три фирменных чипа Turing...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/В Китае представили человекоподобного робота с 1500 датчиками осязания:s:15733672:e:1950-->
+<!----><!--2026-10-22 22:28:40-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/atpkL8YN6FQznQpU">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6ada642fc60de854339d0a54_6ada642fc60de854339d0a55/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/atpkL8YN6FQznQpU"><span class="inlbl">Сшил комбинезон из кусков джинсы</span></a>
+    <i class="trow smaller2"><span class="inlbl">ТОТ САМЫЙ, СЫН МАМИНОЙ ПОДРУГИ / IN.ONECOPY</span></i>
+    <i class="trow smaller3">2026-10-22</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1"></div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Сшил комбинезон из кусков джинсы:s:15735789:e:879-->
+<!----><!--2026-11-10 03:05:25-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/avHMJPd6QxLR0LeF">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6af1cc24f77a4312d1d0b785_6af1ecd919d7f91c24e48984/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/avHMJPd6QxLR0LeF"><span class="inlbl">Угадайте актёра по фильмам. Тест</span></a>
+    <i class="trow smaller2"><span class="inlbl">НАЗАД В СССР</span></i>
+    <i class="trow smaller3">2026-11-10</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Приветствую читателей канала «Назад в СССР»! У каждого любителя советского кино есть свои любимые актёры, чьи фильмы можно пересматривать бесконечно. Мы хорошо помним их героев, любимые реплики, забавные ситуации и даже самые незначительные подробности знакомых сюжетов. За долгие годы эти картины стали настолько близкими, что порой достаточно услышать название, чтобы перед глазами возникли целые сцены. Но одно дело — помнить фильм от начала до конца, и совсем другое — вспомнить, в каких ещё картинах снимались полюбившиеся артисты...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Угадайте актёра по фильмам. Тест:s:15736766:e:1820-->
+<!----><!--2026-11-25 15:45:44-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awbZGzTgv3nkhs8_">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b06d91b34e0bf79e486cf3f_6b06d91bd48ca10b64a14a08/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awbZGzTgv3nkhs8_"><span class="inlbl">В России появился новый полноприводный кроссовер за 2,5 млн рублей</span></a>
+    <i class="trow smaller2"><span class="inlbl">MOTOR.RU</span></i>
+    <i class="trow smaller3">2026-11-25</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Российский бренд Tenet раскрыл стоимость кроссовера T4L в полноприводном исполнении. Автомобиль будет предлагаться клиентам в двух комплектациях — «Актив» за 2 504 000 рублей и «Прайм» за 2 670 000 рублей. У дилеров новинка калужской сборки появится до конца года. Как подсчитал журнал Motor, переднеприводная версия модели оценивается в диапазоне от 2 344 000 до 2 494 000 рублей. Полноприводный T4L оснащается 1,5-литровым турбированным мотором мощностью 147 л.с. и 7-ступенчатым «роботом». Переднеприводная...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/В России появился новый полноприводный кроссовер за 2,5 млн рублей:s:15738684:e:1771-->
+<!----><!--2026-11-16 08:58:31-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/atdbBQB-hDZSyjqD">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6ad75b05007e843652ca3a83_6ae60c1e4d27f64e5d66e8ee/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/atdbBQB-hDZSyjqD"><span class="inlbl">Почему рвётся мениск: дело не в том, ЧТО вы делаете, а в том, КАК</span></a>
+    <i class="trow smaller2"><span class="inlbl">САМ СЕБЕ ОРТОПЕД. СПБ.</span></i>
+    <i class="trow smaller3">2026-11-16</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Представьте обычное движение. Вы поднимаетесь по лестнице. Или встаёте со стула. Или поворачиваетесь, чтобы взять сумку. Ничего экстремального. А потом — щелчок. Зацеп. Боль. Колено «заклинивает». Вы не падали. Не играли в футбол. Не прыгали с высоты. Просто повернулись. А мениск — порвался.  Как так? И почему у одного человека то же самое движение проходит бесследно, а у другого заканчивается в кабинете травматолога? Разберёмся. И вы удивитесь, как мало это связано со спортом — и как много с тем, как работает всё ваше тело целиком...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Почему рвётся мениск дело не в том, ЧТО вы делаете, а в том, КАК:s:15740614:e:1877-->
+<!----><!--2026-11-23 22:15:51-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awR4cMsp5G6Y5eE-">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b047870cb29e46e98e5e13e_6b04904ea4264217ce48d1d3/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awR4cMsp5G6Y5eE-"><span class="inlbl">Какую верхнюю одежду выбрать на зиму 2026/27: гид стилиста</span></a>
+    <i class="trow smaller2"><span class="inlbl">ОКСАНА САМАРИНА</span></i>
+    <i class="trow smaller3">2026-11-23</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Каждую осень начинается одно и то же: ленты пестрят кричащими заголовками «Срочно выбросьте этот пуховик!» и «Без шубы в пол вы не переживете декабрь». Я за разумный гардероб и против слепого скупания всего подряд. Зима в России долгая, и верхняя одежда должна не только быть модной, а реально греть и подходить под ритм жизни. Я пересмотрела осенне-зимние показы 2026/27 (от Prada и Miu Miu до Saint Laurent) и зимние коллекции наших брендов. Главный вывод радует: мода наконец-то повернулась лицом к реальной погоде...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Какую верхнюю одежду выбрать на зиму 2026 27 гид стилиста:s:15742642:e:1798-->
+<!----><!--2026-07-06 18:38:04-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/aktF05ZRblxhFH1f">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6a4b45d396516e5c61147d5f_6a4bc9eae935fd57e52a25e9/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/aktF05ZRblxhFH1f"><span class="inlbl">Зачем быку вставляют кольцо в нос. И почему их нет у коров</span></a>
+    <i class="trow smaller2"><span class="inlbl">ПОПУЛЯРНАЯ НАУКА</span></i>
+    <i class="trow smaller3">2026-07-06</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Взрослый племенной бык весит как небольшая легковушка и, если решил рвануть, делает это быстрее, чем человеку хотелось бы проверить на практике.  Десять крепких мужиков, повиснув на верёвке за рога, такую махину не остановят (были реальные примеры в истории) — верёвка за рога быстро превращается не в управление, а в коллективное катание по двору. Для того, чтобы управлять быком, еще в бронзовом веке кольцо и придумали. Кольцо - это пульт управления. Носовая перегородка у крупного рогатого скота очень чувствительна - тонкий хрящ густо пронизан нервными окончаниями...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Зачем быку вставляют кольцо в нос. И почему их нет у коров:s:15744578:e:1927-->
+<!----><!--2026-11-27 07:40:37-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/manul-i-pandy-obradovalis-snegu-v-moskovskom-zooparke-27-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/27/04/7024304/615125eea0f0d2ed8c723a840c533c0eb8a0e2a5.jpg"></a>В Московском зоопарке многие животные восприняли появление снега с энтузиазмом. Об этом ТАСС рассказали в пресс-службе учреждения.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/manul-i-pandy-obradovalis-snegu-v-moskovskom-zooparke-27-11-2026.htm">ТАСС: Манул и панды обрадовались снегу в Московском зоопарке</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/ТАСС Манул и панды обрадовались снегу в Московском зоопарке:s:15746648:e:937-->
+<!----><!--2026-11-27 02:46:50-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/moskvicham-rasskazali-o-pogode-v-nachale-dekabrya-27-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/26/23/7024296/784a3eed699b45b02b6436adf0648fcf2e6de940.jpg"></a>Температура в российской столице в ночь на 1 декабря опустится до минус 10 градусов из-за блокирующего антициклона. Об этом ТАСС рассказала ведущий научный сотрудник Гидрометцентра Людмила Паршина.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/moskvicham-rasskazali-o-pogode-v-nachale-dekabrya-27-11-2026.htm">Паршина: В Москве с 1 декабря прогнозируют морозы до минус 10 градусов</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Паршина В Москве с 1 декабря прогнозируют морозы до минус 10 градусов:s:15747758:e:1064-->
+<!----><!--2026-11-27 06:21:09-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/v-podmoskove-vrachi-spasli-pensionera-s-razryvom-anevrizmy-bryushnoi-aorty-27-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/27/03/7024299/75493c05eb968faae765a51bf815c58e1c3a7d2d.jpg"></a>В Долгопрудном сосудистые хирурги спасли 72-летнего пенсионера с разрывом аневризмы брюшной аорты. Об этом пишет пресс-служба Министерства здравоохранения Московской области в Telegram-канале.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/v-podmoskove-vrachi-spasli-pensionera-s-razryvom-anevrizmy-bryushnoi-aorty-27-11-2026.htm">В Подмосковье врачи спасли 72-летнего пенсионера с разрывом аневризмы брюшной аорты</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/В Подмосковье врачи спасли 72-летнего пенсионера с разрывом аневризмы брюшной аорты:s:15749010:e:1128-->
+<!----><!--2026-11-27 10:05:25-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803518><img src="https://i.artfile.ru/s/1803518_271126_86_ArtFile_ru.jpg"></a><br>Разрешение 1920x1080<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 27.11.2026 - 10:05</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=27">Раздел Мультфильмы (корабли, река, скалы, лес, осень, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Мультфильмы (корабли, река, скалы, лес, осень, ):s:15750355:e:651-->
+<!----><!--2026-11-27 10:04:41-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803516><img src="https://i.artfile.ru/s/1803516_271126_91_ArtFile_ru.jpg"></a><br>Разрешение 2560x1440<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 27.11.2026 - 10:04</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=29">Раздел Векторная графика (природа, пейзаж, закат, горы, лес, река, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Векторная графика (природа, пейзаж, закат, горы, лес, река, ):s:15751136:e:674-->
+<!----><!--2026-11-27 10:05:11-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803517><img src="https://i.artfile.ru/s/1803517_271126_82_ArtFile_ru.jpg"></a><br>Разрешение 2048x1696<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=16350>НИНЭЛЬ</a> 27.11.2026 - 10:05</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=19">Раздел Музыка (Stray Kids кпоп, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Музыка (Stray Kids кпоп, ):s:15751963:e:601-->
+<!----><!--2026-11-27 14:53:06-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/e0/82/69/e0826942c043a01bb6866c74c22ebd44.jpg" /><p>Минцифры опубликовало <a href="https://regulation.gov.ru/projects/173286/" rel="noopener nofollow">проект постановления Правительства «Об утверждении Правил подтверждения соответствия больших фундаментальных моделей искусственного интеллекта законодательству Российской Федерации и традиционным российским духовно-нравственным ценностям»</a>.</p><p>Еще раз: это не регламент общественной...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1113336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113336">Видит ли «Алиса» сны о Чайнике Рассела?</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Видит ли Алиса сны о Чайнике Рассела:s:15752647:e:1175-->
+<!----><!--2026-11-27 14:50:30-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/4e/ad/80/4ead807953b79a5b65bd27ee28178169.png" /><p>Недавно мне понадобилась простая пластиковая проставка для крепления вентилятора процессорного кулера. Обычно я бы открыл Tinkercad или другой CAD-редактор, потратил 5–10 минут на замеры и моделирование, а затем отправил деталь на 3D-принтер.</p><p>Но стало интересно: а сможет ли ChatGPT на модели GPT-6 сделать то же самое по обычному техническому заданию?</p><p>Результат получился...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1112948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112948">10 минут в CAD против 3 часов с GPT-6: эксперимент с 3D-моделированием проставки для вентилятора</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/10 минут в CAD против 3 часов с GPT-6 эксперимент с 3D-моделированием проставки для вентилятора:s:15753937:e:1280-->
+<!----><!--2026-11-27 14:50:31-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/69/e3/f1/69e3f11e5e25249d9dc11e5b156e4f50.png" /><p>PVS-Studio для Java был испытан на независимом наборе тестов OWASP Benchmark, проверяющем способности SAST-инструментов находить дефекты безопасности в коде. Какие результаты показал PVS-Studio, как шёл процесс тестирования и какие доработки анализатора понадобились — приглашаю прочитать далее.</p> <a...</div>
+  <p class="titl"><a href="https://habr.com/ru/companies/pvs-studio/articles/1113334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113334">Как PVS-Studio для Java набрал 77% на OWASP Benchmark</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Как PVS-Studio для Java набрал 77 на OWASP Benchmark:s:15755428:e:1052-->
+<!----><!--2026-11-27 14:25:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">На основе системы жидкостного охлаждения Ocypus Omega L36 Ultra Eng Limited можно создать условно бесшумный компьютер, оснащенный процессором типа Intel Core i9-13900K, если потребление процессора под максимальной нагрузкой не будет превышать 220 Вт, а температура внутри корпуса не повысится выше 44 °C, и это с ограничением в 80 °C на максимальную температуру процессора. В целом результаты тестов соответствуют другим трех- и даже некоторым двухсекционным моделям. Основной же фишкой Ocypus Omega L36 Ultra Eng Limited следует считать дизайн дополнительного блока с вентилятором VRM и дисплеем.</div>
+  <p class="titl"><a href="https://www.ixbt.com/platform/ocypus-omega-l36-ultra-eng-limited-review.html">Обзор коллекционной трехсекционной системы жидкостного охлаждения Ocypus Omega L36 Ultra Eng Limited</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор коллекционной трехсекционной системы жидкостного охлаждения Ocypus Omega L36 Ultra Eng Limited:s:15756595:e:1528-->
+<!----><!--2026-11-27 09:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">У этой модели три камеры с системой NoFrost, подсветкой и точной регулировкой температуры во всех трех зонах, а отдельная универсальная камера с собственной дверцей может использоваться как в качестве фреш-зоны, так и в виде дополнительного морозильного отделения. Холодильник понравился нам впечатляющим объемом, удобной конструкцией полок и ящиков и неплохой для такого большого устройства экономичностью.</div>
+  <p class="titl"><a href="https://www.ixbt.com/home/hyundai-cs6073fv-2-review.html">Обзор трехкамерного (side-by-side) холодильника Hyundai CS6073FV</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор трехкамерного (side-by-side) холодильника Hyundai CS6073FV:s:15758332:e:1166-->
+<!----><!--2026-11-26 19:00:00-->
+<div class="yb">
+  <div class="rss mw_f scroll ixbt_tech">Экономичность у Gigabyte P650G PCIE 5.1 (GP-P650G PG5) на момент тестирования этой модели оказалась самой высокой в группе блоков питания мощностью 550-650 Вт. Акустическая эргономика не самая лучшая, но для обычного компьютера (с типовым набором компонентов) она вполне достаточная, заметного дискомфорта вплоть до 600 Вт не ощущается, а до 300 Вт блок работает относительно тихо для жилого помещения в дневное время суток. В целом получился вполне работоспособный и недорогой БП, если у вас нет к нему завышенных требований и вы не собираетесь выжимать все 650 Вт мощности.</div>
+  <p class="titl"><a href="https://www.ixbt.com/supply/gigabyte-p650g-pcie-51-review.html">Обзор блока питания Gigabyte P650G PCIE 5.1 (GP-P650G PG5)</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.ixbt.com/export/articles.rss">iXBT.com</a></i></div>
+</div><!--n:Технологии/Обзор блока питания Gigabyte P650G PCIE 5.1 (GP-P650G PG5):s:15759641:e:1412-->
+<!----><!--2026-11-27 19:04:28-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/spider-man_3_the_game/news/najdennyj_na_garazhnoj_rasprodazhe_prototip_spider_man_3_dlya_xbox_360_i_ishodnyj_kod_dlya_ps3_okazalis_v_otkrytom_dostupe-1894388#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/J0JhKTtBdNh49Rfl-9etEQ.png"></a>В сети впервые за 13 лет появился полностью рабочий ранний прототип экшена Spider-Man 3 для консоли Xbox 360, собранный в 2006 году за год до релиза игры, а также утекший исходный код версии для PlayStation...</div>
+  <p class="titl"><a href="https://www.playground.ru/spider-man_3_the_game/news/najdennyj_na_garazhnoj_rasprodazhe_prototip_spider_man_3_dlya_xbox_360_i_ishodnyj_kod_dlya_ps3_okazalis_v_otkrytom_dostupe-1894388#utm_source=rss&utm_medium=referral&utm_campaign=news">Найденный на гаражной распродаже прототип Spider-Man 3 для Xbox 360 и исходный код для PS3 оказались в открытом доступе</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Найденный на гаражной распродаже прототип Spider-Man 3 для Xbox 360 и исходный код для PS3 оказались в открытом доступе:s:15761177:e:1367-->
+<!----><!--2026-11-27 19:00:30-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/subnautica_2/news/novyj_dnevnik_razrabotchikov_subnautica_2_posvyaschyon_muzyke_i_zvukovoj_atmosfere-1894387#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/i1RladPZN9yr7GL6jl0P2A.jpeg"></a>Subnautica 2 готовится к выходу обновления Early Access Update 2, которое разработчики называют самым масштабным расширением игры.</div>
+  <p class="titl"><a href="https://www.playground.ru/subnautica_2/news/novyj_dnevnik_razrabotchikov_subnautica_2_posvyaschyon_muzyke_i_zvukovoj_atmosfere-1894387#utm_source=rss&utm_medium=referral&utm_campaign=news">Новый дневник разработчиков Subnautica 2 посвящён музыке и звуковой атмосфере</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Новый дневник разработчиков Subnautica 2 посвящён музыке и звуковой атмосфере:s:15762805:e:1074-->
+<!----><!--2026-11-27 18:50:38-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/labyrinthine/news/dlya_kooperativnogo_horrora_labyrinthine_anonsirovali_dopolnenie_lost_in_the_sands-1894386#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/Ez9A4neW7yaEwx3e_k_Pfg.jpeg"></a>Авторы кооперативного хоррора Labyrinthine представили дополнение Lost in the Sands. Оно отправит игроков в Древний Египет, добавит новые карты, головоломки, врагов и косметические предметы.</div>
+  <p class="titl"><a href="https://www.playground.ru/labyrinthine/news/dlya_kooperativnogo_horrora_labyrinthine_anonsirovali_dopolnenie_lost_in_the_sands-1894386#utm_source=rss&utm_medium=referral&utm_campaign=news">Для кооперативного хоррора Labyrinthine анонсировали дополнение Lost in the Sands</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Для кооперативного хоррора Labyrinthine анонсировали дополнение Lost in the Sands:s:15764075:e:1180-->
+<!----><!--2026-11-27 22:03:27-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185029/"><img src="https://www.povarenok.ru/data/cache/2026nov/27/10/3249802_70819-640x480.jpg"></a>Решение выкладывать или нет этот рецепт складывалось, как паззл. В начале - видео из Пинтерест. В закладки, на &quot;подумаю&quot;. Потом рилс коллеги с мастер-класса на детском дне рождения. Счастливые детские мордашки и не менее довольные взрослые, которым было точно так же вкусно и интересно. Третьей деталькой стала забавная...</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185029/">Грибы зефирные</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Грибы зефирные:s:15765444:e:1092-->
+<!----><!--2026-11-27 22:06:13-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185030/"><img src="https://www.povarenok.ru/data/cache/2026nov/27/02/3249843_11076-640x480.jpg"></a>Яблоки, запеченные в аэрогриле, - это вкусный и полезный десерт, который можно приготовить за считанные минуты. Лучше использовать яблоки твердых сортов, чтобы во время запекания они сохранили форму. Кусочек масла придаст легкий сливочный вкус, а корица и сахар сладость и аромат.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185030/">Яблоки в аэрогриле</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Яблоки в аэрогриле:s:15766617:e:1018-->
+<!----><!--2026-11-27 13:32:00-->
+<div class="yb">
+  <div class="rss mw_f scroll povarenok"><a href="https://www.povarenok.ru/recipes/show/185028/"><img src="https://www.povarenok.ru/data/cache/2026nov/27/03/3249763_93251-640x480.jpg"></a>Очень вкусный и ароматный солнечный суп-пюре из тыквы с яблоком. Без сливок. Обязательно попробуйте, тем более готовить совсем просто.</div>
+  <p class="titl"><a href="https://www.povarenok.ru/recipes/show/185028/">Суп-пюре из тыквы с яблоком</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.povarenok.ru/rss/recipes/">Поваренок.РУ</a></i></div>
+</div><!--n:Мир кулинарии/Суп-пюре из тыквы с яблоком:s:15767723:e:767-->
+<!----><!--2026-11-27 19:59:03-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awm3bsd-fTJLpss1">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b09b76ec77e7d324ba6cb35_6b09b76e9450671536b1edec/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awm3bsd-fTJLpss1"><span class="inlbl">Дорогой флот бьет по карману: запуск нового парома может удвоить расходы...</span></a>
+    <i class="trow smaller2"><span class="inlbl">RUNEWS24.RU</span></i>
+    <i class="trow smaller3">2026-11-27</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Региональные власти опасаются кратного роста затрат на содержание переправы Ванино — Холмск после ввода в строй строящегося судна «Василий Ощепков». О финансовых рисках на совещании в Совете Федерации сообщил замминистра транспорта и дорожного хозяйства Сахалинской области Алексей Глауб. По его словам, главной проблемой стала чрезмерно высокая стоимость владения судами проекта CNF11CPD. Сенатор Андрей Хапочкин уточнил, что первый паром этой серии — «Александр Деев» — уже генерирует убытки для перевозчика из-за крупных лизинговых взносов и дорогих эксплуатационных расходов...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Дорогой флот бьет по карману запуск нового парома может удвоить расходы бюджета Сахалинской области:s:15768592:e:1970-->
+<!----><!--2026-11-27 08:02:48-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/avrWEMmwPQVYii1z">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afad610c9b03d05588a2d73_6aff06db2992f716b12e8c9e/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/avrWEMmwPQVYii1z"><span class="inlbl">Александр Ширвиндт: трубка, водка и мат — в правильных пропорциях</span></a>
+    <i class="trow smaller2"><span class="inlbl">ТАЛАНТ ПАРК</span></i>
+    <i class="trow smaller3">2026-11-27</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Александр Ширвиндт прожил 89 лет и до последних дней оставался «последним из Могикан» — так он сам называл себя, грустно перебирая записную книжку, где почти все телефоны давно вычеркнуты. 15 марта 2024 года сердце народного артиста остановилось в московской больнице. Юбилей он собирался отметить шумно, в родном Театре сатиры, — но, по иронии, перехитрил и смерть: не дождался громких речей и торжеств. Он никогда их не любил и на день рождения предпочитал уезжать из Москвы, лишь бы не принуждали к славословиям...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Александр Ширвиндт трубка, водка и мат в правильных пропорциях:s:15770786:e:1826-->
+<!----><!--2026-11-26 14:03:06-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awgS0tpA9EOJq-Bq">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0812d2da40f44389abe06a_6b0812d220b7d6526f7784a6/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awgS0tpA9EOJq-Bq"><span class="inlbl">На взломанной PS5 разблокировали частоту кадров GTA 6 - PS5 Pro в среднем...</span></a>
+    <i class="trow smaller2"><span class="inlbl">PLAYGROUND.RU</span></i>
+    <i class="trow smaller3">2026-11-26</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Для Grand Theft Auto VI выпустили неофициальный патч, снимающий ограничение в 30 кадров в секунду на взломанных консолях PS5. Однако анализ игрового видео, записанного на PS5 Pro, показал, что средняя частота кадров составляет около 45 FPS - до стабильных 60 кадров игра пока не добирается. Модификацию опубликовал пользователь u/a_Criminai на Reddit в сообществе PS5 Jailbreak. По словам автора, патч не вызывает проблем с анимациями и физикой, которые ранее наблюдались при запуске GTA 6 выше 30 FPS на Xbox...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/На взломанной PS5 разблокировали частоту кадров GTA 6 - PS5 Pro в среднем показывает 45 FPS:s:15772766:e:1744-->
+<!----><!--2026-11-24 17:26:55-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awWfq8d-fTJLjn7K">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b059fabc77e7d324b8e7eca_6b059fab9450671536b11825/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awWfq8d-fTJLjn7K"><span class="inlbl">Россиянам раскрыли способ отдыхать на новогодних каникулах 18 дней подряд</span></a>
+    <i class="trow smaller2"><span class="inlbl">HI-TECH MAIL</span></i>
+    <i class="trow smaller3">2026-11-24</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Россияне смогут продлить новогодние каникулы до 18 дней, потратив на это всего пять дней ежегодного отпуска. Как грамотно распорядиться выходными в январе 2027 года, сколько денег можно потерять при таком решении и на какие трудовые гарантии стоит обратить внимание, Hi-Tech Mail рассказал директор по развитию Авито Работы Роман Губанов. Согласно производственному календарю на 2027 год, при пятидневной рабочей неделе россияне выйдут на работу 11 января. Это означает, что праздничный отдых можно заметно увеличить, если взять отпуск сразу после новогодних выходных...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Россиянам раскрыли способ отдыхать на новогодних каникулах 18 дней подряд:s:15774697:e:1924-->
+<!----><!--2026-10-03 09:49:33-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/aLUfCH0D3n5YqZJI">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_68b51f087d03de7e58a99248_68b51f1bce29f04371a24537/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/aLUfCH0D3n5YqZJI"><span class="inlbl">Тест для любознательных. Сможете ответить на все вопросы?</span></a>
+    <i class="trow smaller2"><span class="inlbl">СТАРИК ХОТТАБЫЧ </span></i>
+    <i class="trow smaller3">2026-10-03</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Пламенный привет от Старика Хоттабыча всем эрудитам и любознательным! Проверьте ваши знания.  Вам нужно вспомнить информацию из разных областей, чтобы пройти этот тест. Сможете ли вы ответить на десять вопросов правильно? Давайте узнаем. Дом Пашкова стоит на вершине Ваганьковского холма (другое название — Моховая горка) в Москве, прямо напротив Боровицкого холма с Кремлём. Какая известная городская легенда связана с подземной частью холма, на котором стоит здание? Круглое жилище с куполом на деревянном каркасе, покрытое войлочными матами...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Тест для любознательных. Сможете ответить на все вопросы:s:15776795:e:1887-->
+<!----><!--2026-11-24 11:00:11-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awVhEjTgv3nkggXg">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b05611234e0bf79e48205e0_6b056112d48ca10b64a0fa03/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awVhEjTgv3nkggXg"><span class="inlbl">Ребёнок ругается матом. Что показали российские исследования</span></a>
+    <i class="trow smaller2"><span class="inlbl">САЙТ ПСИХОЛОГОВ B17.RU</span></i>
+    <i class="trow smaller3">2026-11-24</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Дорогие друзья!
+
+Вчера моя статья «Ребёнок ругается матом. Результаты исследований», посвящённая работам американских учёных, вызвала большой интерес и много комментариев как психологов, так и обычных читателей. У читателей совершенно справедливо возник вопрос: а есть ли подобные исследования в России? Я решила поискать. И вот оказалось, что есть! Причём, в отличие от американского опроса родителей, о котором я рассказывала, здесь учёные обращались непосредственно к детям и подросткам. В конце статьи поделюсь и некоторыми интересными мыслями психологов из обсуждения предыдущей публикации...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Ребёнок ругается матом. Что показали российские исследования:s:15778825:e:1997-->
+<!----><!--2026-11-26 15:21:00-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awglhdpA9EOJrBkS">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b082585da40f44389ac1912_6b0825859d327f0eb04647ac/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awglhdpA9EOJrBkS"><span class="inlbl">Названы самые популярные имена, которыми называли детей в 2026 году</span></a>
+    <i class="trow smaller2"><span class="inlbl">ТОЛК</span></i>
+    <i class="trow smaller3">2026-11-26</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Именами-лидерами уже несколько лет подряд остаются София и Михаил. Ими в текущем году названы тысячи новорожденных детей Самым популярным именем для новорожденных в 2026 году в России стало имя София. Оно лидирует уже шестой год подряд, сообщает РИА Новости со ссылкой на данные ЗАГС. Именем София назвали более 17 тысяч девочек в этом году. В топ-5 лидеров также входят Анна, Ева, Мария и Варвара. Среди имен для мальчиков четвертый год подряд лидирует Михаил – этим именем назвали более 22,6 тысячи детей...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Названы самые популярные имена, которыми называли детей в 2026 году:s:15780974:e:1794-->
+<!----><!--2026-10-11 17:55:46-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/asuBur9EDjlg-Tzs">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6acb81babf440e3960f93cec_6acb9b3c1cdea61dcdd57a36/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/asuBur9EDjlg-Tzs"><span class="inlbl">Жизнь Советского Краснодара в 60-е годы. 20 раскрашенных фотографий. Часть 2</span></a>
+    <i class="trow smaller2"><span class="inlbl">BSP</span></i>
+    <i class="trow smaller3">2026-10-11</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Друзья, сегодня мы вновь перелистываем страницы истории. Встречайте вторую часть уникальной коллекции раскрашенных снимков Краснодара 1960-х. Давайте вместе посмотрим, чем жила и дышала кубанская столица в эпоху «оттепели». Приятного просмотра!  Грузовой трамвай типа Х с прицепом на въезде в Северный парк. Краснодар, 1963 год. Грузовые и служебные трамваи на базе легендарного вагона серии Х в 1960-х годах в СССР переживали свой «золотой век», выступая в роли главных рабочих лошадок советских депо...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Жизнь Советского Краснодара в 60-е годы. 20 раскрашенных фотографий. Часть 2:s:15782927:e:1798-->
+<!----><!--2026-11-18 02:30:47-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/avzx5rTmP0dR-NaM">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6afcf1e6b4e63f4751f8d68c_6afcf1e79bbc14564fd989f9/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/avzx5rTmP0dR-NaM"><span class="inlbl">Автодилер раскрыл, почему запрещено покупать машины, использовавшиеся для...</span></a>
+    <i class="trow smaller2"><span class="inlbl">NAAUTO</span></i>
+    <i class="trow smaller3">2026-11-18</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Казалось бы, что плохого в том, чтобы купить почти новую машину у дилера со скидкой в 20-30% от ее рыночной стоимости? На самом деле, предложение выглядит заманчиво, но, как правило, речь идет про автомобили, которые ранее были тестовыми. Потенциальные покупатели обкатывали ТС и присматривались к вариантам для приобретения. Читать на сайте: Автодилер раскрыл, почему запрещено покупать машины, использовавшиеся для тест-драйва Возникает вполне себе закономерный вопрос, а чем плоха машина с тест-драйва,...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Автодилер раскрыл, почему запрещено покупать машины, использовавшиеся для тест-драйва:s:15784898:e:1817-->
+<!----><!--2026-11-21 18:36:59-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awG66zTgv3nkbmdq">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b01baeb34e0bf79e46e676a_6b01baeb7b92a35b7f2de747/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awG66zTgv3nkbmdq"><span class="inlbl">Ученые: несколько коротких прогулок лучше влияют на сахар в крови, чем одна...</span></a>
+    <i class="trow smaller2"><span class="inlbl">НАУКА</span></i>
+    <i class="trow smaller3">2026-11-21</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Регулярные короткие прогулки в течение дня помогли людям с избыточным весом и ожирением контролировать уровень глюкозы в крови лучше, чем одна продолжительная прогулка. К такому выводу пришли ученые из Колорадсого университета. Исследование опубликовано в журнале Obesity. Ученые провели эксперимент с участием 30 человек, страдающих избыточным весом или ожирением. Все они вели малоподвижный образ жизни и проводили сидя более шести часов в день. Испытуемых случайным образом разделили на две группы...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/Ученые несколько коротких прогулок лучше влияют на сахар в крови, чем одна длинная:s:15786913:e:1820-->
+<!----><!--2026-11-22 19:41:56-->
+<div class="yb">
+  <div class="inlbl text">
+  <p class="table preview">
+    <a class="trow nodecor" href="https://dzen.ru/a/awMbd8d-fTJLgEJe">
+      <img src="http://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b031b77c77e7d324b80425e_6b03334b670c6f3420c5e86e/smart_crop_344x194" alt="">
+    </a>
+    <a class="trow nodecor" href="https://dzen.ru/a/awMbd8d-fTJLgEJe"><span class="inlbl">В новой должности. Чем будет заниматься Татьяна Ким после ухода с поста...</span></a>
+    <i class="trow smaller2"><span class="inlbl">РОССИЙСКАЯ ГАЗЕТА</span></i>
+    <i class="trow smaller3">2026-11-22</i>
+  </p>
+  </div>
+  <div class="inlbl text smaller1">Татьяна Ким покинула пост гендиректора ООО «Вайлдберриз» спустя более 20 лет. Новым руководителем с 19 ноября стал Алексей Куликов, следует из данных ЕГРЮЛ.
+Ким продолжит заниматься стратегическим развитием объединенной группы Wildberries и Russ (RWB). В компании пояснили, что операционная деятельность маркетплейса ранее перешла к RWB, а «Вайлдберриз» осталось владельцем части активов группы...</div>
+  <div class="rssn gray small"><i>Источник:</i> <a href="https://dzen.ru/api/v3/launcher/export?clid=300&country_code=ru">Дзен</a></div>
+</div><!--n:Блоги/В новой должности. Чем будет заниматься Татьяна Ким после ухода с поста гендиректора Wildberries:s:15788923:e:1624-->
+<!----><!--2026-11-27 19:21:54-->
+<div class="yb">
+  <div class="rss mw_f scroll yaplakal"><b>1</b> картинка. <br><br><a href="https://www.yaplakal.com/forum2/topic3146423.html" target="_blank"><img src="https://r00.yaplakal.ru/pics/pics_preview/0/7/6/21433670.jpg" border="0"></a></div>
+  <p class="titl"><a href="https://www.yaplakal.com/forum2/topic3146423.html">Парень собрался жить у меня на халяву и назвал меня меркантильной</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.yaplakal.com/news.xml">ЯПлакал</a></i></div>
+</div><!--n:Блоги/Парень собрался жить у меня на халяву и назвал меня меркантильной:s:15790753:e:634-->
+<!----><!--2026-11-27 15:50:43-->
+<div class="yb">
+  <div class="rss mw_f scroll yaplakal"><span style='color:#FF0000'><b>3</b></span> фото <a href='/go/?https%3A%2F%2Fdzen.ru%2Fa%2Favs2qufD2VWKMyKj' target='_blank' class='url-link'><b>via</b></a><br><br><br>Девушка в синем берете. Подруга Шарапова, в кадре — почти незаметная. Форма на ней сидит буднично, без парадного лоска, камера скользит мимо.<br><br>Осенью тысяча девятьсот сорок пятого года зритель «Места встречи изменить нельзя» видит Варю Синичкину лишь мельком. Войну она застала не на передовой, а на регулировочном посту: девушек тогда брали в милицию массово, мужчин не хватало, фронт выгребал личный состав подчистую.<br><br>Синий берет. Огромная звезда. Шестнадцать едва заметных лент. <br><br><a href="https://www.yaplakal.com/forum2/topic3146359.html" target="_blank"><img src="https://r00.yaplakal.ru/pics/pics_preview/4/8/1/21433184.jpg" border="0"></a></div>
+  <p class="titl"><a href="https://www.yaplakal.com/forum2/topic3146359.html">Почему у московской регулировщицы 1945 года звезда на берете была размером с орден</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.yaplakal.com/news.xml">ЯПлакал</a></i></div>
+</div><!--n:Блоги/Почему у московской регулировщицы 1945 года звезда на берете была размером с орден:s:15791545:e:1699-->
+<!----><!--2026-11-28 02:59:42-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/vsu-pytalis-atakovat-moskvu-desyatkami-bpla-28-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/27/23/7024648/b35045cad4a06217999489594471aecc93eb1306.JPG"></a>Вооруженные силы Украины (ВСУ) с вечера 27 ноября пытались атаковать Москву десятками беспилотных летательных аппаратов (БПЛА). Об этом сообщил мэр столицы Сергей Собянин в своем канале в мессенджере Мах.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/vsu-pytalis-atakovat-moskvu-desyatkami-bpla-28-11-2026.htm">Собянин: ПВО Минобороны сбили 48 БПЛА, летевших на Москву</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Собянин ПВО Минобороны сбили 48 БПЛА, летевших на Москву:s:15793431:e:1039-->
+<!----><!--2026-11-28 00:58:50-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/v-moskve-izmenyatsya-tarify-na-proezd-v-gorodskom-transporte-28-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/27/21/7024645/4b4dcdf91af2e4b586ce2b820977543ab67f13a3.jpg"></a>В Москве с 2 января 2027 года подорожает проезд на общественном транспорте. Подробнее о новых тарифах рассказали в пресс-службе столичного департамента транспорта, пишет РИА Новости.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/v-moskve-izmenyatsya-tarify-na-proezd-v-gorodskom-transporte-28-11-2026.htm">Дептранс Москвы: Тарифы на проезд в городском транспорте изменятся с 2 января 2027 года</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/Дептранс Москвы Тарифы на проезд в городском транспорте изменятся с 2 января 2027 года:s:15794635:e:1085-->
+<!----><!--2026-11-28 07:55:28-->
+<div class="yb">
+  <div class="rss mw_f scroll moslenta"><a href="https://moslenta.ru/news/city/poyavilis-podrobnosti-spaseniya-vmerzshei-v-led-utki-v-yuzhnom-butovo-28-11-2026.htm"><img src="https://moslenta.ru/imgs/2026/11/28/04/7024653/6d23706318497acd467089bebe676729fd3ca096.jpg"></a>В Департаменте по делам гражданской обороны, чрезвычайным ситуациям и пожарной безопасности города Москвы рассказали подробности спасения утки в Южном Бутово. Пост с кадрами был опубликован в официальном Telegram-канале департамента.</div>
+  <p class="titl"><a href="https://moslenta.ru/news/city/poyavilis-podrobnosti-spaseniya-vmerzshei-v-led-utki-v-yuzhnom-butovo-28-11-2026.htm">ГОЧСиПБ: В Южном Бутово спасли вмерзшую в лед утку</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://moslenta.ru/exports/rss.xml">Мослента</a></i></div>
+</div><!--n:Московская хроника/ГОЧСиПБ В Южном Бутово спасли вмерзшую в лед утку:s:15795938:e:1134-->
+<!----><!--2026-11-27 17:33:58-->
+<div class="yb">
+  <div class="rss mw_f scroll kino_kino"><a href="https://www.kino-teatr.ru/kino/news/y2026/11-27/43561/" title="Лиза Ищенко, Мигель и Карина Каграманян рассказали о своих мамах"><img src="https://www.kino-teatr.ru/news/1/6/43561/poster.jpg" width="196" height="147" align="left" hspace="5" style="margin: 0px 10px 0px 5px" alt="Лиза Ищенко, Мигель и Карина Каграманян рассказали о своих мамах"/></a>Okko запустил специальный проект ко Дню матери</div>
+  <p class="titl"><a href="https://www.kino-teatr.ru/kino/news/y2026/11-27/43561/">Лиза Ищенко, Мигель и Карина Каграманян рассказали о своих мамах</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://kino-teatr.ru/rss/kino.xml">Кино-Театр.РУ</a></i></div>
+</div><!--n:Кино и театр/Лиза Ищенко, Мигель и Карина Каграманян рассказали о своих мамах:s:15797226:e:1000-->
+<!----><!--2026-11-27 17:27:35-->
+<div class="yb">
+  <div class="rss mw_f scroll kino_kino"><a href="https://www.kino-teatr.ru/kino/art/serial/8771/" title="За царя, отечество и мать-природу: «Арсеньев» — патриотический байопик об исследователе Дальнего Востока"><img src="https://www.kino-teatr.ru/art/1/7/8771/poster.jpg" width="196" height="147" align="left" hspace="5" style="margin: 0px 10px 0px 5px" alt="За царя, отечество и мать-природу: «Арсеньев» — патриотический байопик об исследователе Дальнего Востока"/></a>Евгений Миронов в сериале Дмитрия Киселева</div>
+  <p class="titl"><a href="https://www.kino-teatr.ru/kino/art/serial/8771/">За царя, отечество и мать-природу: «Арсеньев» — патриотический байопик об исследователе Дальнего Востока</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://kino-teatr.ru/rss/kino.xml">Кино-Театр.РУ</a></i></div>
+</div><!--n:Кино и театр/За царя, отечество и мать-природу Арсеньев патриотический байопик об исследователе Дальнего Востока:s:15798395:e:1209-->
+<!----><!--2026-11-24 17:45:08-->
+<div class="yb">
+  <div class="rss mw_f scroll kino_teatr"><a href="https://www.kino-teatr.ru/teatr/news/y2026/11-24/43538/" title="Завершаются показы иммерсивного шоу «Вернувшиеся: Новая реальность» с Линдой Лапиньш и Татьяной Лютаевой"><img src="https://www.kino-teatr.ru/news/8/3/43538/poster.jpg" width="196" height="147" align="left" hspace="5" style="margin: 0px 10px 0px 5px" alt="Завершаются показы иммерсивного шоу «Вернувшиеся: Новая реальность» с Линдой Лапиньш и Татьяной Лютаевой"/></a>Спектакль по пьесе Генрика Ибсена «Привидения» поставил Мигель</div>
+  <p class="titl"><a href="https://www.kino-teatr.ru/teatr/news/y2026/11-24/43538/">Завершаются показы иммерсивного шоу «Вернувшиеся: Новая реальность» с Линдой Лапиньш и Татьяной Лютаевой</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://kino-teatr.ru/rss/teatr.xml">Кино-Театр.РУ</a></i></div>
+</div><!--n:Кино и театр/Завершаются показы иммерсивного шоу Вернувшиеся Новая реальность с Линдой Лапиньш и Татьяной Лютаевой:s:15799840:e:1270-->
+<!----><!--2026-11-27 17:18:55-->
+<div class="yb">
+  <div class="rss mw_f scroll kino_kino"><a href="https://www.kino-teatr.ru/video/65782/" title="«Золотое дно-3». Тизер-сцена"><img src="https://www.kino-teatr.ru/video/2/8/65782/poster.jpg" width="196" height="147" align="left" hspace="5" style="margin: 0px 10px 0px 5px" alt="«Золотое дно-3». Тизер-сцена"/></a><a href="https://www.kino-teatr.ru/kino/acter/w/ros/720/bio/" target=_blank><strong>Вележева Лидия</strong></a> проводит собрание акционеров</div>
+  <p class="titl"><a href="https://www.kino-teatr.ru/video/65782/">«Золотое дно-3». Тизер-сцена</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://kino-teatr.ru/rss/kino.xml">Кино-Театр.РУ</a></i></div>
+</div><!--n:Кино и театр/Золотое дно-3 . Тизер-сцена:s:15801351:e:862-->
+<!----><!--2026-11-28 11:30:24-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803623><img src="https://i.artfile.ru/s/1803623_281126_88_ArtFile_ru.jpg"></a><br>Разрешение 5376x3584<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 28.11.2026 - 11:30</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=12">Раздел Праздничные (ёлка, снег, украшения, подарки, комната, окно, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Праздничные (ёлка, снег, украшения, подарки, комната, окно, ):s:15802310:e:675-->
+<!----><!--2026-11-28 11:30:12-->
+<div class="yb">
+  <div class="rss mw_f scroll artfile"><a href=https://www.artfile.ru/b.php?i=1803622><img src="https://i.artfile.ru/s/1803622_281126_46_ArtFile_ru.jpg"></a><br>Разрешение 1920x1080<br>Добавил(а): <a href=http://www.artfile.ru/us.php?i=13194>Баба_Яга</a> 28.11.2026 - 11:30</div>
+  <p class="titl"><a href="https://www.artfile.ru/s.php?s=27">Раздел Мультфильмы (мужчина, наряд, свитки, полки, )</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.artfile.ru/artfile.rss">Artfile.ru</a></i></div>
+</div><!--n:Арт/Раздел Мультфильмы (мужчина, наряд, свитки, полки, ):s:15803139:e:647-->
+<!----><!--2026-11-28 14:33:53-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/4a/bc/09/4abc0967071f3d7c5fab441a7333e5fe.jpg" /><p>Хайп вокруг «ИИ-трансформации» схлопнется, когда бизнес перестанет платить за слова. Качество моделей тут ни при чём. Останется конкретный процесс с болью и метрикой, а слово «ИИ» в его описании станет необязательным.</p><p>В заметке описано что уже видно из практики, откуда берется перекос, а также наш опыт и скромный прогноз на будущее.</p> <a...</div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1113564/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113564">После хайпа ИИ-агенты оставят рутину коду</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/После хайпа ИИ-агенты оставят рутину коду:s:15803912:e:1146-->
+<!----><!--2026-11-28 14:37:16-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/dc/a3/2a/dca32ab2e0b0a7e19721118edc900e55.png" /><p> Небольшая заметка о том, как всё устроено: что рисует художник, как сложены слои, что делает шейдер, и какие ошибки были по дороге. </p> <a href="https://habr.com/ru/articles/1113566/?utm_source=habrahabr&amp;utm_medium=rss&amp;utm_campaign=1113566#habracut">Читать далее</a></div>
+  <p class="titl"><a href="https://habr.com/ru/articles/1113566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113566">Как делался аквариум в Pocket Cat Desktop: спрайты, слои и пиксельный шейдер воды</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/Как делался аквариум в Pocket Cat Desktop спрайты, слои и пиксельный шейдер воды:s:15805183:e:968-->
+<!----><!--2026-11-28 14:23:30-->
+<div class="yb">
+  <div class="rss mw_f scroll habr"><img src="https://habrastorage.org/extt/23/c3/1c/23c31cad4a57f5fabe63876f7e1da8c9.jpg" /><p>В начале 2026 года наш робот брал предметы со стола. Что из этого опыта пригодится роботу, которому сначала нужно самому подойти к полке? Ради таких задач мы и взялись за GreenVLA 2.0. Первое поколение училось на демонстрациях роботов, теперь модель учится и у людей: на видео от первого лица видно весь путь от подхода к полке до момента, когда предмет оказывается в руке. Эту общую...</div>
+  <p class="titl"><a href="https://habr.com/ru/companies/sberbank/articles/1113512/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113512">GreenVLA 2.0. От общего предобучения к задачам на разных роботах</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://habr.com/ru/rss/news/?fl=ru">Хабр</a></i></div>
+</div><!--n:Технологии/GreenVLA 2.0. От общего предобучения к задачам на разных роботах:s:15806330:e:1253-->
+<!----><!--2026-11-28 18:44:45-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/misc/news/polzovateli_youtube_vnov_zhaluyutsya_na_zamedlenie_zagruzki_video_pri_vklyuchyonnyh_blokirovschikah_reklamy-1894645#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/FEErcgkqFCTRViDwwoRiHg.png"></a>YouTube продолжает борьбу с блокировщиками рекламы. Пользователи видеохостинга вновь начали массово жаловаться на задержки при запуске видеороликов, ложную буферизацию и регулярно появляющиеся уведомления о проблемах с воспроизведением. Проблема затронула в том числе пользователей популярного расширения...</div>
+  <p class="titl"><a href="https://www.playground.ru/misc/news/polzovateli_youtube_vnov_zhaluyutsya_na_zamedlenie_zagruzki_video_pri_vklyuchyonnyh_blokirovschikah_reklamy-1894645#utm_source=rss&utm_medium=referral&utm_campaign=news">Пользователи YouTube вновь жалуются на замедление загрузки видео при включённых блокировщиках рекламы</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Пользователи YouTube вновь жалуются на замедление загрузки видео при включённых блокировщиках рекламы:s:15807739:e:1511-->
+<!----><!--2026-11-28 19:01:53-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/misc/news/inzhenery_microsoft_priznali_nalichie_mnozhestva_oshibok_v_winui_dlya_windows_11_odnu_funktsiyu_prishlos_zhdat_chetyre_goda-1894650#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/UG7NKOB5WeFOwqH6zxIfcA.png"></a>На конференции Ignite 2026 компания Microsoft подтвердила, что продолжит развивать WinUI и не намерена заменять его другой платформой. В качестве примера достигнутого прогресса компания продемонстрировала обновлённое диалоговое окно "Выполнить" в Windows 11.</div>
+  <p class="titl"><a href="https://www.playground.ru/misc/news/inzhenery_microsoft_priznali_nalichie_mnozhestva_oshibok_v_winui_dlya_windows_11_odnu_funktsiyu_prishlos_zhdat_chetyre_goda-1894650#utm_source=rss&utm_medium=referral&utm_campaign=news">Инженеры Microsoft признали наличие множества ошибок в WinUI для Windows 11 - одну функцию пришлось ждать четыре года</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Инженеры Microsoft признали наличие множества ошибок в WinUI для Windows 11 - одну функцию пришлось ждать четыре года:s:15809496:e:1432-->
+<!----><!--2026-11-28 18:51:20-->
+<div class="yb">
+  <div class="rss mw_f scroll playground"><a href="https://www.playground.ru/rayman_legends/news/rayman_4_stal_blizhe_k_realnosti_fizicheskoe_izdanie_legends_retold_rasprodali_eschyo_do_vyhoda-1894648#utm_source=rss&utm_medium=referral&utm_campaign=news"><img src="https://i.playground.ru/e/2FOytPa4jBbU_c1CkPUjDg.png"></a>Физическое стартовое издание Rayman Legends Retold закончилось у многих крупных розничных продавцов ещё до официального выхода игры. Об этом сообщила официальная страница Rayman в соцсетях, поблагодарив поклонников за поддержку и пообещав организовать дополнительные поставки там...</div>
+  <p class="titl"><a href="https://www.playground.ru/rayman_legends/news/rayman_4_stal_blizhe_k_realnosti_fizicheskoe_izdanie_legends_retold_rasprodali_eschyo_do_vyhoda-1894648#utm_source=rss&utm_medium=referral&utm_campaign=news">Rayman 4 стал ближе к реальности: физическое издание Legends Retold распродали ещё до выхода</a></p>
+  <div class="rssn gray small"><i>Источник: <a href="https://www.playground.ru/rss/news.xml">PlayGround.ru</a></i></div>
+</div><!--n:Компьютерные игры/Rayman 4 стал ближе к реальности физическое издание Legends Retold распродали ещё до выхода:s:15811183:e:1406-->

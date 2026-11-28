@@ -57,9 +57,11 @@
   }
 
   function addList(p){
-    updateMetaTag('keywords', p.subj+', '+p.title[2]+', список постов');
-    document.getElementById(p.id).innerHTML += '<div id="'+p.id+'_readme" class="readme"></div>';
-    addTitlesRelsHtml(p, 'index.html', '<h2>Список всех страниц</h2>', p.id+'_readme');
+    updateMetaTag('keywords', p.subj+', список постов');
+    document.getElementById(p.id).innerHTML = 
+  '<div class="msgtext mw_f scroll smaller1">'+
+    '<div class="inlbl"><em style="padding-left:12px">'+p.subj+'</em> &nbsp; <a class="light" href="index.html?'+tr(p.subj)+'/'+tr(p.title[2])+'">'+p.title[2]+'</a></div>'+
+  '</div>';
   }
 
   function addPost(r,p,rs){
@@ -133,7 +135,7 @@
           var wrap = document.getElementById(p.id);
           wrap.className = 'wrap';
           (p.title[2] == 'about') ? wrap.className += addAbout(r,p) :
-          (p.title[2] == 'README') ? addList(p) : addPost(r,p);
+          (p.view == 'list') ? addList(p) : addPost(r,p);
         }
       });
     }
@@ -175,29 +177,39 @@
       var pp = p.split('/');
       if(p == 'page' && urlParams().page){ // ?page
         PAGE.doctitle += ' - '+ urlParams().page; // skip paginate
+      }else if(p == 'list' && urlParams().list){ // ?list
+        if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == decodeURI(urlParams().list)); })).length){
+          // PAGE.posts = PAGE.posts.sort(function(a,b){ return arraySort(b[3],a[3]); }); // sort by date desc
+          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.posts[0][0]) + '<i class="hspace light">('+ PAGE.posts.length +')</i><a class="nodecor" href="index.html?list='+tr(SUBJ[PAGE.posts[0][0]][0])+'"><i>Все</i></a></h1>';
+          PAGE.about = TITLES.filter(function(tit){ return (tit[0] == PAGE.posts[0][0]) && (tit[4] == PAGE.posts[0][4]) && (tit[2] == 'about'); });
+          PAGE.posts = PAGE.about.concat(PAGE.posts); // +about page
+          PAGE.doctitle = SUBJ[PAGE.posts[0][0]][0] + ', ' + ROOTS[SUBJ[PAGE.posts[0][0]][3]][0] + ' - ' + document.title;
+          PAGE.view = 'list';
+          PAGE.per = 20;
+        }
       }else if(p == 'find' && urlParams().find){ // ?find
         if((PAGE.posts = PAGE.posts.filter(function(tit){ return SUBJ[tit[0]][0].search(eval("/"+decodeURI(urlParams().find)+"/i"))>-1 || tit[2].search(eval("/"+decodeURI(urlParams().find)+"/i"))>-1; })).length){
           // PAGE.posts = PAGE.posts.sort(function(a,b){ return arraySort(b[3],a[3]); }); // sort by datetime
           PAGE.header = 'Поиск: <i>'+decodeURI(urlParams().find)+'</i> &emsp; <i class="light">('+PAGE.posts.length+')</i>';
           PAGE.doctitle = PAGE.posts[0][2] + ', ' + SUBJ[PAGE.posts[0][0]][0] + ', поиск - ' + document.title;
+          PAGE.view = 'list';
           PAGE.per = 10;
         }
       }else if(p && urlParams()[p]){ // ?arg=val
         // skip ya.ru search
       }else if(pp.length>1){ // ?subj/title
-        if((PAGE.posts = addTitlesRels(pp, SUBJ, PAGE.posts, (pp[1] != 'readme'), (pp[1] == 'readme'))).length){
-          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.posts[0][0]) +'&emsp;<a class="nodecor" href="index.html?'+pp[0]+'/README"><i>Все</i></a></h1>';
+        if((PAGE.posts = addTitlesRels(pp, SUBJ, PAGE.posts, 1)).length){
+          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.posts[0][0]) +'&emsp;<a class="nodecor" href="index.html?list='+tr(SUBJ[PAGE.posts[0][0]][0])+'"><i>Все</i></a></h1>';
           PAGE.doctitle = PAGE.posts[0][2] + ', ' + SUBJ[PAGE.posts[0][0]][0] + ' - ' + document.title;
           PAGE.view = 'post';
         }
       }else if(pp.length>0){ // ?subj
         if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == pp[0]); })).length){
-          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.posts[0][0]) + '<i class="hspace light">('+ PAGE.posts.length +')</i><a class="nodecor" href="index.html?'+pp[0]+'/README"><i>Все</i></a></h1>';
-          PAGE.about = TITLES.filter(function(tit){ return (tit[0] == PAGE.posts[0][0]) && (tit[4] == PAGE.posts[0][4]) && (tit[2] == 'about'); });
           // PAGE.posts = PAGE.posts.sort(function(a,b){ return arraySort(b[3],a[3]); }); // sort by date desc
+          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.posts[0][0]) + '<i class="hspace light">('+ PAGE.posts.length +')</i><a class="nodecor" href="index.html?list='+tr(SUBJ[PAGE.posts[0][0]][0])+'"><i>Все</i></a></h1>';
+          PAGE.about = TITLES.filter(function(tit){ return (tit[0] == PAGE.posts[0][0]) && (tit[4] == PAGE.posts[0][4]) && (tit[2] == 'about'); });
           PAGE.posts = PAGE.about.concat(PAGE.posts); // +about page
           PAGE.doctitle = SUBJ[PAGE.posts[0][0]][0] + ', ' + ROOTS[SUBJ[PAGE.posts[0][0]][3]][0] + ' - ' + document.title;
-          PAGE.view = 'list';
         }
       }
     }

@@ -2,6 +2,7 @@
 .wrap { background:#fff; }
 .dark { color:#333; }
 .gray { color:#777; }
+.light { color:#3c677b; }
 body { background:#f1f1f1; color:#333; }
 a, a:active, a:focus { color:#3c677b; }
 b,i,em { color:#777; }

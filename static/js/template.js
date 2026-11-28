@@ -214,22 +214,16 @@ function addNotFound(){
 //
 // return TITLES filtered by subj/tit + rels links
 //
-function addTitlesRels(pp, subjects, titles, date_filter, tit_filter){
+function addTitlesRels(pp, subjects, titles, date_filter){
   var msgs = titles.filter(function(tit){ return (tr(subjects[tit[0]][0])==decodeURI(pp[0])); }); // filter by subj
   if(!msgs.length) return msgs;
-  msgs = [[msgs[0][0],[0,100],'README',0,msgs[0][4]]].concat(msgs); // +README page (all titles)
-  msgs = msgs.filter(function(tit){ /*console.log(tr(tit[2]), decodeURI(pp[1]));*/ return (tr(tit[2])==decodeURI(pp[1])); }); // filter by titl
+  msgs = msgs.filter(function(tit){ return (tr(tit[2])==decodeURI(pp[1])); }); // filter by titl
   if(!msgs.length) return msgs;
   var rels_subj = titles.filter(function(tit){ return (tit[0] == msgs[0][0] && tit[1]!=msgs[0][1]); }).sort(function(a,b){ return arraySort(a[3],b[3]); });
   var rels_root = titles.filter(function(tit){ return (tit[4] == msgs[0][4] && tit[0]!=msgs[0][0]); }).sort(function(a,b){ return arraySort(a[3],b[3]); });
   if(date_filter) rels_subj = rels_subj.filter(function(tit){ return (tit[3]<=msgs[0][3]); });
   if(date_filter) rels_root = rels_root.filter(function(tit){ return (tit[3]<=msgs[0][3]); });
-  var more_titles = [];
-  if(tit_filter){
-    more_titles = rels_subj.sort(function(a,b){ return arraySort(a[2],b[2]); });;
-  } else {
-    more_titles = [rels_subj[rels_subj.length-1], rels_subj[rels_subj.length-2], rels_subj[rels_subj.length-3], rels_subj[rels_subj.length-4], rels_root[rels_root.length-1], rels_root[rels_root.length-2], rels_root[rels_root.length-3]];
-  }
+  var more_titles = [rels_subj[rels_subj.length-1], rels_subj[rels_subj.length-2], rels_subj[rels_subj.length-3], rels_subj[rels_subj.length-4], rels_root[rels_root.length-1], rels_root[rels_root.length-2], rels_root[rels_root.length-3]];
   msgs = msgs.map(function(tit){ 
     return tit.concat([more_titles.map(function(r){ return r ? [ subjects[r[0]][0], r[2], r[1] ] : [] }).filter(function(r){ return r.length>0; }) ]);
   });
