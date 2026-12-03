@@ -35586,3 +35586,553 @@
     <i class="smaller3">2026-11-28</i>
   </div>
 </div><!--n:Тайны/Вояджер-1 загадочно замолчал на расстоянии 26 млрд км от Земли:s:3066610:e:791-->
+<!----><!--2026-11-28 20:15:47-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_nezavisimye_meduza_dojd_i_navalnyj_udar_po_ukraine_kotel_stal_menshe_28_11">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/55cb806d041011f93283416377f6ee5d/" src="http://pic.rtbcdn.ru/video/2026-11-28/98/4c/984c3cbffadb5aeb784cd38cc02d7c6d.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_nezavisimye_meduza_dojd_i_navalnyj_udar_po_ukraine_kotel_stal_menshe_28_11">Украинский фронт - независимые Медуза, Дождь и Навальный. Удар по Украине. Котел стал меньше. 28.11.</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-11-28</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - независимые Медуза, Дождь и Навальный. Удар по Украине. Котел стал меньше. 28.11.:s:3067549:e:903-->
+<!----><!--2026-11-28 19:31:06-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/narkokarteli_meksiki_atakovali_trampa_i_britaniju">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/09d41c82ee286b6b0dd24a39a32c23a9/" src="http://pic.rtbcdn.ru/video/2026-11-28/df/d1/dfd19fc43c93c993425d8c532229ed31.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/narkokarteli_meksiki_atakovali_trampa_i_britaniju">Наркокартели Мексики атаковали Трампа и Британию</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-28</i>
+  </div>
+</div><!--n:СВО/Наркокартели Мексики атаковали Трампа и Британию:s:3068660:e:732-->
+<!----><!--2026-11-27 13:41:42-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/cikady_film_2025_zikaden_cicadas">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/e49ad9e8e98b68a8c4c520d2529266da/" src="http://pic.rtbcdn.ru/video/2026-11-26/ff/a8/ffa8738fc2a2b07259dae4101e203101.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/cikady_film_2025_zikaden_cicadas">Цикады (фильм, 2025) / Zikaden (Cicadas))</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Мир кино/Цикады (фильм, 2025) Zikaden (Cicadas)):s:3069516:e:669-->
+<!----><!--2026-11-27 20:20:58-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/kvazimodo_dusha_parija_film_2026_quasimodo_l'_me_de_paris">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/66a3bf983e1d5512198dd4f9030ef870/" src="http://pic.rtbcdn.ru/video/2026-11-27/e9/bf/e9bf2d14980bf67faf680e16a918842f.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/kvazimodo_dusha_parija_film_2026_quasimodo_l'_me_de_paris">Квазимодо, душа Парижа (фильм, 2026) / Quasimodo, l'âme de Paris</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-11-27</i>
+  </div>
+</div><!--n:Мир кино/Квазимодо, душа Парижа (фильм, 2026) Quasimodo, l' me de Paris:s:3070277:e:756-->
+<!----><!--2026-11-28 00:28:23-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/malchik_film_2026_el_ni_o_the_child">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/39e0d8239a34779ae95b40cbbca65f9d/" src="http://pic.rtbcdn.ru/video/2026-11-28/5e/1b/5e1be9215000ac5bb90252b6d36c05d3.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/malchik_film_2026_el_ni_o_the_child">Мальчик (фильм, 2026) / El niño (The Child)</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-11-28</i>
+  </div>
+</div><!--n:Мир кино/Мальчик (фильм, 2026) El ni o (The Child):s:3071161:e:679-->
+<!----><!--2026-11-29 07:15:00-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/anka_dalnobojshchica_semejnyj_dalnoboj_po_ssha_rano_priehali_nabljudaem_za_stroitelstvom_bassejna">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/f2cc90ed96e5d1e6b8f71f6754683727/" src="http://pic.rtbcdn.ru/video/2026-11-29/1d/fa/1dfa396d3bef48749f2d18ae6c5cffce.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/anka_dalnobojshchica_semejnyj_dalnoboj_po_ssha_rano_priehali_nabljudaem_za_stroitelstvom_bassejna">Anka дальнобойщица: семейный дальнобой по США. Рано приехали. Наблюдаем за строительством бассейна</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-29</i>
+  </div>
+</div><!--n:Одни из лучших/Anka дальнобойщица семейный дальнобой по США. Рано приехали. Наблюдаем за строительством бассейна:s:3071935:e:938-->
+<!----><!--2026-11-29 12:51:34-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_novyj_rejs_po_amerike_pod_kodovym_nazvaniem_tuhlaya_barrakuda">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/b61c97a284655793dac6395af15ca045/" src="http://pic.rtbcdn.ru/video/2026-11-29/0d/13/0d13dfbd0204c07d68b955db575fc977.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_novyj_rejs_po_amerike_pod_kodovym_nazvaniem_tuhlaya_barrakuda">Новое: новый рейс по Америке под кодовым названием «Тухлая барракуда</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-29</i>
+  </div>
+</div><!--n:Одни из лучших/Новое новый рейс по Америке под кодовым названием Тухлая барракуда:s:3073103:e:826-->
+<!----><!--2026-11-29 11:52:32-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/vavilon_film_2022">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/2165291ec2b7ec37d3e518eb80366234/" src="http://pic.rtbcdn.ru/video/60/1f/601f34b7ae64c848e89ee2a22dc2e1cd.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/vavilon_film_2022">Вавилон (фильм, 2022)</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-11-29</i>
+  </div>
+</div><!--n:Мир кино/Вавилон (фильм, 2022):s:3074105:e:609-->
+<!----><!--2026-11-29 17:31:09-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/boi_pod_orehovym_i_razgrom_vks_rf_skladov_boepripasov">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/aac2a15213e64bc42da814ee02b2f1e5/" src="http://pic.rtbcdn.ru/video/2026-11-29/fe/24/fe24110aa056dceedfb42bb23b333f07.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/boi_pod_orehovym_i_razgrom_vks_rf_skladov_boepripasov">Бои под Ореховым и разгром ВКС РФ складов боеприпасов</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-29</i>
+  </div>
+</div><!--n:СВО/Бои под Ореховым и разгром ВКС РФ складов боеприпасов:s:3074789:e:747-->
+<!----><!--2026-11-29 20:23:27-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_unichtojenie_pishcheproma_ukrainy_zaprety_dlya_smi_italiya_v_yarosti_29_11_26">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/4ff4be2d0f094e93fd96f732ebe2c6bf/" src="http://pic.rtbcdn.ru/video/2026-11-29/3e/36/3e36fbc083980f4e9d6567b407a3551f.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_unichtojenie_pishcheproma_ukrainy_zaprety_dlya_smi_italiya_v_yarosti_29_11_26">Украинский фронт - уничтожение пищепрома Украины. Запреты для СМИ. Италия в ярости. 29.11.26</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-11-29</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - уничтожение пищепрома Украины. Запреты для СМИ. Италия в ярости. 29.11.26:s:3075667:e:894-->
+<!----><!--2026-11-30 08:12:32-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_fevral_2020_kak_jivut_amerikancy_v_bytu_gde_jivut_v_kanade_ya_bomj_v_ssha_i_kanade">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/bf7c0e3d26205ece6f25662e82400be7/" src="http://pic.rtbcdn.ru/video/2026-11-30/20/18/2018cd64960ac73d7a6683e422fa5dfd.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_fevral_2020_kak_jivut_amerikancy_v_bytu_gde_jivut_v_kanade_ya_bomj_v_ssha_i_kanade">Воспоминания (февраль 2020): КАК ЖИВУТ АМЕРИКАНЦЫ в быту? Где живут в Канаде? Я бомж в США и Канаде</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-30</i>
+  </div>
+</div><!--n:Одни из лучших/Воспоминания (февраль 2020) КАК ЖИВУТ АМЕРИКАНЦЫ в быту Где живут в Канаде Я бомж в США и Канаде:s:3076754:e:930-->
+<!----><!--2026-11-30 08:16:14-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/novaya_ekspertiza_stavit_pod_somnenie_oficialnuju_versiju_smerti_epshtejna">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/d571fcedfddbe097bf4a69fb1ed2de73/" src="http://pic.rtbcdn.ru/video/2026-11-30/43/ef/43efd1ecfabfe871520043a5ebf123bf.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/novaya_ekspertiza_stavit_pod_somnenie_oficialnuju_versiju_smerti_epshtejna">Новая экспертиза ставит под сомнение официальную версию смерти Эпштейна</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-30</i>
+  </div>
+</div><!--n:Одни из лучших/Новая экспертиза ставит под сомнение официальную версию смерти Эпштейна:s:3077906:e:848-->
+<!----><!--2026-11-30 11:52:12-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/samsebeskazal_denis_atmosfernaya_progulka_po_nju-jorku_pod_silnym_vetrom_i_prolivnym_dojdem">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/6e3a4d55bd0c61dae1021da1ae965d8a/" src="http://pic.rtbcdn.ru/video/2026-11-30/b5/19/b51963bef99a7cc5ac7e0d4753ac56c6.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/samsebeskazal_denis_atmosfernaya_progulka_po_nju-jorku_pod_silnym_vetrom_i_prolivnym_dojdem">Samsebeskazal Denis: атмосферная прогулка по Нью-Йорку под сильным ветром и проливным дождем</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-11-30</i>
+  </div>
+</div><!--n:Одни из лучших/Samsebeskazal Denis атмосферная прогулка по Нью-Йорку под сильным ветром и проливным дождем:s:3078941:e:901-->
+<!----><!--2026-11-30 12:30:44-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/begushchij_po_lezviju_2049_2017_blade_runner_2049">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/24b5e46f262ad0596a59dc74f59b8bd9/" src="http://pic.rtbcdn.ru/video/2025-01-19/e7/3a/e73adbdce3edb2b29fa638c0b0f48e06.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/begushchij_po_lezviju_2049_2017_blade_runner_2049">Бегущий по лезвию 2049 (2017) / Blade Runner 2049</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-11-30</i>
+  </div>
+</div><!--n:Мир кино/Бегущий по лезвию 2049 (2017) Blade Runner 2049:s:3080047:e:715-->
+<!----><!--2026-11-30 12:14:29-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/omerzitelnaya_vosmerka_the_hateful_eight_2015">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/0a77326324e9063dd987123f07064a80/" src="http://pic.rtbcdn.ru/video/2025-02-10/08/57/0857e8d4d3d4dfc7ae035f384a4e9970.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/omerzitelnaya_vosmerka_the_hateful_eight_2015">Омерзительная восьмерка / The Hateful Eight (2015)</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-11-30</i>
+  </div>
+</div><!--n:Мир кино/Омерзительная восьмерка The Hateful Eight (2015):s:3080866:e:715-->
+<!----><!--2026-11-30 12:31:57-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/vidy_dobroty_2024_kinds_of_kindness_18">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/5980602f946dc9de6b63091a06743303/" src="http://pic.rtbcdn.ru/video/36/ca/36ca9f31e65cae46763f341c9d8dbd93.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/vidy_dobroty_2024_kinds_of_kindness_18">Виды доброты (2024) / Kinds of Kindness 18+</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-11-30</i>
+  </div>
+</div><!--n:Мир кино/Виды доброты (2024) Kinds of Kindness 18:s:3081693:e:672-->
+<!----><!--2026-11-30 07:57:42-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/chelovechestvo_gotovyat_k_pribytiju_vnezemnoj_civilizacii_v_2027_godu">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/f3d26265a8462cc99e0fcef493c0d524/" src="http://pic.rtbcdn.ru/video/2026-11-30/6f/a7/6fa7adb547224e23f5d70c7e46a3b3f4.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/chelovechestvo_gotovyat_k_pribytiju_vnezemnoj_civilizacii_v_2027_godu">Человечество готовят к прибытию внеземной цивилизации в 2027 году?</a></p>
+    <p><i class="smaller2">Свидетель Windows</i></p>
+    <i class="smaller3">2026-11-30</i>
+  </div>
+</div><!--n:Тайны/Человечество готовят к прибытию внеземной цивилизации в 2027 году:s:3082458:e:801-->
+<!----><!--2026-11-30 20:36:30-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/proval_aviacii_nato_na_ukraine_i_ataka_mi-6_i_cru_v_armenii">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/e6188e3574b437b27780e659ecdf1db3/" src="http://pic.rtbcdn.ru/video/2026-11-30/7f/c3/7fc3bd7c35fe2a9236e97cf48d12b4ef.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/proval_aviacii_nato_na_ukraine_i_ataka_mi-6_i_cru_v_armenii">Провал авиации НАТО на Украине и атака Ми-6 и ЦРУ в Армении</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-11-30</i>
+  </div>
+</div><!--n:СВО/Провал авиации НАТО на Украине и атака Ми-6 и ЦРУ в Армении:s:3083414:e:766-->
+<!----><!--2026-12-01 14:32:50-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_staryj_skuf_na_kurorte_tyajelye_budni_bezdelnika">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/de9f7a0a3548a57deac862535da3b95a/" src="http://pic.rtbcdn.ru/video/2026-12-01/80/c5/80c5a08efb063627a6ee96654742fffb.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/novoe_staryj_skuf_na_kurorte_tyajelye_budni_bezdelnika">Новое: старый скуф на курорте. Тяжёлые будни бездельника!!</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Одни из лучших/Новое старый скуф на курорте. Тяжёлые будни бездельника:s:3084318:e:779-->
+<!----><!--2026-12-01 13:56:58-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/anka_dalnobojshchica_vozim_pustye_pricepy_po_ssha_bassejn_pochti_gotov">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/8ce3dc8ed35b1d77891de5e2373fe603/" src="http://pic.rtbcdn.ru/video/2026-12-01/95/c3/95c3aa0633f55c67937dc49566698bcc.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/anka_dalnobojshchica_vozim_pustye_pricepy_po_ssha_bassejn_pochti_gotov">Anka дальнобойщица: возим пустые прицепы по США. Бассейн почти готов</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Одни из лучших/Anka дальнобойщица возим пустые прицепы по США. Бассейн почти готов:s:3085252:e:827-->
+<!----><!--2026-12-01 00:23:24-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/moj_propavshij_syn_film_2024_my_kidnapped_son">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/9604b053b5722ce82b6c372113bc296a/" src="http://pic.rtbcdn.ru/video/2026-12-01/70/48/7048f7146f7fab1e55a5884720e70a30.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/moj_propavshij_syn_film_2024_my_kidnapped_son">Мой пропавший сын (фильм, 2024) / My Kidnapped Son</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Мой пропавший сын (фильм, 2024) My Kidnapped Son:s:3086252:e:713-->
+<!----><!--2026-12-01 13:00:25-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/idealnoe_rojdestvo_dlya_sobaki_film_2026_a_dog's_perfect_christmas">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/dc308fc4b206ec3e6366bde6552e35ef/" src="http://pic.rtbcdn.ru/video/2026-12-01/f0/43/f0439dc9db245631b7cfea5fdc340969.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/idealnoe_rojdestvo_dlya_sobaki_film_2026_a_dog's_perfect_christmas">Идеальное Рождество для собаки (фильм 2026) / A Dog's Perfect Christmas</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Идеальное Рождество для собаки (фильм 2026) A Dog's Perfect Christmas:s:3087075:e:778-->
+<!----><!--2026-12-01 14:16:33-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/rojdestvo_v_teplyh_tonah_film_2026_holiday_unplugged">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/b088948560865d568a941bf116cb8698/" src="http://pic.rtbcdn.ru/video/2026-12-01/9c/bf/9cbf6d8dd8e26ac9e53dcfc6f7f60d80.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/rojdestvo_v_teplyh_tonah_film_2026_holiday_unplugged">Рождество в тёплых тонах (фильм, 2026) / Holiday Unplugged</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Рождество в тёплых тонах (фильм, 2026) Holiday Unplugged:s:3087996:e:741-->
+<!----><!--2026-12-01 06:26:37-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/advokat_dyavola_rasshirennaya_versiya_1997_the_devil's_advocate">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/efc44f18cc7a4c5d848ec4169b2c3ee2/" src="http://pic.rtbcdn.ru/video/2025-01-07/ca/ac/caac76dbefaebcefd182efa8a9703d7e.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/advokat_dyavola_rasshirennaya_versiya_1997_the_devil's_advocate">Адвокат дьявола (Расширенная версия) (1997) / The Devil's Advocate</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Адвокат дьявола (Расширенная версия) (1997) The Devil's Advocate:s:3088861:e:776-->
+<!----><!--2026-12-01 07:21:07-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/volshebniki_za_predelami_vejverli-plejs_-_1_sezon_21_seriya_serial_2024_wizards_beyond_waverly">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/3292380950a42bfe63dc4453a8ee3374/" src="http://pic.rtbcdn.ru/video/2026-12-01/05/44/0544bcf37bfeb53388eb62e9bd086709.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/volshebniki_za_predelami_vejverli-plejs_-_1_sezon_21_seriya_serial_2024_wizards_beyond_waverly">Волшебники за пределами Вэйверли-Плейс - 1 сезон 21 серия (сериал 2024) / Wizards Beyond Waverly</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Волшебники за пределами Вэйверли-Плейс - 1 сезон 21 серия (сериал 2024) Wizards Beyond Waverly:s:3089774:e:877-->
+<!----><!--2026-12-01 07:20:07-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/volshebniki_za_predelami_vejverli-plejs_-_1_sezon_20_seriya_serial_2024_wizards_beyond_waverly">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/16d7453dddceaba0b7e55b8820557035/" src="http://pic.rtbcdn.ru/video/2026-12-01/9a/23/9a23903b4a0fda5fce33785bba082b09.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/volshebniki_za_predelami_vejverli-plejs_-_1_sezon_20_seriya_serial_2024_wizards_beyond_waverly">Волшебники за пределами Вэйверли-Плейс - 1 сезон 20 серия (сериал 2024) / Wizards Beyond Waverly</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Волшебники за пределами Вэйверли-Плейс - 1 сезон 20 серия (сериал 2024) Wizards Beyond Waverly:s:3090837:e:877-->
+<!----><!--2026-12-01 17:32:23-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/proval_operacii_vivaldi_chvk_vsu_i_razoblachenie_usaid">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/b1f0de47d334970882d7a02eda85d35f/" src="http://pic.rtbcdn.ru/video/2026-12-01/28/01/280138842e99c7e4f32ffa5cc97f03a3.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/proval_operacii_vivaldi_chvk_vsu_i_razoblachenie_usaid">Провал операции «Вивальди» ЧВК «ВСУ» и разоблачение USAID</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:СВО/Провал операции Вивальди ЧВК ВСУ и разоблачение USAID:s:3091900:e:753-->
+<!----><!--2026-12-01 21:05:06-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_679_millionov_dlya_vovy_otvetka_za_most_kiev_v_temnote_01_12_26">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/6fc66c6a60afe7c9b3ad470f44c7cbb5/" src="http://pic.rtbcdn.ru/video/2026-12-01/0d/09/0d0983caed76b653809e4dc14d478f5b.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_679_millionov_dlya_vovy_otvetka_za_most_kiev_v_temnote_01_12_26">Украинский фронт - 679 миллионов для Вовы. Ответка за мост. Киев в темноте. 01.12.26</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - 679 миллионов для Вовы. Ответка за мост. Киев в темноте. 01.12.26:s:3092780:e:846-->
+<!----><!--2026-12-02 10:31:07-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/kto_by_mog_podumat_chto_u_syna_direktora_cru_mojet_okazatsya_takoe">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/57722620ff3bb4186a6818e6dc74ff16/" src="http://pic.rtbcdn.ru/video/2026-12-02/8a/37/8a377c80f864865ca74cb52d157e4343.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/kto_by_mog_podumat_chto_u_syna_direktora_cru_mojet_okazatsya_takoe">Кто бы мог подумать, что у сына директора ЦРУ может оказаться такое…</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:Одни из лучших/Кто бы мог подумать, что у сына директора ЦРУ может оказаться такое:s:3093799:e:823-->
+<!----><!--2026-12-02 10:41:31-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_fevral_2020_pokupki_v_ssha_amerikancy_v_shoke_s_russkogo_-_predlojili_massaj">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/057baf66e8de1645259f95232f4a28ce/" src="http://pic.rtbcdn.ru/video/2026-12-02/64/9c/649c4e6df005f25dd839a47be768278c.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/vospominaniya_fevral_2020_pokupki_v_ssha_amerikancy_v_shoke_s_russkogo_-_predlojili_massaj">Воспоминания (февраль 2020): ПОКУПКИ в США! Американцы в ШОКЕ с РУССКОГО - предложили массаж!</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:Одни из лучших/Воспоминания (февраль 2020) ПОКУПКИ в США Американцы в ШОКЕ с РУССКОГО - предложили массаж:s:3094797:e:909-->
+<!----><!--2026-12-02 10:44:37-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/kovalev_voennyj_ssha_pokazal_svoj_dom_i_rasskazal_nepriyatnuju_pravdu">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/15750c9e1a7d563d175aa7a0ff8731d1/" src="http://pic.rtbcdn.ru/video/2026-12-02/eb/6d/eb6d45283f16eb04357df29963554fce.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/kovalev_voennyj_ssha_pokazal_svoj_dom_i_rasskazal_nepriyatnuju_pravdu">Ковалёв: ВОЕННЫЙ США показал СВОЙ ДОМ и рассказал неприятную правду</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:Одни из лучших/Ковалёв ВОЕННЫЙ США показал СВОЙ ДОМ и рассказал неприятную правду:s:3095919:e:828-->
+<!----><!--2026-12-01 19:12:15-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/apokalipsis_z_novyj_mir_film_2026_apocalipsis_z_nuevo_mundo">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/97809d943a6d17cd824a2f88a505bd79/" src="http://pic.rtbcdn.ru/video/2026-12-01/29/3c/293c02798fd954bd75db18da21daceb8.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/apokalipsis_z_novyj_mir_film_2026_apocalipsis_z_nuevo_mundo">Апокалипсис Z: Новый мир (фильм 2026) / Apocalipsis Z: Nuevo Mundo</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Апокалипсис Z Новый мир (фильм 2026) Apocalipsis Z Nuevo Mundo:s:3096923:e:751-->
+<!----><!--2026-12-01 21:00:16-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/zamena_3_pobeditel_poluchaet_vse_film_1999_the_substitute_3_winner_takes_all">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/7745c810012f5f7ae1ad3a8a12d2a9cf/" src="http://pic.rtbcdn.ru/video/2026-12-01/a0/c4/a0c4fc9d213be5314b0d829088aac8b7.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/zamena_3_pobeditel_poluchaet_vse_film_1999_the_substitute_3_winner_takes_all">Замена 3: Победитель получает все (фильм 1999) The Substitute 3: Winner Takes All</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Замена 3 Победитель получает все (фильм 1999) The Substitute 3 Winner Takes All:s:3097802:e:808-->
+<!----><!--2026-12-01 20:00:13-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/kak_stat_princessoj_film_2001_dnevniki_princessy_the_princess_diaries">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/6666837d3ac9a880c641fe989d22727f/" src="http://pic.rtbcdn.ru/video/2026-12-01/90/b1/90b16a0fb2a834b472b1b9d26e2fa74c.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/kak_stat_princessoj_film_2001_dnevniki_princessy_the_princess_diaries">Как стать принцессой (фильм 2001) / Дневники принцессы / The Princess Diaries</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Как стать принцессой (фильм 2001) Дневники принцессы The Princess Diaries:s:3098763:e:798-->
+<!----><!--2026-12-01 17:57:16-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/probirayas_skvoz_sneg_film_2026_clashing_through_the_snow">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/f8d8442638e5f4bd643da96ce39809d5/" src="http://pic.rtbcdn.ru/video/2026-12-01/c8/f2/c8f22a330815b2efcd8aa3960be096f5.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/probirayas_skvoz_sneg_film_2026_clashing_through_the_snow">Пробираясь сквозь снег (фильм, 2026) / Clashing Through the Snow</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-01</i>
+  </div>
+</div><!--n:Мир кино/Пробираясь сквозь снег (фильм, 2026) Clashing Through the Snow:s:3099716:e:756-->
+<!----><!--2026-12-02 13:29:20-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/prekrasnyj_den_film_2026_un_bel_giorno_a_beautiful_day">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/c91c026e07d6e5820800e318d0aeadec/" src="http://pic.rtbcdn.ru/video/2026-12-02/53/f1/53f13dd4733c9884c29d817416703372.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/prekrasnyj_den_film_2026_un_bel_giorno_a_beautiful_day">Прекрасный день (фильм, 2026) / Un bel giorno / A Beautiful Day</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:Мир кино/Прекрасный день (фильм, 2026) Un bel giorno A Beautiful Day:s:3100601:e:743-->
+<!----><!--2026-12-02 13:01:49-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/shotlandskoe_rojdestvo_film_2023_a_merry_scottish_christmas">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/0f9de1615068e84207abaaa569145f1e/" src="http://pic.rtbcdn.ru/video/2026-12-02/8c/d7/8cd758e9a41f2007a887bf0647d8d131.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/shotlandskoe_rojdestvo_film_2023_a_merry_scottish_christmas">Шотландское рождество (фильм, 2023) / A Merry Scottish Christmas</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:Мир кино/Шотландское рождество (фильм, 2023) A Merry Scottish Christmas:s:3101464:e:760-->
+<!----><!--2026-12-02 18:42:47-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/podzemnye_zemlerojnye_mashiny_v_russkoj_armii_i_razrushenie_mostov">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/27e63c1029f29ac5ddd2b7f8d1fa2235/" src="http://pic.rtbcdn.ru/video/2026-12-02/9b/52/9b5264da6f79ded4f29516cde3f4a2d7.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/podzemnye_zemlerojnye_mashiny_v_russkoj_armii_i_razrushenie_mostov">Подземные землеройные машины в Русской армии и разрушение мостов</a></p>
+    <p><i class="smaller2">Дмитрий Василец</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:СВО/Подземные землеройные машины в Русской армии и разрушение мостов:s:3102353:e:795-->
+<!----><!--2026-12-02 19:50:22-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?svo/ukrainskij_front_-_ujas_v_kieve_daniya_prekrashchaet_zashchitu_konstantinovka_poterya_iniciativy_02_12_26">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/18ef3c094731f99f3097b7a017be65ba/" src="http://pic.rtbcdn.ru/video/2026-12-02/09/fa/09fa6baa98234edaf5170fc66c3c6670.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?svo/ukrainskij_front_-_ujas_v_kieve_daniya_prekrashchaet_zashchitu_konstantinovka_poterya_iniciativy_02_12_26">Украинский фронт - ужас в Киеве. Дания прекращает защиту. Константиновка потеря инициативы. 02.12.26</a></p>
+    <p><i class="smaller2">Саня во Флориде</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:СВО/Украинский фронт - ужас в Киеве. Дания прекращает защиту. Константиновка потеря инициативы. 02.12.26:s:3103301:e:928-->
+<!----><!--2026-12-03 08:09:56-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?odni_iz_luchshih/zasada_na_swat_v_shtate_vashington_ubity_dva_pomoshchnika_sherifa_chto_proizoshlo_pri_shturme_doma">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/cc5cc48ca72b6c8f480642641f862d12/" src="http://pic.rtbcdn.ru/video/2026-12-03/58/f5/58f511601a864da016097952e4a8f8c0.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?odni_iz_luchshih/zasada_na_swat_v_shtate_vashington_ubity_dva_pomoshchnika_sherifa_chto_proizoshlo_pri_shturme_doma">Засада на SWAT в штате Вашингтон. Убиты два помощника шерифа. Что произошло при штурме дома?</a></p>
+    <p><i class="smaller2">Одни из лучших</i></p>
+    <i class="smaller3">2026-12-03</i>
+  </div>
+</div><!--n:Одни из лучших/Засада на SWAT в штате Вашингтон. Убиты два помощника шерифа. Что произошло при штурме дома:s:3104438:e:925-->
+<!----><!--2026-12-02 18:20:12-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/staryj_lis_film_2026_lao_jiang_hu">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/ee14e3570e16ac68f3e4d8f955d48887/" src="http://pic.rtbcdn.ru/video/2026-12-02/d0/28/d028c2d7ef7201702136b3cb6cef4653.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/staryj_lis_film_2026_lao_jiang_hu">Старый лис (фильм 2026) / Lao jiang hu</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:Мир кино/Старый лис (фильм 2026) Lao jiang hu:s:3105578:e:661-->
+<!----><!--2026-12-03 13:02:21-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/sily_prirody_film_1999_forces_of_nature">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/4da64e9b0544f9079eafb97d79c3fcd0/" src="http://pic.rtbcdn.ru/video/2026-12-03/db/b7/dbb76821a8aff013134fccc472da51eb.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/sily_prirody_film_1999_forces_of_nature">Силы природы (фильм 1999) / Forces of Nature</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-03</i>
+  </div>
+</div><!--n:Мир кино/Силы природы (фильм 1999) Forces of Nature:s:3106331:e:681-->
+<!----><!--2026-12-02 21:33:31-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/zanesennye_snegom_na_prazdniki_film_2026_snowbound_for_the_holidays">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/e95bd0d95e0b8def3282170754a57a48/" src="http://pic.rtbcdn.ru/video/2026-12-02/32/96/3296c76bf9a1a997a8ec84c7bfef41dd.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/zanesennye_snegom_na_prazdniki_film_2026_snowbound_for_the_holidays">Занесенные снегом на праздники (фильм, 2026) / Snowbound for the Holidays</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:Мир кино/Занесенные снегом на праздники (фильм, 2026) Snowbound for the Holidays:s:3107112:e:792-->
+<!----><!--2026-12-03 15:30:52-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/cvety_lilovye_polej_the_color_purple_1985">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/42353aab171c966b56446fefb451a1f1/" src="http://pic.rtbcdn.ru/video/2025-04-11/3d/55/3d55996682f3cb95cfff23c5bc8928f0.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/cvety_lilovye_polej_the_color_purple_1985">Цветы лиловые полей | The Color Purple (1985)</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-03</i>
+  </div>
+</div><!--n:Мир кино/Цветы лиловые полей The Color Purple (1985):s:3108049:e:697-->
+<!----><!--2026-12-02 19:00:12-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/razum_i_chuvstva_film_2026_sense_and_sensibility">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/4d113a4eb07acdb007f555650f12b9ee/" src="http://pic.rtbcdn.ru/video/2026-12-02/c4/f5/c4f5ab8798a24469d314f81d379aea0c.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/razum_i_chuvstva_film_2026_sense_and_sensibility">Разум и чувства (фильм 2026) / Sense and Sensibility</a></p>
+    <p><i class="smaller2">ПРАЙМ-ТАЙМ</i></p>
+    <i class="smaller3">2026-12-02</i>
+  </div>
+</div><!--n:Мир кино/Разум и чувства (фильм 2026) Sense and Sensibility:s:3108848:e:709-->
+<!----><!--2026-12-03 13:07:48-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?mir_kino/sto_film_2022_roi_kha_the_one_hundred">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/a391a13696fcb5cea682b4ad613ebc6b/" src="http://pic.rtbcdn.ru/video/2026-12-03/e8/a3/e8a35b7479ed3b17109efa1de8206266.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?mir_kino/sto_film_2022_roi_kha_the_one_hundred">Сто (фильм, 2022) / Roi Kha (The One Hundred)</a></p>
+    <p><i class="smaller2">Смотреть онлайн</i></p>
+    <i class="smaller3">2026-12-03</i>
+  </div>
+</div><!--n:Мир кино/Сто (фильм, 2022) Roi Kha (The One Hundred):s:3109667:e:680-->
+<!----><!--2026-12-03 09:59:14-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/ryadom_s_lunoj_zasnyali_zagadochnyj_obekt_pohojij_na_vtoruju_planetu">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/aa02d1a394a3192ea3f158f4b721708f/" src="http://pic.rtbcdn.ru/video/2026-12-02/10/14/1014ed3b315aab5351bc503002941617.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/ryadom_s_lunoj_zasnyali_zagadochnyj_obekt_pohojij_na_vtoruju_planetu">Рядом с Луной засняли загадочный объект похожий на вторую планету</a></p>
+    <p><i class="smaller2">Свидетель Windows</i></p>
+    <i class="smaller3">2026-12-03</i>
+  </div>
+</div><!--n:Тайны/Рядом с Луной засняли загадочный объект похожий на вторую планету:s:3110440:e:801-->
+<!----><!--2026-12-03 09:59:21-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/pochemu_novye_kadry_poleta_starship_vnov_vyzvali_somneniya_v_nastoyashchej_forme_zemli">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/a0708141e50e8dae49b90067f6350a6c/" src="http://pic.rtbcdn.ru/video/2026-12-02/d5/f0/d5f04618dc061fa571173944181cb4f3.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/pochemu_novye_kadry_poleta_starship_vnov_vyzvali_somneniya_v_nastoyashchej_forme_zemli">Почему новые кадры полёта Starship вновь вызвали сомнения в настоящей форме Земли?</a></p>
+    <p><i class="smaller2">Свидетель Windows</i></p>
+    <i class="smaller3">2026-12-03</i>
+  </div>
+</div><!--n:Тайны/Почему новые кадры полёта Starship вновь вызвали сомнения в настоящей форме Земли:s:3111399:e:860-->
+<!----><!--2026-12-03 09:59:18-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/novye_fajly_nlo_ukazali_na_vnezemnoe_proishojdenie_snejnogo_cheloveka">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/a6328875a07f85eb1f0437d80f3fe2c8/" src="http://pic.rtbcdn.ru/video/2026-12-02/05/03/0503828e3de358e3f5ba471e50032e57.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/novye_fajly_nlo_ukazali_na_vnezemnoe_proishojdenie_snejnogo_cheloveka">Новые файлы НЛО указали на Внеземное Происхождение Снежного человека?</a></p>
+    <p><i class="smaller2">Свидетель Windows</i></p>
+    <i class="smaller3">2026-12-03</i>
+  </div>
+</div><!--n:Тайны/Новые файлы НЛО указали на Внеземное Происхождение Снежного человека:s:3112439:e:811-->
+<!----><!--2026-12-03 12:34:12-->
+<div class="yb">
+  <a class="nodecor" href="/index.html?tajny/otshelniki_na_kraju_sveta_kak_jivut_ljudi_otrezannye_ot_mira">
+    <img class="preview" data-videoid="https://rutube.ru/play/embed/http://rutube.ru/video/6d9d68461dbd04f66a22c8849ca8b8a5/" src="http://pic.rtbcdn.ru/video/2026-12-03/d5/d4/d5d4e9e26639886a8c4d640432271423.jpg" align="left" alt="">
+  </a>
+  <div class="inlbl text">
+    <p><a class="nodecor" href="/index.html?tajny/otshelniki_na_kraju_sveta_kak_jivut_ljudi_otrezannye_ot_mira">Отшельники на краю света. Как живут люди, отрезанные от мира</a></p>
+    <p><i class="smaller2">Русские тайны</i></p>
+    <i class="smaller3">2026-12-03</i>
+  </div>
+</div><!--n:Тайны/Отшельники на краю света. Как живут люди, отрезанные от мира:s:3113415:e:772-->

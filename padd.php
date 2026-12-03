@@ -19,7 +19,7 @@
 </head>
 <body onload="document.querySelector('.active').scrollIntoView()">
 <div id="header" class="scroll nowrap tcenter smaller">
-<a title="Заметки и посты" href="index.html" class="active"><em>ЗАМЕТКИ</em></a>
+<a title="Заметки и посты" href="index.html"><em>ЗАМЕТКИ</em></a>
 <a title="Книги для чтения" href="books.html"><em>КНИГИ</em></a>
 <a title="Аккорды, песни, стихи" href="songs.html"><em>АККОРДЫ</em></a>
 <a title="Фотки и картинки" href="foto.html"><em>ФОТКИ</em></a>
@@ -37,9 +37,9 @@
 <div class="wrap">
 <div class="msgtext inlbl">
 <form id="form" action="post.php" method="post" class="mw_f" enctype="multipart/form-data" onsubmit="return submitForm(this);">
-<input type="hidden" name="dir" value="posts">
-<label for="roots" class="inlbl" style="width:100px;margin:0 0 10px 0">Раздел: </label><select id="roots" name="roots"></select><br>
-<label for="subj" class="inlbl" style="width:100px;margin:0 0 10px 0">Тема: </label><select id="subj" name="subj"></select><br>
+<label for="ch" class="inlbl" style="width:100px;margin:0 0 10px 0">Раздел: </label><select id="ch" name="ch"><option value="posts">ЗАМЕТКИ</option><option value="songs">АККОРДЫ</option></select><br>
+<label for="roots" class="inlbl" style="width:100px;margin:0 0 10px 0">Тема: </label><select id="roots" name="roots"></select><br>
+<label for="subj" class="inlbl" style="width:100px;margin:0 0 10px 0">Подтема: </label><select id="subj" name="subj"></select><br>
 <label for="name" class="inlbl" style="width:100px;margin:0 0 10px 0">Имя: </label><input type="text" id="name" name="name" size=20 style="text-align:left; width:250px" placeholder="Имя" required><br>
 <textarea id="content" name="content" rows="10" style="width:100%" placeholder="Текст поста" required></textarea><br>
 <!-- Простая капча -->
@@ -67,7 +67,7 @@ $_SESSION['captcha'] = $a + $b;
 </div>
 </div>
 <script>
-  xhr({url: 'posts/index.js?'+(+new Date())}, function(s){
+  xhr({url: urlParams()['ch']+'/index.js?'+(+new Date())}, function(s){
     eval(s);
     window.PAGE = {};
     PAGE.posts = TITLES.filter(function(tit){ return (tit[2] != 'about'); });
@@ -75,12 +75,13 @@ $_SESSION['captcha'] = $a + $b;
       var pp = p.split('/');
       if(pp.length>1){ // ?subj/title
         if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == decodeURI(pp[0])) && (tr(tit[2])==decodeURI(pp[1])); })).length){
-          fetchPart({url: 'posts/'+ROOTS[PAGE.posts[0][4]][0]+'/'+'README.md', offset: PAGE.posts[0][1][0]+7, length: PAGE.posts[0][1][1]-8}, function(r,p,st){
+          fetchPart({url: urlParams()['ch']+'/'+ROOTS[PAGE.posts[0][4]][0]+'/'+'README.md', offset: PAGE.posts[0][1][0]+7, length: PAGE.posts[0][1][1]-8}, function(r,p,st){
             if(st == 200 || st == 206) { // skip err
+              document.getElementById('ch').value = urlParams()['ch'];
               document.getElementById('roots').value = ROOTS[PAGE.posts[0][4]][0];
               document.getElementById('roots').onchange();
               document.getElementById('subj').value = SUBJ[PAGE.posts[0][0]][0];
-              document.getElementById('name').value = PAGE.posts[0][2];
+              document.getElementById('name').value = PAGE.posts[0][2]+'.md';
               document.getElementById('content').value = r;
             }
           });

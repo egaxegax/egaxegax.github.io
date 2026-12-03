@@ -77,12 +77,11 @@
       '</td>'+
     '</tr></table>'+
   '</div>';
-      // if(window.VK) if(!VK.IsInit) VK.IsInit = VK.init({ apiId: 4748959, onlyWidgets: true });
-      // if(window.VK) if(VK.Widgets) VK.Widgets.Like('vklike'+p.i, {type: 'mini', height: 22});
-      if(window.addYaRTB_Block) addYaRTB_Block(p.id, YA_RTB['inimage'], 'inImg');
-      // if(p.ci && window.addYaRTB_Widget) addYaRTB_Widget('ya_rtb_wid', 'widget', ['картинки, фотки', p.root, p.subj]);
-      addTitlesRelsHtml(p, 'foto.html', 'page_content');
-    }
+    // if(window.VK) if(!VK.IsInit) VK.IsInit = VK.init({ apiId: 4748959, onlyWidgets: true });
+    // if(window.VK) if(VK.Widgets) VK.Widgets.Like('vklike'+p.i, {type: 'mini', height: 22});
+    if(window.addYaRTB_Block) addYaRTB_Block(p.id, YA_RTB['inimage'], 'inImg');
+    // if(p.ci && window.addYaRTB_Widget) addYaRTB_Widget('ya_rtb_wid', 'widget', ['картинки, фотки', p.root, p.subj]);
+    addTitlesRelsHtml(p, 'foto.html', 'page_content');
   }
 
   function addPageContent(roots, subjects, page, iinit){
@@ -181,7 +180,7 @@
         }
       }
     }
-    document.getElementById('page_header').innerHTML = '<div class="table"><div class="tcell vmid">'+PAGE.header+'</div><div class="tcell tright vmid smaller1" style="width:100px"><select id="albumlist" style="max-width:80px"></select>&ensp;</div>';
+    document.getElementById('page_header').innerHTML = '<div class="table"><div class="tcell vmid">'+PAGE.header+'</div><div class="tcell tright vmid smaller1" style="width:200px"><select id="albumlist" style="max-width:180px"></select>&ensp;</div>';
     document.getElementById('albumlist').innerHTML = '<option value="-1"'+(PAGE.album == -1 ? ' selected ' : '')+'> Все </option>';
     for(var alb in SUBJ){ document.getElementById('albumlist').innerHTML += '<option value="'+SUBJ[alb][0]+'"'+(PAGE.album == alb ? ' selected ' : '')+'>'+SUBJ[alb][0]+' ['+(TITLES.filter(function(f){ return (f[0] == alb); })).length+']</option>'; }
     document.getElementById('albumlist').onchange = function(){ window.location = 'foto.html' + (this.options[this.selectedIndex].value == '-1' ? '' : '?' + tr(this.options[this.selectedIndex].value)); };

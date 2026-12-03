@@ -94613,3 +94613,1088 @@
 <div class="rssn mw_f scroll">
   <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117451863-inter-dzhenoa-startovye-sostavy-komand-na-match-serii-a-italii-28-noya.html">«Интер» – «Дженоа»: стартовые составы команд на матч Серии А Италии, 28 ноября 2026 года</a></div>
 </div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://sports.ru/rss/all_news.xml">Спортс</a></i></div><!--n:Спорт/Спортс на 261128_2200:s:11321694:e:4464-->
+<!----><h2 class="hspace">В мире на Вс 29 ноя 2026 06:00</h2><!--2026-11-29 05:26:48-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:26</span> <a class="nodecor" href="https://news.rambler.ru/world/57502963-drgayut-medvedya-za-usy-na-ukraine-raskritikovali-politiku-pribaltiki/">«Дёргают медведя за усы»: на Украине раскритиковали политику Прибалтики</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:55</span> <a class="nodecor" href="https://news.rambler.ru/world/57502928-nemetskie-smi-soobschili-o-nastuplenii-kriticheskogo-momenta-dlya-mertsa/">Немецкие СМИ сообщили о наступлении критического момента для Мерца</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:28</span> <a class="nodecor" href="https://news.rambler.ru/world/57496137-gensek-odkb-situatsiya-v-afganistane-trebuet-postoyannogo-vnimaniya-organizatsii/">Генсек ОДКБ: ситуация в Афганистане требует постоянного внимания организации</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:13</span> <a class="nodecor" href="https://news.rambler.ru/world/57502740-raskryta-tsel-marshruta-trampa/">Раскрыта цель «маршрута Трампа»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:55</span> <a class="nodecor" href="https://news.rambler.ru/world/57502729-vtoroy-tur-vyborov-reshit-sudbu-gagauzii/">Второй тур выборов решит судьбу Гагаузии</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:20</span> <a class="nodecor" href="https://news.rambler.ru/world/57502685-evropeyskaya-strana-zahotela-uzhestochit-usloviya-prebyvaniya-bezhentsev-s-ukrainy/">Европейская страна захотела ужесточить условия пребывания беженцев с Украины</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:31</span> <a class="nodecor" href="https://news.rambler.ru/world/57502649-bfmtv-vo-frantsii-44-5-tysyachi-chelovek-vyshli-na-aktsii-protesta-28-noyabrya/">BFMTV: во Франции 44,5 тысячи человек вышли на акции протеста 28 ноября</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">23:32</span> <a class="nodecor" href="https://news.rambler.ru/world/57502546-mask-schel-usaid-oruzhiem-ssha-dlya-smeny-vlasti-v-drugih-stranah/">Маск счел USAID оружием США для смены власти в других странах</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">23:24</span> <a class="nodecor" href="https://news.rambler.ru/world/57502488-do-35-vyroslo-chislo-postradavshih-v-rezultate-protestov-v-albanii/">До 35 выросло число пострадавших в результате протестов в Албании</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">23:10</span> <a class="nodecor" href="https://news.rambler.ru/world/57502505-vo-frantsii-desyatki-tysyach-chelovek-vyshli-na-aktsii-protiv-rosta-tsen/">Во Франции десятки тысяч человек вышли на акции против роста цен</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/world/">Рамблер</a></i></div><!--n:В мире/Рамблер на 261129_0600:s:11326226:e:3739-->
+<!----><h2 class="hspace">Экономика на Вс 29 ноя 2026 07:30</h2><!--2026-11-29 06:22:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:22</span> <a class="nodecor" href="https://rg.ru/2026/11/29/stala-izvestna-stoimost-pensionnogo-balla-v-2027-godu.html"> Стала известна стоимость пенсионного балла в 2027 году </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:31</span> <a class="nodecor" href="https://rg.ru/2026/11/29/iadrov-mintrans-hochet-chtoby-v-rf-poiavilsia-edinyj-chernyj-spisok-aviadeboshirov.html"> Ядров: Минтранс хочет, чтобы в РФ появился единый черный список авиадебоширов </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:00</span> <a class="nodecor" href="https://rg.ru/2026/11/29/bezumnaia-liubov-na-fone-nepa.html"> Безумная любовь на фоне НЭПа </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:54</span> <a class="nodecor" href="https://rg.ru/2026/11/28/reg-cfo/sobianin-v-etom-godu-v-moskve-vysadiat-bolee-11-tysiach-krupnomernyh-derevev.html"> Собянин: В этом году в Москве высадят более 11 тысяч крупномерных деревьев </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:51</span> <a class="nodecor" href="https://rg.ru/2026/11/28/sredniaia-zarplata-v-stroitelstve-vyrosla-na-14-tysiach-za-god.html"> Средняя зарплата в строительстве выросла на 14 тысяч за год </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:24</span> <a class="nodecor" href="https://rg.ru/2026/11/28/ekonomika-altushek-kak-estetika-iz-tiktok-razognala-spros-na-vintazh.html"> Экономика альтушек: Как эстетика из TikTok разогнала спрос на винтаж </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:04</span> <a class="nodecor" href="https://rg.ru/2026/11/28/novak-zaiavil-chto-v-rossii-mozhet-proizvoditsia-97-oborudovaniia-dlia-ktk.html"> Новак заявил, что в России может производиться 97% оборудования для КТК </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">16:27</span> <a class="nodecor" href="https://rg.ru/2026/11/28/v-rf-otberut-issledovatelskie-centry-ii-dlia-polucheniia-gospodderzhki.html"> В РФ отберут исследовательские центры ИИ для получения господдержки </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">16:25</span> <a class="nodecor" href="https://rg.ru/2026/11/28/reg-ufo/situaciiu-uslozhniaet-pogoda-krymskij-premer-rasskazal-o-rabote-energetikov.html"> Ситуацию усложняет погода. Крымский премьер рассказал о работе энергетиков </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:38</span> <a class="nodecor" href="https://rg.ru/2026/11/28/reg-ufo/husnullin-soobshchil-o-gotovnosti-proekta-po-vosstanovleniiu-krymskogo-mosta.html"> Хуснуллин сообщил о готовности проекта по восстановлению Крымского моста </a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://rg.ru/xml/rubrics/ekonomika.xml">Российская газета</a></i></div><!--n:Экономика/Российская газета на 261129_0700:s:11330036:e:3765-->
+<!----><h2 class="hspace">В мире на Вс 29 ноя 2026 08:00</h2><!--2026-11-29 05:07:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:07</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097342/deti-vmesto-otca-posli-nasmert-kak-minaj-smyrev-mstil-fasistam/">Дети вместо отца пошли на смерть: как Минай Шмырев мстил фашистам</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:24</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097340/vynosili-narukakh-pod-udarami-dronov-kak-spasaut-zitelej-konstantinovki/">Выносили на руках под ударами дронов: как спасают жителей Константиновки</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:37</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097341/iskusstvennyj-intellekt-vykhodit-izpod-kontrola-kto-ostanovit-gonku-boevykh-algoritmov/">Искусственный интеллект выходит из-под контроля: кто остановит гонку боевых алгоритмов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:55</span> <a class="nodecor" href="https://www.5-tv.ru/news/5095889/goroskop-nasegodna-29noabra-dla-vsekh-znakov-zodiaka/">🧙‍♀ Гороскоп на сегодня, 29 ноября, для всех знаков зодиака</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:16</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097344/budzetnyj-sit-inovye-raskhody-nacto-rossia-napravit-dengi-vblizajsie-tri-goda/">Бюджетный щит и новые расходы: на что Россия направит деньги в ближайшие три года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:23</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097347/sladkaa-lovuska-cem-opasen-sokolad-spreparatom-dla-pokhudenia/">Сладкая ловушка: чем опасен шоколад с препаратом для похудения</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:46</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097346/pocemu-novyj-obraz-shamana-vyzval-nasmeski/">Почему новый образ SHAMANа вызвал насмешки</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:39</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097352/raznye-strany-igrafiki-kak-sogdiane-udaetsa-ostavatsa-nasvazi-sdetmi/">Разные страны и графики: как Согдиане удается оставаться на связи с детьми</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:19</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097351/vkitae-obnaruzili-pervyj-celyj-cerep-uznogo-mamonta-aii/">В Китае обнаружили первый целый череп южного мамонта</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://www.5-tv.ru/tabloid/5041867/den-materi/">День матери — 2026: что подарить близкому человеку и как провести праздник</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.5-tv.ru/news/rss/">Пятый канал</a></i></div><!--n:В мире/Пятый канал на 261129_0800:s:11333898:e:3712-->
+<!----><h2 class="hspace">Москва на Вс 29 ноя 2026 08:30</h2><!--2026-11-28 11:50:06-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">11:50</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57500426-v-moskve-ochischayut-kryshi-zhilyh-domov-posle-snegopada/">В Москве очищают крыши жилых домов после снегопада</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:46</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57493089-poholodanie-do-minus-15-gradusov-i-nizhe-ozhidaetsya-v-stolichnom-regione-v-dekabre/">Похолодание до минус 15 градусов и ниже ожидается в столичном регионе в декабре</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">21:25</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57485126-vnukovo-obsluzhivaet-reysy-po-soglasovaniyu/">Внуково обслуживает рейсы по согласованию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:59</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57498241-stoimost-proezda-v-gorodskom-transporte-moskvy-izmenitsya-so-2-yanvarya-2027-goda/">Стоимость проезда в городском транспорте Москвы изменится со 2 января 2027 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:31</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57497760-v-tsentre-moskvy-perekryli-dvizhenie/">В центре Москвы перекрыли движение</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">16:42</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57495952-meteorolog-parshina-v-moskve-v-voskresene-ozhidaetsya-anomalnoe-vysokoe-davlenie/">Метеоролог Паршина: в Москве в воскресенье ожидается аномальное высокое давление</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:56</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57496639-pochta-deda-moroza-otkroetsya-v-muzee-pobedy-1-dekabrya/">Почта Деда Мороза откроется в Музее Победы 1 декабря</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:37</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57496571-moskvichey-predupredili-ob-anomalno-vysokom-davlenii-v-vyhodnye/">Москвичей предупредили об аномально высоком давлении в выходные</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:06</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57488638-snezhnyy-pokrov-v-moskve-okazalsya-na-50-vyshe-normy/">Снежный покров в Москве оказался на 50% выше нормы</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">14:46</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57487887-v-moskve-vecherom-27-noyabrya-ozhidayutsya-probki-do-8-ballov/">В Москве вечером 27 ноября ожидаются пробки до 8 баллов</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/moscow_city/">Рамблер</a></i></div><!--n:Москва/Рамблер на 261129_0800:s:11337688:e:3693-->
+<!----><h2 class="hspace">Спорт на Вс 29 ноя 2026 09:30</h2><!--2026-11-29 09:28:43-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:28</span> <a class="nodecor" href="https://www.championat.ru/other/news-6718570-world-aquatics-perenesla-dva-turnira-iz-kanady-iz-za-nedopuska-rossijskih-sportsmenov.html">World Aquatics перенесла два турнира из Канады из-за недопуска российских спортсменов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:26</span> <a class="nodecor" href="https://www.championat.ru/football/news-6718564-arsenal-manchester-siti-vo-skolko-nachalo-matcha-12-go-tura-apl-2026-2027-gde-smotret-pryamuyu-translyaciyu.html">«Арсенал» — «Ман Сити»: во сколько начало матча 12-го тура АПЛ, где смотреть трансляцию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:25</span> <a class="nodecor" href="https://www.championat.ru/biathlon/news-6718560-serohvostov-upal-na-spuske-i-soshyol-s-mass-starta-na-kubke-sodruzhestva-v-hanty-mansijske.html">Серохвостов упал на спуске и сошёл с масс-старта на Кубке Содружества в Ханты-Мансийске</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:24</span> <a class="nodecor" href="https://www.championat.ru/football/news-6718552-everton-liverpul-vo-skolko-nachalo-matcha-12-go-tura-apl-2026-2027-gde-smotret-pryamuyu-translyaciyu.html">«Эвертон» — «Ливерпуль»: во сколько начало матча 12-го тура АПЛ, где смотреть трансляцию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:20</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6718554-nba-2026-2027-rezultaty-igr-v-noch-29-noyabrya-kalendar-tablica.html">НБА: результаты игр 29 ноября</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:15</span> <a class="nodecor" href="https://www.championat.ru/football/news-6718546-cska-uspeshno-provyol-peregovory-s-forvardom-viverosom-o-ego-perehode-oskar.html">ЦСКА успешно провёл переговоры с форвардом Виверосом о его переходе — Оскар</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:15</span> <a class="nodecor" href="https://www.championat.ru/football/news-6718542-krylya-sovetov-dinamo-moskva-vo-skolko-nachalo-matcha-16-go-tura-rpl-2026-2027-gde-smotret-pryamuyu-translyaciyu.html">«Крылья Советов» — «Динамо»: во сколько начало матча РПЛ, где смотреть трансляцию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:15</span> <a class="nodecor" href="https://www.championat.ru/football/news-6718296-semak-krichal-na-sudej-sobolev-smeyalsya-posle-matcha-gondu-pinal-shtangu-foto-razgroma-cska.html">Семак кричал на судей, Соболев смеялся после матча, Гонду пинал штангу. Фото разгрома ЦСКА</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:07</span> <a class="nodecor" href="https://www.championat.ru/tennis/news-6718540-trofei-severnoj-palmiry-raspisanie-matchej-na-29-noyabrya.html">«Трофеи Северной Пальмиры»: расписание матчей на 29 ноября</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:06</span> <a class="nodecor" href="https://www.championat.ru/football/news-6718538-rostov-krasnodar-vo-skolko-nachalo-matcha-16-go-tura-rpl-2026-2027-gde-smotret-pryamuyu-translyaciyu.html">«Ростов» — «Краснодар»: во сколько начало матча 16-го тура РПЛ, где смотреть трансляцию</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.championat.ru/rss/news/">Чемпионат</a></i></div><!--n:Спорт/Чемпионат на 261129_0900:s:11341453:e:4348-->
+<!----><h2 class="hspace">Наука на Вс 29 ноя 2026 20:00</h2><!--2026-11-29 17:02:22-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">17:02</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/stalo-izvestno-kak-el-nino-mozhet-povliyat-na-rossiyskiy-klimat.html">Стало известно, как Эль-Ниньо может повлиять на российский климат</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">17:02</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/vrach-nazval-dva-samykh-vrednykh-buterbroda-dlya-zavtraka-i-perekusa.html">Врач назвал два самых вредных бутерброда для завтрака и перекуса</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:51</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/v-egipte-obnaruzhili-poselenie-vozrastom-okolo-8-5-tysyachi-let.html">В Египте обнаружили поселение возрастом около 8,5 тысячи лет</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">14:07</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/es-namerena-sozdat-sobstvennuyu-sistemu-pilotiruemykh-poletov-v-kosmos.html">ЕС намерена создать собственную систему пилотируемых полетов в космос</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:06</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/pererabotannyy-shheben-luchshe-derzhalsya-v-dorozhnoy-smesi-posle-obrabotki.html">Переработанный щебень лучше держался в дорожной смеси после обработки</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">12:27</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/v-karfagene-nashli-stenu-rimskogo-perioda-i-bloki-volnoreza.html">В Карфагене нашли стену римского периода и блоки волнореза</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">12:07</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/geologi-nashli-sledy-drevneyshikh-mikrobnykh-soobshhestv-v-peschanykh-otlozheniyakh-brazilii.html">Геологи нашли следы древнейших микробных сообществ в песчаных отложениях Бразилии</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">11:05</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/uchyonye-obnaruzhili-svyaz-mezhdu-otnosheniyami-s-roditelyami-i-chuvstvom-blagodarnosti.html">Учёные обнаружили связь между отношениями с родителями и чувством благодарности</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">10:09</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/podryadchik-pentagona-rasskazal-o-nasmekhayushhikhsya-nad-amerikanskimi-voennymi-inoplanetyanakh.html">Подрядчик Пентагона рассказал о насмехающихся над американскими военными инопланетянах</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">10:06</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/29/noev-kovcheg-novyy-analiz-uvyazal-nakhodku-s-bibleyskimi-datami.html">Ноев ковчег: новый анализ увязал находку с библейскими датами</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.mk.ru/rss/science/index.xml">МК</a></i></div><!--n:Наука/МК на 261129_2000:s:11345875:e:3989-->
+<!----><h2 class="hspace">Спорт на Вс 29 ноя 2026 22:00</h2><!--2026-11-29 18:55:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:55</span> <a class="nodecor" href="https://www.sports.ru/football/1117449977-chempionat-italii-venecziya-primet-bolonyu-yuventus-sygraet-s-komo-v-v.html">Чемпионат Италии. «Рома» забила 4 гола «Монце», «Ювентус» против «Комо», «Наполи» сыграл 0:0 с «Сассуоло»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:49</span> <a class="nodecor" href="https://www.sports.ru/automoto/1117453036-toto-volff-rassell-teryal-okolo-sekundy-za-krug-iz-za-povrezhdenij.html">Тото Вольфф: «Расселл терял около секунды за круг из-за повреждений»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:49</span> <a class="nodecor" href="https://www.sports.ru/football/1117453031-lokomotiv-podnyalsya-iz-zony-stykovyx-matchej-rpl-klub-idet-11-m.html">«Локомотив» поднялся из зоны стыковых матчей РПЛ. Клуб идет 11-м</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117453034-lion-monako-startovye-sostavy-komand-na-match-ligi-1-franczii-29-noyab.html">«Лион» – «Монако»: стартовые составы команд на матч Лиги 1 Франции, 29 ноября 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:46</span> <a class="nodecor" href="https://www.sports.ru/hockey/1117453022-shajba-popala-malkinu-v-konek-i-slomala-derzhatel-lezviya-posle-broska.html">Шайба попала Малкину в конек и застряла там, сломав держатель лезвия, после броска Стечера из «Торонто»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:46</span> <a class="nodecor" href="https://www.sports.ru/football/1117453023-v-vorota-arsenala-ne-postavili-penalti-za-popadanie-myacha-v-vystavlen.html">В ворота «Арсенала» не поставили пенальти за попадание мяча в выставленную перед грудью руку Дьокереша после удара Гвардиола головой на 97-й. ВАР не увидел нарушения</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:45</span> <a class="nodecor" href="https://www.sports.ru/automoto/1117453032-niko-xyulkenberg-po-suti-trassa-v-katare-eto-tot-zhe-monako-tolko-skor.html">Нико Хюлькенберг: «По сути, трасса в Катаре – это тот же Монако, только скорости выше»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:43</span> <a class="nodecor" href="https://www.sports.ru/tennis/1117453027-muzetti-o-pobede-nad-xodarom-kazhetsya-ya-smog-vyjti-za-predely-svoix-.html">Музетти о победе над Ходаром: «Кажется, я смог выйти за пределы своих возможностей»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:43</span> <a class="nodecor" href="https://www.sports.ru/football/1117450959-alfa-bank-rpl-czska-protiv-zenita-baltika-primet-axmat-krasnodar-sygra.html">Альфа-Банк РПЛ. «Локомотив» одолел «Динамо» Махачкала, «Динамо» Москва сыграло вничью с «Крыльями», «Краснодар» – с «Ростовом»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:42</span> <a class="nodecor" href="https://www.sports.ru/football/1117453020-lokomotiv-vyigral-2-iz-3-matchej-pri-ovchinnikove-v-19-igrax-pri-galak.html">«Локомотив» выиграл 2 из 3 матчей при Овчинникове. В 19 играх при Галактионове в этом сезоне было столько же побед</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://sports.ru/rss/all_news.xml">Спортс</a></i></div><!--n:Спорт/Спортс на 261129_2200:s:11349924:e:4515-->
+<!----><h2 class="hspace">В мире на Пн 30 ноя 2026 06:00</h2><!--2026-11-30 05:37:43-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:37</span> <a class="nodecor" href="https://news.rambler.ru/world/57506487-finskiy-politik-mema-prizval-zelenskogo-poehat-na-peregovory-v-moskvu/">Финский политик Мема призвал Зеленского поехать на переговоры в Москву</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:21</span> <a class="nodecor" href="https://news.rambler.ru/world/57506421-nazvana-prichina-zapugivaniya-ukraintsev/">Названа причина запугивания украинцев</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:03</span> <a class="nodecor" href="https://news.rambler.ru/world/57504322-kim-chen-yn-vskore-otpravitsya-v-kitay-po-priglasheniyu-si-tszinpina/">Ким Чен Ын вскоре отправится в Китай по приглашению Си Цзиньпина</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:14</span> <a class="nodecor" href="https://news.rambler.ru/world/57506378-u-soyuznika-rossii-zakonchilis-dengi/">У союзника России закончились деньги</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:29</span> <a class="nodecor" href="https://news.rambler.ru/world/57506353-liviya-obratilas-s-trebovaniem-posle-udara-vsu/">Ливия обратилась с требованием после удара ВСУ</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:13</span> <a class="nodecor" href="https://news.rambler.ru/world/57502270-tramp-iran-mog-zapoluchit-dostup-k-sisteme-starlink/">Трамп: Иран мог заполучить доступ к системе Starlink</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:52</span> <a class="nodecor" href="https://news.rambler.ru/world/57502629-sanches-pozdravil-glavu-narodnoy-partii-ispanii-s-pobedoy-na-vyborah-v-parlament/">Санчес поздравил главу Народной партии Испании с победой на выборах в парламент</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:37</span> <a class="nodecor" href="https://news.rambler.ru/world/57506193-tramp-ne-isklyuchil-chto-priglasit-zelenskogo-na-sammit-g20-v-mayami/">Трамп не исключил, что пригласит Зеленского на саммит G20 в Майами</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:19</span> <a class="nodecor" href="https://news.rambler.ru/world/57505478-bz-merts-zagnal-germaniyu-v-izolyatsiyu-iz-za-ultimatuma-po-finansirovaniyu-ukrainy/">BZ: Мерц загнал Германию в изоляцию из-за ультиматума по финансированию Украины</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:55</span> <a class="nodecor" href="https://news.rambler.ru/world/57503745-tramp-otsenil-zayavlenie-zelenskogo-o-gotovnosti-k-prekrascheniyu-ognya/">Трамп оценил заявление Зеленского о готовности к прекращению огня</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/world/">Рамблер</a></i></div><!--n:В мире/Рамблер на 261130_0600:s:11354507:e:3649-->
+<!----><h2 class="hspace">Экономика на Пн 30 ноя 2026 07:30</h2><!--2026-11-30 07:18:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:18</span> <a class="nodecor" href="https://rg.ru/2026/11/30/ceny-na-serebro-vpervye-s-19-noiabria-podnialis-vyshe-45-dollarov-za-unciiu.html"> Цены на серебро впервые с 19 ноября поднялись выше 45 долларов за унцию </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://rg.ru/2026/11/30/kak-proverit-pravilno-li-berut-platu-za-soderzhanie-zhilogo-pomeshcheniia.html"> Как проверить, правильно ли берут плату за содержание жилого помещения </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:36</span> <a class="nodecor" href="https://rg.ru/2026/11/30/grozit-snos-zamok-pugachevoj-v-derevne-griaz-prosiat-priznat-samostroem.html"> &quot;Известия&quot;: Замку Пугачевой грозит снос в случае признания самостроем </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:49</span> <a class="nodecor" href="https://rg.ru/2026/11/30/v-lenoblasti-otmenili-rezhim-opasnosti-bpla-aeroport-pulkovo-vozobnovil-rabotu.html"> В Ленобласти отменили режим опасности БПЛА, аэропорт Пулково возобновил работу </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:55</span> <a class="nodecor" href="https://rg.ru/2026/11/30/reg-dfo/v-habarovskom-krae-samolet-sj-100-adaptirovali-k-regionalnym-aerodromam.html"> В Хабаровском крае самолет SJ-100 адаптировали к региональным аэродромам </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:35</span> <a class="nodecor" href="https://rg.ru/2026/11/30/reg-szfo/aeroport-pulkovo-priostanovil-rabotu-na-fone-ataki-bpla-na-lenoblast.html"> Аэропорт Пулково приостановил работу из-за атаки БПЛА на Ленобласть </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:00</span> <a class="nodecor" href="https://rg.ru/2026/11/30/bez-prava-golosa.html"> Россиянам стало сложнее дозвониться до операторов банков </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">21:51</span> <a class="nodecor" href="https://rg.ru/2026/11/29/nikitin-predlozhil-omanu-sozdat-logisticheskij-servis-s-rf-i-tretimi-stranami.html"> Никитин предложил Оману создать логистический сервис с РФ и третьими странами </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">20:49</span> <a class="nodecor" href="https://rg.ru/2026/11/29/reg-pfo/prompt-ot-zhilca.html"> В Татарстане нейросеть примет жалобы через MAX </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">20:17</span> <a class="nodecor" href="https://rg.ru/2026/11/29/novak-zapasy-nefti-v-oesr-nizhe-srednego-za-piat-let-na-184-milliona-barrelej.html"> Новак: Запасы нефти в ОЭСР ниже среднего за пять лет на 184 миллиона баррелей </a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://rg.ru/xml/rubrics/ekonomika.xml">Российская газета</a></i></div><!--n:Экономика/Российская газета на 261130_0700:s:11358227:e:3806-->
+<!----><h2 class="hspace">В мире на Пн 30 ноя 2026 08:00</h2><!--2026-11-30 06:52:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:52</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097420/eksmera-vladivostoka-zaocno-arestovali-podelu-opokusenii-naubijstvo/">Экс-мэра Владивостока заочно арестовали по делу о покушении на убийство</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:23</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097414/nezamerzajka-za200-rublej-cem-riskuut-voditeli-pri-pokupke-naobocine/">Незамерзайка за 200 рублей: чем рискуют водители при покупке на обочине</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:00</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097401/grad-nakryl-operatorov-ukrainskikh-bespilotnikov-lucsee-video-izzony-svo/">«Град» накрыл операторов украинских беспилотников. Лучшее видео из зоны СВО</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:03</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097412/dorogi-net-nogruz-dolzen-dojti-kak-akhmat-snabzaet-peredovuu-pod-sumami/">Дороги нет, но груз должен дойти: как «Ахмат» снабжает передовую под Сумами</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:46</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097415/otivanusek-dozivert-muztv-gotovit-bolsuu-novogodnuu-diskoteku/">От «Иванушек» до Zivert: МУЗ-ТВ готовит большую новогоднюю дискотеку</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:22</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097417/narastusem-kupole-vulkana-siveluc-nakamcatke-zafiksirovali-potoki-lavy-aii/">На растущем куполе вулкана Шивелуч на Камчатке зафиксировали потоки лавы</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:49</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097418/psikholog-obasnil-cem-oboracivaetsa-dla-skolnikov-doverie-knejrosetam-aii/">Психолог предупредил, чем опасна привычка школьников полагаться на нейросети</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:36</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097419/detam-do12-let-razresili-nesdavat-otpecatki-palcev-dla-zagranpasporta/">Детям до 12 лет разрешили не сдавать отпечатки пальцев для загранпаспорта</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:16</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097416/bzlubiskin-zavoeval-serebro-naetape-kubka-mira-pobmxfristajlu/">Российский райдер Арсений Любишкин завоевал серебро Кубка мира в Японии</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://www.5-tv.ru/tabloid/5096695/kakie-znaki-zodiaka-zdut-bolsie-dengi-zimoj-finansovyj-goroskop-nadekabr-anvar-ifevral/">Три знака зодиака ждут большие деньги зимой: финансовый гороскоп на декабрь, январь и февраль</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.5-tv.ru/news/rss/">Пятый канал</a></i></div><!--n:В мире/Пятый канал на 261130_0800:s:11362130:e:3981-->
+<!----><h2 class="hspace">Москва на Пн 30 ноя 2026 08:30</h2><!--2026-11-30 08:27:14-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:27</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57506909-leus-minuvshaya-noch-v-moskve-stala-samoy-holodnoy-s-nachala-oseni/">Леус: минувшая ночь в Москве стала самой холодной с начала осени</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:58</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57505230-v-moskve-zapustili-neobychnyy-servis-znakomstv-mozhno-li-nayti-lyubov-po-knizhnym-predpochteniyam/">В Москве запустили необычный сервис знакомств: можно ли найти любовь по книжным предпочтениям</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:45</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57504681-sinoptik-ilin-v-techenie-nedeli-v-moskve-ozhidaetsya-nebolshoy-sneg/">Синоптик Ильин: в течение недели в Москве ожидается небольшой снег</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:06</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57504563-zhltyy-uroven-pogodnoy-opasnosti-obyavili-v-moskve-i-oblasti-iz-za-gololeditsy/">«Жёлтый» уровень погодной опасности объявили в Москве и области из-за гололедицы</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">12:28</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57501380-sinoptik-ilin-30-noyabrya-i-1-dekabrya-v-moskve-budet-do-minus-6-gradusov/">Синоптик Ильин: 30 ноября и 1 декабря в Москве будет до минус 6 градусов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">12:22</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57503921-efimov-v-biryuleve-zapadnom-postroyat-elektrodepo-ploschadyu-60-tysyach-kvadratov/">Ефимов: В Бирюлеве Западном построят электродепо площадью 60 тысяч «квадратов»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:02</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57500501-v-stolitse-zavershili-kompleksnoe-obnovlenie-ulitsy-roterta/">В столице завершили комплексное обновление улицы Ротерта</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:02</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57503032-v-moskve-i-oblasti-prognoziruetsya-znachitelnyy-rost-vysoty-sugrobov/">В Москве и области прогнозируется значительный рост высоты сугробов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:52</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57499735-sobyanin-s-vechera-subboty-v-storonu-moskovskogo-regiona-leteli-542-bpla/">Собянин: С вечера субботы в сторону Московского региона летели 542 БПЛА</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">11:50</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57500426-v-moskve-ochischayut-kryshi-zhilyh-domov-posle-snegopada/">В Москве очищают крыши жилых домов после снегопада</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/moscow_city/">Рамблер</a></i></div><!--n:Москва/Рамблер на 261130_0800:s:11366189:e:4012-->
+<!----><h2 class="hspace">Спорт на Пн 30 ноя 2026 09:30</h2><!--2026-11-30 09:25:04-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:25</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6720032-kseniya-levchenko-rasskazala-chto-pomenyala-by-v-proigrannom-ssha-finale-chm-u19.html">Ксения Левченко рассказала, что поменяла бы в проигранном США финале ЧМ U19</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:20</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6720056-lokomotiv-kuban-otpravil-molodogo-igroka-v-arendu-v-odin-iz-veduschih-klubov-superligi.html">«Локомотив-Кубань» отправил молодого игрока в аренду в один из ведущих клубов Суперлиги</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:20</span> <a class="nodecor" href="https://www.championat.ru/football/news-6720044-gendirektor-rostova-chajka-v-komande-vidny-izmeneniya.html">Гендиректор «Ростова» Чайка: в команде видны изменения</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:20</span> <a class="nodecor" href="https://www.championat.ru/football/news-6720052-beshiktash-galatasaraj-vo-skolko-nachalo-matcha-13-go-tura-superligi-2026-2027-gde-smotret-pryamuyu-translyaciyu.html">«Бешикташ» — «Галатасарай»: во сколько начало матча Суперлиги, где смотреть трансляцию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:20</span> <a class="nodecor" href="https://www.championat.ru/hockey/news-6719654-dinamo-m-torpedo-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-30-noyabrya-2026.html">«Динамо» М — «Торпедо»: во сколько начало матча КХЛ, где смотреть трансляцию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:19</span> <a class="nodecor" href="https://www.championat.ru/volleyball/news-6720040-videoobzor-pobedy-lokomotiva-v-matche-s-belogorem-v-10-m-ture-superligi.html">Видеообзор победы «Локомотива» в матче с «Белогорьем» в 10-м туре Суперлиги</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:19</span> <a class="nodecor" href="https://www.championat.ru/volleyball/news-6720034-videoobzor-pobedy-zenita-nad-eniseem-v-10-m-ture-superligi.html">Видеообзор победы «Зенита» над «Енисеем» в 10-м туре Суперлиги</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:18</span> <a class="nodecor" href="https://www.championat.ru/other/news-6720068-chempion-mira-iz-yuar-vyskazalsya-o-perspektivah-korneva-na-chm-v-kitae.html">Чемпион мира из ЮАР высказался о перспективах Корнева на ЧМ в Китае</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:18</span> <a class="nodecor" href="https://www.championat.ru/volleyball/news-6720066-fedorovceva-shemanova-lazareva-samye-rezultativnye-v-matchah-11-go-tura-ligi-sultanlar.html">Федоровцева, Шеманова, Лазарева — самые результативные в матчах 11-го тура Лиги Султанлар</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:17</span> <a class="nodecor" href="https://www.championat.ru/skiing/news-6720064-terenteva-poblagodarila-bolelschikov-za-podderzhku-posle-neudachi-v-mass-starte-v-ruke.html">«Не расслабляйтесь, без вас не справлюсь». Терентьева – болельщикам после штрафа в Руке</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.championat.ru/rss/news/">Чемпионат</a></i></div><!--n:Спорт/Чемпионат на 261130_0900:s:11370273:e:4293-->
+<!----><h2 class="hspace">Наука на Пн 30 ноя 2026 20:00</h2><!--2026-11-30 19:30:50-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:30</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/uchenye-nauchili-specodezhdu-ochishhatsya-pod-dozhdem-i-solncem.html">Ученые научили спецодежду очищаться под дождем и солнцем</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:14</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/teplovuyu-anomaliyu-obnaruzhili-na-kuzbasse.html">Тепловую аномалию обнаружили на Кузбассе</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:02</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/uchyonye-nazvali-poleznuyu-privychku-dlya-dolgoy-zhizni.html">Учёные назвали полезную привычку для долгой жизни</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">17:28</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/trevozhnost-snizili-s-pomoshhyu-sveta-i-zvuka.html">Тревожность снизили с помощью света и звука</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">17:26</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/uchyonye-popytalis-zaglyanut-vnutr-chyornoy-dyry-s-pomoshhyu-zonda.html">Учёные попытались заглянуть внутрь чёрной дыры с помощью зонда</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:18</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/izmenivshim-khod-istorii-pravitelem-neozhidanno-okazalas-zhenshhina.html">Изменившим ход истории правителем неожиданно оказалась женщина</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:07</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/astronomy-nashli-kapsulu-vremeni-kroshechnaya-galaktika-pochti-ne-tronuta-evolyuciey.html">Астрономы нашли «капсулу времени»: крошечная галактика почти не тронута эволюцией</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">14:17</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/arkheologov-shokirovali-razmery-obnaruzhennoy-drevney-areny.html">Археологов шокировали размеры обнаруженной древней арены</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:20</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/uchyonye-vnedrili-genomnyy-test-dlya-pacientov-s-rakom-neizvestnogo-proiskhozhdeniya.html">Учёные внедрили геномный тест для пациентов с раком неизвестного происхождения</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:04</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/mask-predrek-chto-roboty-i-ii-prevzoydut-cheloveka-vo-vsekh-sferakh.html">Маск предрек, что роботы и ИИ превзойдут человека во всех сферах</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.mk.ru/rss/science/index.xml">МК</a></i></div><!--n:Наука/МК на 261130_2000:s:11374640:e:3701-->
+<!----><h2 class="hspace">Спорт на Пн 30 ноя 2026 22:00</h2><!--2026-11-30 18:55:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:55</span> <a class="nodecor" href="https://www.sports.ru/hockey/1117453283-fonbet-chempionat-kxl-metallurg-v-gostyax-u-sibiri-czska-primet-shanxa.html">Фонбет Чемпионат КХЛ. ЦСКА принимает «Шанхай», «Динамо» Москва обыграло «Торпедо», «Сибирь» забила 5 голов «Металлургу»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:52</span> <a class="nodecor" href="https://www.sports.ru/football/1117454038-fakel-bil-chashhe-spartaka-i-s-bolshim-xg-u-komandy-karsedo-odno-popad.html">«Факел» бил чаще «Спартака» и с большим xG. У команды Карседо одно попадание в створ</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117454041-kalyari-milan-startovye-sostavy-komand-na-match-serii-a-italii-30-noya.html">«Кальяри» – «Милан»: стартовые составы команд на матч Серии А Италии, 30 ноября 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/hockey/1117454028-dinamo-vyigralo-6-j-match-podryad-pri-orexovskom.html">«Динамо» выиграло 6-й матч подряд при Ореховском – 2:1 у «Торпедо» при 15:29 по броскам. Команда идет 5-й на Западе</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:47</span> <a class="nodecor" href="https://www.sports.ru/football/1117454037-benfika-famalikan-smotret-onlajn-pryamuyu-translyacziyu-matcha-30-noya.html">Бенфика – Фамаликан: смотреть онлайн прямую трансляцию матча, 30 ноября 2026</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:47</span> <a class="nodecor" href="https://www.sports.ru/football/1117454036-kaza-piya-braga-smotret-onlajn-pryamuyu-translyacziyu-matcha-30-noyabr.html">Каза Пия – Брага: смотреть онлайн прямую трансляцию матча, 30 ноября 2026</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:47</span> <a class="nodecor" href="https://www.sports.ru/basketball/1117453442-chm-2027-otborochnyj-turnir-germaniya-sygraet-s-polshej-francziya-vstr.html">ЧМ-2027. Отборочный турнир. Германия играет с Польшей, Франция встретится со Швецией и другие матчи</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:45</span> <a class="nodecor" href="https://www.sports.ru/football/1117454026-spartak-treboval-penalti-za-popadanie-myacha-v-ruku-zashhitniku-fakela.html">«Спартак» требовал пенальти за попадание мяча в руку защитнику «Факела» Клейтону на последних секундах игры</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:44</span> <a class="nodecor" href="https://www.sports.ru/skiing/1117454027-yurij-borodavko-to-chto-bolshunov-do-six-por-treniruetsya-i-vystupaet-.html">Юрий Бородавко: «Большунов надеется выступать в новом олимпийском цикле. Про моральный дух вопрос лучше задать ему»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:39</span> <a class="nodecor" href="https://www.sports.ru/football/1117454020-czska-pokupaet-viverosa-u-atletiko-paranaense-za-207-mln-evro-forvard-.html">ЦСКА покупает Вивероса у «Атлетико Паранаэнсе» за 20+7 млн евро. Форвард станет самым высокооплачиваемым игроком РПЛ (Пипе Сьерра)</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://sports.ru/rss/all_news.xml">Спортс</a></i></div><!--n:Спорт/Спортс на 261130_2200:s:11378401:e:4501-->
+<!----><h2 class="hspace">В мире на Вт 01 дек 2026 06:00</h2><!--2026-12-01 05:29:50-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:29</span> <a class="nodecor" href="https://news.rambler.ru/world/57513330-v-ssha-vyskazalis-o-sblizhenii-s-ukrainoy/">В США высказались о сближении с Украиной</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:04</span> <a class="nodecor" href="https://news.rambler.ru/world/57513207-belyy-dom-tramp-priverzhen-vypolneniyu-mirnogo-plana-po-gaze/">Белый дом: Трамп привержен выполнению мирного плана по Газе</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:12</span> <a class="nodecor" href="https://news.rambler.ru/world/57513256-mertsu-prishlos-opravdyvatsya-za-kiev-chego-on-tak-ispugalsya/">Мерцу пришлось оправдываться за Киев. Чего он так испугался?</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:16</span> <a class="nodecor" href="https://news.rambler.ru/world/57513129-tramp-primet-alieva-v-belom-dome/">Трамп примет Алиева в Белом доме</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:54</span> <a class="nodecor" href="https://news.rambler.ru/world/57513139-eks-posol-rossii-vo-frantsii-otsenil-povedenie-evropeyskih-stan/">Экс-посол России во Франции оценил поведение европейских стан</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:44</span> <a class="nodecor" href="https://news.rambler.ru/world/57511704-brnem-zayavil-chto-vzlom-sistemy-sotsposobiy-britanii-stal-vozmozhen-blagodarya-ii/">Бёрнем заявил, что взлом системы соцпособий Британии стал возможен благодаря ИИ</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:11</span> <a class="nodecor" href="https://news.rambler.ru/world/57512753-srna-bosniya-i-gertsegovina-vystupila-protiv-otkaza-ot-rossiyskogo-gaza/">СРНА: Босния и Герцеговина выступила против отказа от российского газа</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:07</span> <a class="nodecor" href="https://news.rambler.ru/world/57513012-v-germanii-otvetili-na-priglashenie-v-moskvu-predstaviteley-evrosoyuza/">В Германии ответили на приглашение в Москву представителей Евросоюза</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:52</span> <a class="nodecor" href="https://news.rambler.ru/world/57513021-kim-chen-yn-otpravilsya-v-kitay-s-ofitsialnym-vizitom/">Ким Чен Ын отправился в Китай с официальным визитом</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:19</span> <a class="nodecor" href="https://news.rambler.ru/world/57512869-avstriya-sobralas-vozglavit-obse/">Австрия собралась возглавить ОБСЕ</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/world/">Рамблер</a></i></div><!--n:В мире/Рамблер на 261201_0600:s:11382970:e:3537-->
+<!----><h2 class="hspace">Экономика на Вт 01 дек 2026 07:30</h2><!--2026-12-01 07:14:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:14</span> <a class="nodecor" href="https://rg.ru/2026/12/01/reg-szfo/pulkovo-nachal-obsluzhivat-rejsy-po-soglasovaniiu-s-mo-rf-vozmozhny-zaderzhki.html"> Аэропорт Пулково возобновил работу, но возможны задержки рейсов </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://rg.ru/2026/12/01/nazvany-krupnejshie-goroda-rossii-s-samymi-dostupnymi-biletami-na-shchelkunchika.html"> Названы крупнейшие города России с самыми доступными билетами на &quot;Щелкунчика&quot; </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://rg.ru/2026/12/01/v-gosdume-nazvali-10-shem-moshennichestva-pri-arende-zhilia-na-novyj-god.html"> В Госдуме назвали 10 схем мошенничества при аренде жилья на Новый год </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:00</span> <a class="nodecor" href="https://rg.ru/2026/12/01/kod-dostupa.html"> Расширяется список товаров, подлежащих маркировке </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:00</span> <a class="nodecor" href="https://rg.ru/2026/12/01/dekabr-vstupaet-v-silu.html"> Какие изменения вступают в силу в декабре 2026 года </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:00</span> <a class="nodecor" href="https://rg.ru/2026/12/01/dannye-o-zajmah-peredadut-operativnee.html"> С 31 декабря кредиторы будут незамедлительно передавать данные о займах в БКИ </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:00</span> <a class="nodecor" href="https://rg.ru/2026/12/01/za-prosrochku-uplaty-nalogov-nachisliatsia-peni.html"> За просрочку уплаты налогов начинают начисляться пени </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:00</span> <a class="nodecor" href="https://rg.ru/2026/12/01/skidki-podehali.html"> В России возобновляются программы льготного автокредитования </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">22:50</span> <a class="nodecor" href="https://rg.ru/2026/11/30/peterburgskuiu-birzhu-iskliuchili-iz-reestra-operatorov-sistem-vypuskaiushchih-cfa.html"> Петербургскую биржу исключили из реестра операторов систем, выпускающих ЦФА </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">22:33</span> <a class="nodecor" href="https://rg.ru/2026/11/30/kolesnaia-baza.html"> Какими будут новые правила для электросамокатов и электровелосипедов </a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://rg.ru/xml/rubrics/ekonomika.xml">Российская газета</a></i></div><!--n:Экономика/Российская газета на 261201_0700:s:11386578:e:3566-->
+<!----><h2 class="hspace">В мире на Вт 01 дек 2026 08:00</h2><!--2026-12-01 06:00:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:00</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097538/grad-nakryl-operatorov-ukrainskikh-bespilotnikov-lucsee-video-izzony-svo/">«Ураган» накрыл опорные пункты ВСУ в Харьковской области. Лучшее видео из зоны СВО</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:45</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097552/priatnyj-bonus-pered-novym-godom-komu-polozena-13a-zarplata/">Приятный бонус перед Новым годом: кому положена 13-я зарплата</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:57</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097556/patologoanatom-zvezd-umer-tomas-noguti-rassledovavsij-smerti-monro-ikennedi/">Патологоанатом звезд: умер Томас Ногути, расследовавший смерти Монро и Кеннеди</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:55</span> <a class="nodecor" href="https://www.5-tv.ru/news/5095955/goroskop-nasegodna-1dekabra-dla-vsekh-znakov-zodiaka/">🧙‍♀ Гороскоп на сегодня, 1 декабря, для всех знаков зодиака</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:27</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097547/smertelnaa-vstreca-sbegemotom-pocemu-otdykh-vuar-obernulsa-tragediej-dla-rossianki/">Смертельная встреча с бегемотом: почему отдых в ЮАР обернулся трагедией для россиянки</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:19</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097549/sts-ispolnilos-30-let-kakie-proekty-sdelali-kanal-lubimym-dla-millionov/">СТС исполнилось 30 лет: какие проекты сделали канал любимым для миллионов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:46</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097551/vnebe-nad-buratiej-uvideli-svetasijsa-kosmiceskij-obekt/">Загадочное космическое явление заметили жители Бурятии</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:00</span> <a class="nodecor" href="https://www.5-tv.ru/tabloid/5097467/sovsem-drugaa-lusa-cebotinoj-prislos-svernut-sprivycnogo-puti/">Совсем другая Люся: Чеботиной пришлось свернуть с привычного пути</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:00</span> <a class="nodecor" href="https://www.5-tv.ru/tabloid/5097484/zagadka-propavsego-casa-iugrozy-svidetelam-novye-strannosti-vgibeli-sosedova/">Загадка пропавшего часа и угрозы свидетелям: новые странности в гибели Соседова</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:42</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097553/marafon-vfiladelfii-obernulsa-tragediej-begun-umer-posle-zabega/">Бегун умер после марафона в Филадельфии </a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.5-tv.ru/news/rss/">Пятый канал</a></i></div><!--n:В мире/Пятый канал на 261201_0800:s:11390241:e:3821-->
+<!----><h2 class="hspace">Москва на Вт 01 дек 2026 08:30</h2><!--2026-11-30 23:52:59-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">23:52</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57511423-sobyanin-podpisal-zakon-o-byudzhete-stolichnogo-fonda-oms-na-2027-god/">Собянин подписал закон о бюджете столичного фонда ОМС на 2027 год</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">22:44</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57509220-posvyaschennyy-ii-poezd-zapustili-na-sokolnicheskoy-linii-metro-moskvy/">Посвященный ИИ поезд запустили на Сокольнической линии метро Москвы</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">21:20</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57512394-dvizhenie-ogranichat-na-izumrudnoy-ulitse-moskvy-s-1-dekabrya-do-15-yanvarya/">Движение ограничат на Изумрудной улице Москвы с 1 декабря до 15 января</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">20:23</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57512139-moskvu-zalet-dozhdyami-k-2030-godu/">Москву зальет дождями к 2030 году</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:40</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57511838-dolya-beznalichnoy-oplaty-proezda-v-metro-moskvy-prevysila-93/">Доля безналичной оплаты проезда в метро Москвы превысила 93%</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:17</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57509224-sobyanin-yaroslavskoe-shosse-i-ulitsu-shirokuyu-svyazhet-alternativnyy-marshrut/">Собянин: Ярославское шоссе и улицу Широкую свяжет альтернативный маршрут</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:09</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57502992-v-gidromettsentre-rf-zayavili-chto-vysota-snezhnogo-pokrova-v-moskve-prevysila-normu/">В Гидрометцентре РФ заявили, что высота снежного покрова в Москве превысила норму</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:06</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57511367-lyublino-okazalos-v-desyatke-moskovskih-rayonov-po-prodazham-prezervativov/">Люблино оказалось в десятке московских районов по продажам презервативов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">17:16</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57510121-bolee-tysyachi-poezdok-na-robotaksi-soversheno-v-moskve-s-momenta-zapuska/">Более тысячи поездок на роботакси совершено в Москве с момента запуска</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:24</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57502624-katok-s-mediaelkoy-otkroetsya-v-kinoparke-moskino-v-ramkah-zimy-v-moskve/">Каток с медиаелкой откроется в кинопарке "Москино" в рамках "Зимы в Москве"</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/moscow_city/">Рамблер</a></i></div><!--n:Москва/Рамблер на 261201_0800:s:11394140:e:3923-->
+<!----><h2 class="hspace">Спорт на Вт 01 дек 2026 09:30</h2><!--2026-12-01 09:26:23-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:26</span> <a class="nodecor" href="https://www.championat.ru/football/news-6721340-arshavin-zayavil-chto-pochettino-poshyol-v-boloto-trener-ranee-vozglavil-man-yunajted.html">Аршавин заявил, что Почеттино «пошёл в болото». Тренер ранее возглавил «Ман Юнайтед»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:24</span> <a class="nodecor" href="https://www.championat.ru/hockey/news-6721320-chempion-mira-v-sostave-sbornoj-kanady-adam-henrik-obyavil-o-zavershenii-karery.html">Чемпион мира в составе сборной Канады Адам Хенрик объявил о завершении карьеры</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:15</span> <a class="nodecor" href="https://www.championat.ru/other/news-6721332-v-kanade-vyrazili-razocharovanie-lisheniem-turnirov-iz-za-nedopuska-rossiyan.html">В Канаде выразили разочарование лишением турниров из-за недопуска россиян</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:05</span> <a class="nodecor" href="https://www.championat.ru/hockey/news-6721288-raspisanie-matchej-mhl-na-1-dekabrya-2026-goda.html">Расписание матчей МХЛ на 1 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:01</span> <a class="nodecor" href="https://www.championat.ru/football/news-6721318-rasschityvali-na-pobedu-trener-fakela-bidzhiev-vyskazalsya-o-nichej-so-spartakom.html">«Рассчитывали на победу». Тренер «Факела» Биджиев высказался о ничьей со «Спартаком»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:00</span> <a class="nodecor" href="https://www.championat.ru/hockey/news-6720954-fotoreportazh-s-matcha-khl-dinamo-torpedo.html">Красковский придавил вратаря, Ореховский совещался с игроками. Фото победы «Динамо»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:58</span> <a class="nodecor" href="https://www.championat.ru/football/news-6721312-22-letnyaya-devushka-vozglavivshaya-tureckij-klub-debyutirovala-s-pobedy-so-schyotom-4-1.html">22-летняя девушка, возглавившая турецкий клуб, дебютировала с победы со счётом 4:1</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:50</span> <a class="nodecor" href="https://www.championat.ru/hockey/news-6721302-ak-bars-salavat-yulaev-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-1-dekabrya-2026.html">«Ак Барс» — «Салават Юлаев»: во сколько начало матча КХЛ, где смотреть трансляцию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:50</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6721134-cska-voshyol-v-chislo-13-klubov-licenzii-kotoryh-evroliga-namerena-sdelat-bessrochnymi.html">ЦСКА вошёл в число 13 клубов, лицензии которых Евролига намерена сделать бессрочными</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:47</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6721316-imenno-on-zastavil-tribuny-vzrevet-gromche-vsego-izdanie-iz-ssha-ob-igre-egora-dyomina.html">«Именно он заставил трибуны взреветь громче всего». Издание из США — об игре Егора Дёмина</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.championat.ru/rss/news/">Чемпионат</a></i></div><!--n:Спорт/Чемпионат на 261201_0900:s:11398135:e:4294-->
+<!----><h2 class="hspace">Наука на Вт 01 дек 2026 20:00</h2><!--2026-12-01 19:27:30-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:27</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/01/ideyu-individualnoy-antidronovoy-zashhity-podskazal-lovkiy-viking.html">Идею индивидуальной антидроновой защиты подсказал ловкий «викинг»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:49</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/01/zachem-dikobraz-svetitsya-v-ultrafiolete-uchenye-raskryli-udivitelnuyu-sposobnost-zverka.html">Зачем дикобраз светится в ультрафиолете: ученые раскрыли удивительную способность зверька</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:42</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/01/temperatura-v-cvete-rossiyskie-uchenye-sozdali-termometr-rabotayushhiy-ot-minus-270-do-plyus-120.html">Температура в цвете: российские ученые создали термометр, работающий от минус 270 до плюс 120</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:40</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/01/poiski-formuly-dolgoletiya-modificirovannye-bakterii-u-starykh-myshey-uluchshili-obmen-veshhestv.html">Поиски формулы долголетия: модифицированные бактерии у старых мышей улучшили обмен веществ</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:03</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/01/psikhologi-nazvali-odinochestvo-prostranstvom-dlya-rosta.html">Психологи назвали одиночество пространством для роста</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:56</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/01/issledovateli-obnaruzhili-strannuyu-meduzu-na-marse.html">Исследователи обнаружили странную «медузу» на Марсе</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:12</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/01/20-minut-do-genialnosti-v-kitae-sozdali-shapochku-dlya-povysheniya-intellekta.html">20 минут до гениальности: в Китае создали «шапочку» для повышения интеллекта</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">20:27</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/issledovanie-pozdnie-zavtraki-vedut-k-prezhdevremennoy-smerti.html">Исследование: поздние завтраки ведут к преждевременной смерти</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:30</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/uchenye-nauchili-specodezhdu-ochishhatsya-pod-dozhdem-i-solncem.html">Ученые научили спецодежду очищаться под дождем и солнцем</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:14</span> <a class="nodecor" href="https://www.mk.ru/science/2026/11/30/teplovuyu-anomaliyu-obnaruzhili-na-kuzbasse.html">Тепловую аномалию обнаружили на Кузбассе</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.mk.ru/rss/science/index.xml">МК</a></i></div><!--n:Наука/МК на 261201_2000:s:11402503:e:3913-->
+<!----><h2 class="hspace">Спорт на Вт 01 дек 2026 22:00</h2><!--2026-12-01 18:54:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:54</span> <a class="nodecor" href="https://www.sports.ru/automoto/1117455004-sebastyan-fettel-o-potere-rekorda-napominayu-detyam-chto-ostayus-samym.html">Себастьян Феттель о потере рекорда: «Напоминаю детям, что остаюсь самым молодым двукратным, трехкратным и четырехкратным чемпионом»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:53</span> <a class="nodecor" href="https://www.sports.ru/football/1117454990-mikel-arteta-igra-rukoj-eto-kogda-myach-kasaetsya-ruki-vopros-v-tom-pe.html">Микель Артета: «Игра рукой – это когда мяч касается руки. Вопрос в том, пенальти это или нет – здесь много нюансов. Все правила направлены на то, чтобы избегать «серых зон»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:51</span> <a class="nodecor" href="https://www.sports.ru/basketball/1117454987-v-novom-orleane-dovolny-fizicheskoj-formoj-zajona-uilyamsona-na-starte.html">В «Новом Орлеане» довольны физической формой Зайона Уильямсона на старте сезона</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117454999-borussiya-m-darmshtadt-startovye-sostavy-komand-na-match-kubka-germani.html">«Боруссия М» – «Дармштадт»: стартовые составы команд на матч Кубка Германии, 1 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117454997-bavariya-gerta-startovye-sostavy-komand-na-match-kubka-germanii-1-deka.html">«Бавария» – «Герта»: стартовые составы команд на матч Кубка Германии, 1 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:47</span> <a class="nodecor" href="https://www.sports.ru/tennis/1117454984-ferrer-o-reshayushhej-roli-pary-v-kubke-devisa-eto-kak-esli-by-isxod-f.html">Феррер о решающей роли пары в Кубке Дэвиса: «Это как если бы исход финала чемпионата мира по футболу решался в серии пенальти»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:44</span> <a class="nodecor" href="https://www.sports.ru/bandy/1117454969-chempionat-rossii-po-xokkeyu-s-myachom.html">Чемпионат России по хоккею с мячом. «СКА-Нефтяник» сыграет с «Динамо», «Байкальские соколы» встретятся с «Водником», другие матчи</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:43</span> <a class="nodecor" href="https://www.sports.ru/football/1117454989-vrach-czska-bezuglov-planiruet-vernutsya-k-rabote-cherez-nedelyu-posle.html">Перенесший инфаркт Безуглов планирует вернуться к работе в ЦСКА через неделю: «Все уже хорошо, перевели из реанимации в обычную палату»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:41</span> <a class="nodecor" href="https://www.sports.ru/hockey/1117454995-aleksej-morozov-v-pervoj-chasti-chempionata-kxl-ponravilas-intriga-tak.html">Алексей Морозов: «В первой части чемпионата КХЛ понравилась интрига. Такие гранды как СКА, «Ак Барс» не попадают в плей-офф. Это то, к чему мы шли – такой плотный чемпионат»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:40</span> <a class="nodecor" href="https://www.sports.ru/football/1117454344-bavariya-primet-gertu-v-1-8-finala-kubka-germanii-nachalo-matcha-v-224.html">«Бавария» примет «Герту» в 1/8 финала Кубка Германии. Начало матча – в 22:45</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://sports.ru/rss/all_news.xml">Спортс</a></i></div><!--n:Спорт/Спортс на 261201_2200:s:11406476:e:4871-->
+<!----><h2 class="hspace">В мире на Ср 02 дек 2026 06:00</h2><!--2026-12-02 05:53:06-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:53</span> <a class="nodecor" href="https://news.rambler.ru/world/57520561-ukraina-bolshe-ne-nuzhna-polskiy-ekspert-obyasnil-pochemu-kiev-opasen-dlya-es/">Украина больше не нужна? Польский эксперт объяснил, почему Киев опасен для ЕС</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:31</span> <a class="nodecor" href="https://news.rambler.ru/world/57519895-v-irane-vystupili-s-zayavleniem-o-treh-spornyh-ostrovah-v-persidskom-zalive/">В Иране выступили с заявлением о трех спорных островах в Персидском заливе</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:21</span> <a class="nodecor" href="https://news.rambler.ru/world/57520584-polsha-reshila-pripugnut-moskvu-skuchno-povtoryayutsya/">Польша решила припугнуть Москву. Скучно. Повторяются</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:11</span> <a class="nodecor" href="https://news.rambler.ru/world/57520425-knaysl-nazvala-detskoy-kritiku-evropeytsev-v-adres-uitkoffa-i-kushnera/">Кнайсль назвала детской критику европейцев в адрес Уиткоффа и Кушнера</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:04</span> <a class="nodecor" href="https://news.rambler.ru/world/57520416-yaponiya-narastit-rashody-na-armiya-do-ogromnyh-znacheniy/">Япония нарастит расходы на армия до огромных значений</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:05</span> <a class="nodecor" href="https://news.rambler.ru/world/57520442-v-rossii-svyazali-prizyv-makrona-k-trampu-s-uyazvimostyu-amerikanskogo-lidera/">В России связали призыв Макрона к Трампу с уязвимостью американского лидера</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:12</span> <a class="nodecor" href="https://news.rambler.ru/world/57520477-v-ep-dopustili-pogashenie-kreditov-kieva-za-schet-evropeyskih-grazhdan/">В ЕП допустили погашение кредитов Киева за счет европейских граждан</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:44</span> <a class="nodecor" href="https://news.rambler.ru/world/57520396-v-ssha-zayavili-o-razrushenii-ukrainy/">В США заявили о разрушении Украины</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:19</span> <a class="nodecor" href="https://news.rambler.ru/world/57520338-uitkoff-nazval-glavnoe-uslovie-dlya-zaversheniya-konflikta-na-ukraine/">Уиткофф назвал главное условие для завершения конфликта на Украине</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:47</span> <a class="nodecor" href="https://news.rambler.ru/world/57520354-garantii-evropy-po-ukraine-nazvali-nerealistichnymi/">Гарантии Европы по Украине назвали нереалистичными</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/world/">Рамблер</a></i></div><!--n:В мире/Рамблер на 261202_0600:s:11411415:e:3731-->
+<!----><h2 class="hspace">Экономика на Ср 02 дек 2026 07:30</h2><!--2026-12-02 07:27:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:27</span> <a class="nodecor" href="https://rg.ru/2026/12/02/reg-dfo/interes-kitajskogo-biznesa-k-investiciiam-v-rossiiu-zametno-vyros.html"> Интерес китайского бизнеса к инвестициям в Россию заметно вырос </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:39</span> <a class="nodecor" href="https://rg.ru/2026/12/02/reg-dfo/na-chukotke-budut-razvivat-infrastrukturu-i-podderzhivat-investorov.html"> На Чукотке будут развивать инфраструктуру и поддерживать инвесторов </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:26</span> <a class="nodecor" href="https://rg.ru/2026/12/02/reg-dfo/na-chukotke-zaveli-delo-o-moshennichestve-pri-postavke-oborudovaniia-v-aeroport.html"> На Чукотке завели дело о мошенничестве при поставке оборудования в аэропорт </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:31</span> <a class="nodecor" href="https://rg.ru/2026/12/02/reg-dfo/obem-investicij-v-razvitie-ekonomiki-arktiki-prevysil-800-mlrd-rublej.html"> Объем инвестиций в развитие экономики Арктики превысил 800 млрд рублей </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:57</span> <a class="nodecor" href="https://rg.ru/2026/12/02/eksperty-mirovoj-ekonomike-grozit-stagfliacionnyj-shok.html"> Миру грозит &quot;стагфляционный шок&quot;: Как это отразится на жизни россиян </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:01</span> <a class="nodecor" href="https://rg.ru/2026/12/01/stoimost-produktov-dlia-novogodnego-stola-za-god-vyrosla-menee-chem-na-3.html"> Стоимость продуктов для новогоднего стола за год выросла менее чем на 3% </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">22:36</span> <a class="nodecor" href="https://rg.ru/2026/12/01/obem-torgov-na-mosbirzhe-v-noiabre-sostavil-1976-trilliona-rublej.html"> Объем торгов на Мосбирже в ноябре составил 197,6 триллиона рублей </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">22:14</span> <a class="nodecor" href="https://rg.ru/2026/12/01/putin-obem-investicij-rf-v-ekonomiku-uzbekistana-prevysil-12-mlrd-dollarov.html"> Путин: Объем инвестиций РФ в экономику Узбекистана превысил 12 млрд долларов </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">21:56</span> <a class="nodecor" href="https://rg.ru/2026/12/01/centrobank-ustanovil-minimalnye-trebovaniia-k-kapitalu-cifrovyh-depozitariev.html"> Центробанк установил минимальные требования к капиталу цифровых депозитариев </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">21:40</span> <a class="nodecor" href="https://rg.ru/2026/12/01/aeroport-sheremetevo-obsluzhivaet-rejsy-po-soglasovaniiu-s-vedomstvami.html"> Аэропорт Шереметьево обслуживает рейсы по согласованию с ведомствами </a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://rg.ru/xml/rubrics/ekonomika.xml">Российская газета</a></i></div><!--n:Экономика/Российская газета на 261202_0700:s:11415217:e:3925-->
+<!----><h2 class="hspace">В мире на Ср 02 дек 2026 08:00</h2><!--2026-12-02 06:00:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:00</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097702/giacintyb-unictozili-zamaskirovannye-punktyvsu-lucsee-video-izzony-svo/">«Гиацинты-Б» уничтожили замаскированные пункты ВСУ. Лучшее видео из зоны СВО</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:51</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097708/kogda-sneg-nevradost-kak-uberec-lapy-sobaki-otreagentov/">Когда снег не в радость: как уберечь лапы собаки от реагентов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:41</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097711/modno-inedorogo-kak-vybrat-tepluu-istilnuu-ekosubu-aii/">Модно и недорого: как выбрать теплую и стильную эко-шубу</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:55</span> <a class="nodecor" href="https://www.5-tv.ru/tabloid/5095957/goroskop-nasegodna-2dekabra-dla-vsekh-znakov-zodiaka/">🧙‍♀ Гороскоп на сегодня, 2 декабря, для всех знаков зодиака</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:37</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097709/maso-smajonezom-ialkogol-sosladkim-cem-opasno-prazdnicnoe-menu/">Мясо с майонезом и алкоголь со сладким: чем опасно праздничное меню</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:11</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097714/rossiane-vse-case-isut-novuu-rabotu-zaspinoj-urabotodatela/">Россияне все чаще ищут новую работу за спиной у работодателя</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:13</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097710/umer-amerikanskij-milliarder-uorren-baffet/">Умер один из самых богатых людей мира Уоррен Баффетт</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:00</span> <a class="nodecor" href="https://www.5-tv.ru/tabloid/5094359/kuda-poehat-nanovogodnie-kanikuly-2027-samye-skazocnye-goroda-rossii-zimoj/">Куда поехать на новогодние каникулы — 2027: самые сказочные города России зимой</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:12</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097720/vakutii-zazgli-pervuu-vstrane-novogodnuu-elku-ded-moroz/">В Якутии зажгли первую в России новогоднюю елку</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097703/drony-protaranili-bespilotniki-vsu-pramo-vvozdukhe-lucsee-video-izzony-svo/">Дроны протаранили беспилотники ВСУ прямо в воздухе. Лучшее видео из зоны СВО</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.5-tv.ru/news/rss/">Пятый канал</a></i></div><!--n:В мире/Пятый канал на 261202_0800:s:11419239:e:3673-->
+<!----><h2 class="hspace">Москва на Ср 02 дек 2026 08:30</h2><!--2026-12-01 23:38:37-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">23:38</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57519626-sobyanin-soobschil-ob-unichtozhenii-uzhe-35-letevshih-na-moskvu-bespilotnikov/">Собянин сообщил об уничтожении уже 35 летевших на Москву беспилотников</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">22:40</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57514609-v-moskve-k-novomu-godu-ukrasili-165-avtobusov-i-elektrobusov/">В Москве к Новому году украсили 165 автобусов и электробусов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">21:30</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57516457-raskryta-stoimost-samoy-deshevoy-kvartiry-v-moskve/">Раскрыта стоимость самой дешевой квартиры в Москве</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">20:39</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57519405-sobyanin-10-bespilotnikov-unichtozheno-sistemoy-pvo-na-podlete-k-moskve/">Собянин: 10 беспилотников уничтожено системой ПВО на подлете к Москве</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:42</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57519077-v-moskvariume-vodolazy-naryadili-podvodnuyu-elku-sredi-ryb/">В "Москвариуме" водолазы нарядили подводную елку среди рыб</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:16</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57518532-vecherom-1-dekabrya-v-moskve-probki-dostigli-8-ballov/">Вечером 1 декабря в Москве пробки достигли 8 баллов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">17:50</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57518128-v-moskve-ustanovili-novogodnie-svetovye-konstruktsii/">В Москве установили новогодние световые конструкции</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">17:27</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57514828-dvizhenie-transporta-na-moskvoretskoy-naberezhnoy-vremenno-perekryto/">Движение транспорта на Москворецкой набережной временно перекрыто</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">16:29</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57517646-v-moskve-nachali-snosit-arku-glavnogo-vhoda-v-zoopark-foto/">В Москве начали сносить арку главного входа в зоопарк: фото</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">16:11</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57507399-proshedshaya-osen-v-moskve-stala-odnoy-iz-samyh-teplyh/">Прошедшая осень в Москве стала одной из самых теплых</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/moscow_city/">Рамблер</a></i></div><!--n:Москва/Рамблер на 261202_0800:s:11422990:e:3693-->
+<!----><h2 class="hspace">Спорт на Ср 02 дек 2026 09:30</h2><!--2026-12-02 09:29:33-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:29</span> <a class="nodecor" href="https://www.championat.ru/volleyball/news-6722708-raspisanie-matchej-zhenskoj-superligi-po-volejbolu-na-2-dekabrya.html">Расписание матчей женской Суперлиги по волейболу на 2 декабря</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:26</span> <a class="nodecor" href="https://www.championat.ru/football/news-6722714-ot-gazona-ne-schitaetsya-genich-o-nenaznachennom-penalti-v-matche-fakela-so-spartakom.html">«От газона не считается». Генич — о неназначенном пенальти в матче «Факела» со «Спартаком»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:25</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6722018-nikola-jokich-ocenil-velichie-lebrona-dzhejmsa-pered-ochnym-protivostoyaniem-v-nba.html">Никола Йокич оценил величие Леброна Джеймса перед очным противостоянием в НБА</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:23</span> <a class="nodecor" href="https://www.championat.ru/football/news-6722706-kristian-kivu-vyskazalsya-o-golkiperah-intera.html">Кристиан Киву высказался о голкиперах «Интера»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:20</span> <a class="nodecor" href="https://www.championat.ru/hockey/news-6722460-cska-severstal-vo-skolko-nachalo-matcha-khl-sezona-2026-2027-gde-smotret-pryamuyu-translyaciyu-2-dekabrya-2026.html">ЦСКА — «Северсталь»: во сколько начало матча КХЛ, где смотреть трансляцию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:17</span> <a class="nodecor" href="https://www.championat.ru/volleyball/news-6722694-raspisanie-matchej-muzhskoj-superligi-po-volejbolu-na-2-dekabrya.html">Расписание матчей мужской Суперлиги по волейболу на 2 декабря</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:16</span> <a class="nodecor" href="https://www.championat.ru/football/news-6722690-barselona-atletiko-madrid-vo-skolko-nachalo-matcha-la-ligi-2026-2027-gde-smotret-pryamuyu-translyaciyu-2-dekabrya-2026.html">«Барселона» — «Атлетико» Мадрид: во сколько начало матча Ла Лиги, где смотреть трансляцию</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:15</span> <a class="nodecor" href="https://www.championat.ru/football/news-6722698-krivcov-pered-chempionskim-matchem-polovina-krasnodara-usnut-ne-mogla-a-my-igrali-v-cs.html">Кривцов: перед чемпионским матчем половина «Краснодара» уснуть не могла, а мы играли в CS</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:15</span> <a class="nodecor" href="https://www.championat.ru/figureskating/news-6722444-averbuh-otchityval-syna-zagitova-popravlyala-naryad-sinicinoj-nadeli-naruchniki-foto-s-shou.html">Авербух отчитывал сына, Загитова поправляла наряд, Синициной надели наручники. Фото с шоу</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:14</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6722700-sbornaya-francii-po-basketbolu-pobila-istoricheskij-rekord-41-letnej-davnosti.html">Сборная Франции по баскетболу побила исторический рекорд 41-летней давности</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.championat.ru/rss/news/">Чемпионат</a></i></div><!--n:Спорт/Чемпионат на 261202_0900:s:11426755:e:4299-->
+<!----><h2 class="hspace">Наука на Ср 02 дек 2026 20:00</h2><!--2026-12-02 19:09:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:09</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/sem-zagadok-merkuriya-k-planete-pribyl-kompleks-bepicolombo.html">Семь загадок Меркурия: к планете прибыл комплекс  BepiColombo</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">17:08</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/tayna-pervoy-planety-evropeysko-yaponskaya-missiya-bepicolombo-s-rossiyskim-uchastiem-dostigla-orbity-merkuriya.html">Тайна первой планеты: европейско-японская миссия BepiColombo с российским участием достигла орбиты Меркурия</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">16:07</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/nadpis-prizrak-na-kolizee-perepisala-istoriyu-stroitelstva-areny.html">Надпись-призрак на Колизее переписала историю строительства арены</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:01</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/issledovateli-vyyavili-trevozhnuyu-svyaz-mezhdu-gerpesom-i-alcgeymerom.html">Исследователи выявили тревожную связь между герпесом и Альцгеймером</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">14:35</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/glaz-afriki-okazalsya-kamennoy-letopisyu-zafiksiroval-raspad-pangei.html">«Глаз Африки» оказался каменной летописью: зафиксировал распад Пангеи</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:32</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/ozonovaya-dyra-pobila-rekordnye-razmery-nad-antarktidoy-chem-grozit.html">Озоновая дыра побила рекордные размеры над Антарктидой: чем грозит</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:23</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/genetiki-nashli-obshhuyu-osnovu-dvukh-zagadochnykh-sostoyaniy-organizma.html">Генетики нашли общую основу двух загадочных состояний организма</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">10:45</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/akademik-ran-dopustil-obnaruzhenie-vnezemnoy-zhizni-v-blizhayshie-desyat-let.html">Академик РАН допустил обнаружение внеземной жизни в ближайшие десять лет</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:56</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/na-solnce-posle-trekhdnevnogo-zatishya-proizoshli-tri-vspyshki.html">На Солнце после трехдневного затишья произошли три вспышки</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">08:02</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/02/uchyonye-predupredili-o-vozmozhnosti-rekordnogo-po-sile-el-nino.html"> Учёные предупредили о возможности рекордного по силе Эль-Ниньо</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.mk.ru/rss/science/index.xml">МК</a></i></div><!--n:Наука/МК на 261202_2000:s:11431128:e:3943-->
+<!----><h2 class="hspace">Спорт на Ср 02 дек 2026 22:00</h2><!--2026-12-02 18:55:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:55</span> <a class="nodecor" href="https://www.sports.ru/basketball/1117456027-denver-poka-ne-rassmatrivaet-uvolnenie-devida-adelmana.html">«Денвер» пока не рассматривает увольнение Дэвида Адельмана</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:53</span> <a class="nodecor" href="https://www.sports.ru/football/1117456029-sent-dzhonston-sent-mirren-startovye-sostavy-komand-na-match-premershi.html">«Сент-Джонстон» – «Сент-Миррен»: стартовые составы команд на матч Премьершипа, 2 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:53</span> <a class="nodecor" href="https://www.sports.ru/football/1117456028-kilmarnok-xibernian-startovye-sostavy-komand-na-match-premershipa-2-de.html">«Килмарнок» – «Хиберниан»: стартовые составы команд на матч Премьершипа, 2 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:01</span> <a class="nodecor" href="https://www.sports.ru/hockey/1117455224-fonbet-chempionat-kxl-avangard-primet-spartak-lokomotiv-protiv-dinamo-.html">Фонбет Чемпионат КХЛ. «Локомотив» по буллитам проиграл «Динамо» Москва, ЦСКА победил «Северсталь», «Авангард» уступил «Спартаку»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:49</span> <a class="nodecor" href="https://www.sports.ru/hockey/1117456008-kucherov-xejgl-i-xedman-veroyatno-ne-sygrayut-s-monrealem-iz-za-travm.html">Кучеров, Хэйгл и Хедман, вероятно, не сыграют с «Монреалем» из-за травм</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117456020-rejndzhers-dandi-yunajted-startovye-sostavy-komand-na-match-premership.html">«Рейнджерс» – «Данди Юнайтед»: стартовые составы команд на матч Премьершипа, 2 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117456018-xarts-aberdin-startovye-sostavy-komand-na-match-premershipa-2-dekabrya.html">«Хартс» – «Абердин»: стартовые составы команд на матч Премьершипа, 2 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117456017-falkirk-mazeruell-startovye-sostavy-komand-na-match-premershipa-2-deka.html">«Фалкирк» – «Мазеруэлл»: стартовые составы команд на матч Премьершипа, 2 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117456016-dandi-seltik-startovye-sostavy-komand-na-match-premershipa-2-dekabrya-.html">«Данди» – «Селтик»: стартовые составы команд на матч Премьершипа, 2 декабря 2026 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/football/1117456015-ajntraxt-f-borussiya-d-startovye-sostavy-komand-na-match-kubka-germani.html">«Айнтрахт Ф» – «Боруссия Д»: стартовые составы команд на матч Кубка Германии, 2 декабря 2026 года</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://sports.ru/rss/all_news.xml">Спортс</a></i></div><!--n:Спорт/Спортс на 261202_2200:s:11435131:e:4325-->
+<!----><h2 class="hspace">В мире на Чт 03 дек 2026 06:00</h2><!--2026-12-03 05:05:34-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:05</span> <a class="nodecor" href="https://news.rambler.ru/world/57527754-polnaya-chush-belyy-dom-otvetil-na-soobscheniya-ob-otstavke-hegseta/">"Полная чушь": Белый дом ответил на сообщения об отставке Хегсета</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:31</span> <a class="nodecor" href="https://news.rambler.ru/world/57527613-knaysl-predlozhila-variant-sostava-evrotroyki/">Кнайсль предложила вариант состава "евротройки"</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:56</span> <a class="nodecor" href="https://news.rambler.ru/world/57527383-evrokomissiya-raskryla-shokiruyuschie-dannye-po-ukraine/">Еврокомиссия раскрыла шокирующие данные по Украине</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:29</span> <a class="nodecor" href="https://news.rambler.ru/world/57527439-evrodeputat-raskryl-plany-izyatiya-aktivov-rossii/">Евродепутат раскрыл планы изъятия активов России</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:13</span> <a class="nodecor" href="https://news.rambler.ru/world/57527414-tseny-na-elektrichestvo-v-evrope-vzleteli-do-maksimuma-s-2022-goda/">Цены на электричество в Европе взлетели до максимума с 2022 года</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">01:13</span> <a class="nodecor" href="https://news.rambler.ru/world/57527370-v-ispanii-zapodozrili-sanchesa-v-svyazyah-s-prestupnoy-gruppoy/">В Испании заподозрили Санчеса в связях с преступной группой</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:53</span> <a class="nodecor" href="https://news.rambler.ru/world/57527365-merkel-vystupila-s-neobychnym-prizyvom-po-ukraine/">Меркель выступила с необычным призывом по Украине</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:34</span> <a class="nodecor" href="https://news.rambler.ru/world/57527163-v-britanii-raskryli-sekret-uspeshnogo-diktatora/">В Британии раскрыли секрет «успешного диктатора»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">23:59</span> <a class="nodecor" href="https://news.rambler.ru/world/57527244-ek-obyazhet-strany-es-stroit-energoinfrastrukturu-s-uchetom-riskov-atak/">ЕК обяжет страны ЕС строить энергоинфраструктуру с учетом рисков атак</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">23:56</span> <a class="nodecor" href="https://news.rambler.ru/world/57527172-tauber-sandu-i-ee-partiya-navyazyvayut-grazhdanam-moldavii-obedinenie-s-rumyniey/">Таубер: Санду и ее партия навязывают гражданам Молдавии объединение с Румынией</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/world/">Рамблер</a></i></div><!--n:В мире/Рамблер на 261203_0600:s:11439524:e:3608-->
+<!----><h2 class="hspace">Экономика на Чт 03 дек 2026 07:30</h2><!--2026-12-03 07:00:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://rg.ru/2026/12/03/kolichestvo-sim-kart-i-bankovskih-kart-dlia-inostrancev-predlagaiut-ogranichit.html"> Количество SIM-карт и банковских карт для иностранцев предлагают ограничить </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://rg.ru/2026/12/03/v-rf-meniaetsia-bazovyj-standart-zashchity-klientov-investicionnyh-fondov.html"> В РФ меняется базовый стандарт защиты клиентов инвестиционных фондов </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:27</span> <a class="nodecor" href="https://rg.ru/2026/12/03/reg-dfo/na-kamchatke-vertolet-vyvez-passazhirov-iz-podtoplennyh-tilichikov.html"> На Камчатке вертолет вывез пассажиров из подтопленных Тиличиков </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:07</span> <a class="nodecor" href="https://rg.ru/2026/12/03/reg-dfo/otkaz-ot-mehanizmov-gchp-mozhet-privesti-k-potere-do-29-trln-rublej-investicij.html"> Отказ от механизмов ГЧП может привести к потере до 29 трлн рублей инвестиций </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:58</span> <a class="nodecor" href="https://rg.ru/2026/12/03/ria-novosti-v-rf-zafiksirovana-samaia-nizkaia-bezrabotica-sredi-stran-g20.html"> РИА Новости: В РФ зафиксирована самая низкая безработица среди стран G20 </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:00</span> <a class="nodecor" href="https://rg.ru/2026/12/03/budget-dok.html"> Федеральный закон от 30 ноября 2026 г. N 358-ФЗ &quot;О федеральном бюджете на 2027 год и на плановый период 2028 и 2029 годов&quot; </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:00</span> <a class="nodecor" href="https://rg.ru/2026/12/03/fz359-dok.html"> Федеральный закон от 30 ноября 2026 г. N 359-ФЗ &quot;О внесении изменений в Бюджетный кодекс Российской Федерации и отдельные законодательные акты Российской Федерации&quot; </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:59</span> <a class="nodecor" href="https://rg.ru/2026/12/03/reg-pfo/srazu-4-rossijskih-aeroporta-perestali-prinimat-i-otpravliat-samolety.html"> Сразу 4 российских аэропорта перестали принимать и отправлять рейсы </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">00:00</span> <a class="nodecor" href="https://rg.ru/2026/12/03/reg-cfo/ekspert-napomnil-grazhdanam-o-vozmozhnosti-svobodno-rasporiazhatsia-mashino-mestami.html"> Эксперт напомнил гражданам о возможности свободно распоряжаться машино-местами </a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">23:17</span> <a class="nodecor" href="https://rg.ru/2026/12/02/mincifry-oproverglo-massovoe-otkliuchenie-sviazi-iz-za-bazy-imei-s-2027-goda.html"> Минцифры опровергло массовое отключение связи из-за базы IMEI с 2027 года </a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://rg.ru/xml/rubrics/ekonomika.xml">Российская газета</a></i></div><!--n:Экономика/Российская газета на 261203_0700:s:11443203:e:4103-->
+<!----><h2 class="hspace">В мире на Чт 03 дек 2026 08:00</h2><!--2026-12-03 06:21:00-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:21</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097884/bal-nakotoryj-nelza-kupit-bilet-vmoskve-vstretilis-tri-tysaci-kadetov/">Бал, на который нельзя купить билет: в Москве собрались три тысячи кадетов</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:34</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097880/bez-zasity-zascet-budzeta-garri-imegan-otkazali-vpolicejskoj-okhrane/">Без защиты за счет бюджета: Гарри и Меган отказали в полицейской охране</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">04:46</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097882/vynicego-nezakazyvali-mosenniki-ispolzuut-novuu-ulovku-sposylkami-aii/">«Вы ничего не заказывали?»: мошенники используют новую уловку с посылками</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:59</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097883/napatom-kanale-akcia-den-dobrykh-del-dla-cetyrekhletnej-margarity/">На Пятом канале акция «День добрых дел» для четырехлетней Маргариты</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">03:53</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097878/koska-mozet-polucit-ozogi-vosne-veterinar-predupredila-obopasnosti-aii/">Кошка может получить ожоги во сне: ветеринар предупредила об опасности</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:33</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097879/neskoncaemyj-serial-pocemu-larina-pozvala-nadetektor-zenu-konstantina-soloveva/">«Нескончаемый сериал»: почему Ларина позвала на детектор лжи жену Константина Соловьева</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:55</span> <a class="nodecor" href="https://www.5-tv.ru/news/5043944/goroskop-nasegodna-6noabra-dla-vseh-znakov-zodiaka/">🧙‍♀ Гороскоп на сегодня, 6 ноября, для всех знаков зодиака</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:48</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097890/zacem-ona-tak-delaet-anna-kalasnikova-raskritikovala-saru-dzessiku-parker/">«Зачем она так делает?» — Анна Калашникова раскритиковала Сару Джессику Паркер</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:15</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097765/zasokhsaa-eda-izirnye-patna-kak-vernut-mikrovolnovke-cistotu/">Засохшая еда и жирные пятна: как вернуть микроволновке чистоту</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">07:00</span> <a class="nodecor" href="https://www.5-tv.ru/news/5097876/rotacia-vsu-zakoncilas-udarom-rossijskikh-dronov-lucsee-video-izzony-svo/">Ротация ВСУ закончилась ударом российских дронов. Лучшее видео из зоны СВО</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.5-tv.ru/news/rss/">Пятый канал</a></i></div><!--n:В мире/Пятый канал на 261203_0800:s:11447403:e:3901-->
+<!----><h2 class="hspace">Москва на Чт 03 дек 2026 08:30</h2><!--2026-12-02 22:11:31-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">22:11</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57526316-sobyanin-poobeschal-metro-v-himkah-ranshe-obeschannogo-sroka/">Собянин пообещал метро в Химках раньше обещанного срока</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">22:07</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57526221-sobyanin-obyasnil-kak-vzyatie-genoma-u-migrantov-povliyalo-na-raskrytie-prestupleniy/">Собянин объяснил, как взятие генома у мигрантов повлияло на раскрытие преступлений</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">21:56</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57513344-moskvichey-predupredili-o-snege-i-gololeditse-v-chetverg/">Москвичей предупредили о снеге и гололедице в четверг</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">20:45</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57526355-sobyanin-moskvu-ukrashayut-uzhe-v-oktyabre-dlya-povysheniya-nastroeniya-v-seruyu-pogodu/">Собянин: Москву украшают уже в октябре для повышения настроения в серую погоду</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">20:26</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57525941-dlya-vsm-v-moskve-postroyat-novyy-vokzal/">Для ВСМ в Москве построят новый вокзал</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">19:01</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57525955-sobyanin-beskonechno-stroit-dorogi-v-moskve-nelzya/">Собянин: Бесконечно строить дороги в Москве нельзя</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:59</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57526001-vyacheslav-fetisov-nazval-moskvu-sportivnoy-stolitsey-mira/">Вячеслав Фетисов назвал Москву спортивной столицей мира</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:58</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57525853-sobyanin-zayavil-chto-moskvichi-stali-chasche-polzovatsya-mtsd/">Собянин заявил, что москвичи стали чаще пользоваться МЦД</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:56</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57525709-sobyanin-po-programme-renovatsii-v-moskve-pereselili-uzhe-bolee-300-tysyach-chelovek/">Собянин: По программе реновации в Москве переселили уже более 300 тысяч человек</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:55</span> <a class="nodecor" href="https://news.rambler.ru/moscow_city/57525652-sobyanin-obyasnil-kak-moskva-pomogaet-priblizit-pobedu-v-svo/">Собянин объяснил, как Москва помогает приблизить победу в СВО</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://news.rambler.ru/rss/moscow_city/">Рамблер</a></i></div><!--n:Москва/Рамблер на 261203_0800:s:11451382:e:3778-->
+<!----><h2 class="hspace">Спорт на Чт 03 дек 2026 09:30</h2><!--2026-12-03 09:27:48-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:27</span> <a class="nodecor" href="https://www.championat.ru/football/news-6724088-igrok-dinamo-mh-smelov-kratko-oharakterizoval-predstoyaschuyu-igru-s-krylyami-sovetov.html">Игрок «Динамо» Мх Смелов кратко охарактеризовал предстоящую игру с «Крыльями Советов»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:27</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6724090-video-igrok-nba-styuart-podul-v-lico-byvshemu-odnoklubniku-i-poluchil-nesportivnyj-fol.html">Видео: игрок НБА Стюарт подул в лицо бывшему одноклубнику и получил неспортивный фол</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:24</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6724082-luka-donchich-v-gruboj-forme-potreboval-ot-uilyamsona-zamolchat-vo-vremya-matcha-nba.html">Лука Дончич в грубой форме потребовал от Уильямсона замолчать во время матча НБА</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:22</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6724072-ya-prosto-ustal-ot-dezhavyu-porter-o-porazheniyah-bruklina-v-nyneshnem-sezone-nba.html">«Я просто устал от дежавю». Портер — о поражениях «Бруклина» в нынешнем сезоне НБА</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:21</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6724076-video-eks-igrok-klippers-prinyos-minnesote-pobedu-nad-byvshim-klubom-za-0-6-s-do-sireny.html">Видео: экс-игрок «Клипперс» принёс «Миннесоте» победу над бывшим клубом за 0,6 с до сирены</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:18</span> <a class="nodecor" href="https://www.championat.ru/volleyball/news-6724074-raspisanie-matchej-muzhskoj-superligi-po-volejbolu-na-3-dekabrya.html">Расписание матчей мужской Суперлиги по волейболу на 3 декабря</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:15</span> <a class="nodecor" href="https://www.championat.ru/hockey/news-6723790-karnauhov-otmechal-pobednuyu-shajbu-kozyrev-zadumalsya-na-lavke-foto-porazheniya-severstali.html">Карнаухов отмечал победную шайбу, Козырев задумался на лавке. Фото поражения «Северстали»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:12</span> <a class="nodecor" href="https://www.championat.ru/basketball/news-6724056-los-andzheles-klippers-minnesota-timbervulvz-rezultat-matcha-3-dekabrya-2026-schet-122-124-regulyarnyj-chempionat-nba-2026-2027.html">«Миннесота» обыграла «Лос-Анджелес Клипперс» в НБА. Три игрока оформили дабл-даблы</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:07</span> <a class="nodecor" href="https://www.championat.ru/football/news-6724064-arsenal-ne-smog-vyigrat-v-chetvyortom-matche-podryad-vo-vseh-turnirah.html">«Арсенал» не смог выиграть в четвёртом матче подряд во всех турнирах</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">09:00</span> <a class="nodecor" href="https://www.championat.ru/hockey/news-6723188-raspisanie-matchej-mhl-na-3-dekabrya-2026-goda.html">Расписание матчей МХЛ на 3 декабря 2026 года</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.championat.ru/rss/news/">Чемпионат</a></i></div><!--n:Спорт/Чемпионат на 261203_0900:s:11455232:e:4315-->
+<!----><h2 class="hspace">Наука на Чт 03 дек 2026 20:00</h2><!--2026-12-03 16:51:15-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">16:51</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/03/uchenye-obyavili-o-nakhodke-predpolagaemogo-mavzoleya-aleksandra-makedonskogo-ostankov-ne-obnaruzheno.html">Ученые объявили о находке предполагаемого мавзолея Александра Македонского: останков не обнаружено</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">16:15</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/03/issledovatel-nashhupal-razgadku-teksta-na-festskom-diske.html">Исследователь нащупал разгадку текста на Фестском диске</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">15:29</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/03/u-beregov-evropeyskoy-strany-nashli-neobychnoe-sooruzhenie-iz-bryoven.html">У берегов европейской страны нашли необычное сооружение из брёвен</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">14:51</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/03/pod-drevneegipetskim-gorodom-obnaruzheno-zagadochnoe-sooruzhenie.html">Под древнеегипетским городом обнаружено загадочное сооружение</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:12</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/03/drevnyaya-dnk-raskryla-khrupkoe-ubezhishhe-lednikovogo-perioda.html">Древняя ДНК раскрыла хрупкое убежище ледникового периода</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">13:11</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/03/teleskop-pererisoval-mlechnyy-put-posle-polutora-trillionov-nablyudeniy.html">Телескоп перерисовал Млечный Путь после полутора триллионов наблюдений</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">11:23</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/03/posle-dvukh-nedel-zatishya-na-solnce-zametili-ozhivlenie.html">После двух недель затишья на Солнце заметили оживление</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">06:15</span> <a class="nodecor" href="https://www.mk.ru/science/2026/12/03/uchyonye-nashli-v-sovremennykh-belkakh-podskazki-ob-atmosfere-drevney-zemli.html">Учёные нашли в современных белках подсказки об атмосфере древней Земли</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">05:15</span> <a class="nodecor" href="https://www.mk.ru/social/2026/12/03/arkheologi-zayavili-ob-obnaruzhenii-legendarnoy-grobnicy-aleksandra-makedonskogo.html">Археологи заявили об обнаружении легендарной гробницы Александра Македонского</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">02:09</span> <a class="nodecor" href="https://www.mk.ru/social/2026/12/03/upotreblenie-ultrapererabotannykh-produktov-svyazali-s-oslableniem-myshc-nog.html">Употребление ультрапереработанных продуктов связали с ослаблением мышц ног</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://www.mk.ru/rss/science/index.xml">МК</a></i></div><!--n:Наука/МК на 261203_2000:s:11459621:e:3953-->
+<!----><h2 class="hspace">Спорт на Чт 03 дек 2026 22:00</h2><!--2026-12-03 18:49:58-->
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:49</span> <a class="nodecor" href="https://www.sports.ru/biathlon/1117456203-kubok-ibu-biatlonisty-probegut-korotkie-individualnye-gonki.html">Кубок IBU. Шово и Карлье одержали победы в коротких индивидуальных гонках</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/basketball/1117456997-kejd-kanningem-nameren-stat-novym-liczom-nba-ya-sposoben-na-eto.html">Кейд Каннингем намерен стать новым лицом НБА: «Я способен на это»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:48</span> <a class="nodecor" href="https://www.sports.ru/hockey/1117457006-tkachev-o-matche-protiv-ska-pod-rukovodstvom-razina.html">Ткачев о 3:2 со СКА и принципиальности матча с командой Разина: «Для меня обычная игра. Мне нечего ответить, только на льду»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:43</span> <a class="nodecor" href="https://www.sports.ru/football/1117456999-malen-tyuram-i-rabo-nominirovany-na-priz-igroku-mesyacza-v-serii-a.html">Мален, Тюрам, Рабьо и Фраттези номинированы на приз игроку месяца в Серии А</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:42</span> <a class="nodecor" href="https://www.sports.ru/automoto/1117457005-dzhordzh-rassell-zhdu-ne-dozhdus-zaversheniya-sezona.html">Джордж Расселл: «Жду не дождусь завершения сезона»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:41</span> <a class="nodecor" href="https://www.sports.ru/biathlon/1117456992-kubok-mira-sprint-tandrevold-startuet-20-j-minkkinen-38-j-bene-42-j-ma.html">Кубок мира. Спринт. Тандревольд стартует 20-й, Минккинен – 38-й, Бене – 42-й, Магнуссон – 46-й, Жанмонно – 50-й, Симон – 54-й, Эльвира Оберг – 66-й, Виттоцци – 72-й</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:20</span> <a class="nodecor" href="https://www.sports.ru/hockey/1117449848-sports-ishhet-avtora-xokkejnyx-novostej.html">Спортс” ищет автора хоккейных новостей</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:38</span> <a class="nodecor" href="https://www.sports.ru/tennis/1117456990-shnajder-o-prizovyx-na-tbsh-s-nami-delyatsya-samoj-maloj-chastyu-eto-n.html">Шнайдер о призовых на ТБШ: «С нами делятся самой малой частью – это не очень приятно»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:38</span> <a class="nodecor" href="https://www.sports.ru/football/1117456983-yuran-v-oranzhevyx-valenkax-rukovodil-uralom-na-matche-s-shinnikom-ne-.html">Юран в оранжевых валенках руководил «Уралом» на матче с «Шинником»: «Ножки подзамерзли, а в них – топ. Они классные, буду зимой ходить. Вспомнил детство»</a></div>
+</div>
+<div class="rssn mw_f scroll">
+  <div><span class="smaller gray hspace">18:35</span> <a class="nodecor" href="https://www.sports.ru/football/1117456987-smolov-o-bubnove-ego-realno-lyudi-smotryat-sumasshedshij-ded-oret-kaku.html">Смолов о Бубнове: «Сумасшедший дед орет какую-то чушь – и людям прикольно это смотреть. У него есть аудитория»</a></div>
+</div><div class="rssn hspace gray small"><i>Источник: <a class="rssurl" href="https://sports.ru/rss/all_news.xml">Спортс</a></i></div><!--n:Спорт/Спортс на 261203_2200:s:11463634:e:4303-->
