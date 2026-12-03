@@ -48,6 +48,7 @@ dt { margin:20px; }
 .yb .smaller1 { font-size:100%; }
 .yb .smaller2 { font-size:90%; }
 .yb .smaller3 { display:none; }
+.yb .titl { max-width:830px; }
 .rss { min-height:150px; }
 .rss strong { font-weight:normal; }
 @media (max-width:800px){ .rss img { border-radius:2px; display:block; margin:0 0 10px 0; }}

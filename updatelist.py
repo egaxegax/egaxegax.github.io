@@ -46,9 +46,9 @@ def tr_cut(t):
   t = t.strip()
   return t
 
-def main(path='.', cwd='', tfilter='', doremove='1'):
+def main(path='.', doremove='1'):
+  cwd = os.path.basename(os.path.dirname(os.path.abspath(path)))
   count = 0
-  if not cwd: cwd = os.path.normpath(path).split('/')[0]
   for root, dirs, files in os.walk(path, topdown=False):
     for name in files:
       if 'README' in name and cwd in ('books', 'foto', 'fotosite', 'posts', 'songs'):
@@ -57,23 +57,22 @@ def main(path='.', cwd='', tfilter='', doremove='1'):
             m = re.search(r'<!--n:(.+):s:(\d+):e:(\d+)-->', item)
             try:    subj, titl = m.group(1).split('/')
             except: print(root, name, '\n', item) ; subj = '' ; titl = m.group(1)
-            if tfilter == '' or re.search(tfilter, item):
-              os.makedirs(os.path.join(root, subj), exist_ok=True)
-              with open(os.path.join(root, subj, tr_cut(titl)+'.md'), 'w', encoding='utf-8', newline='\n') as ff:
-                ff.write(item[:-(len(m.group())+1)])
-              # if cwd in ('books',):
-              #   try:
-              #     import io, base64
-              #     from PIL import Image
-              #     m = re.search(r'<!--cover:([^>]*)-->', item)
-              #     im = Image.open(io.BytesIO(base64.b64decode(m.group(1))))
-              #     im_rgb = im.convert('RGB')
-              #     im_rgb.thumbnail((240,240))
-              #     buffer = os.path.join(root, subj, tr_cut(titl)+'.jpg')
-              #     im_rgb.save(buffer, format='JPEG')
-              #   except:
-              #     print('No image:', ff)
-              count += 1
+            os.makedirs(os.path.join(root, subj), exist_ok=True)
+            with open(os.path.join(root, subj, tr_cut(titl)+'.md'), 'w', encoding='utf-8', newline='\n') as ff:
+              ff.write(item[:-(len(m.group())+1)])
+            # if cwd in ('books',):
+            #   try:
+            #     import io, base64
+            #     from PIL import Image
+            #     m = re.search(r'<!--cover:([^>]*)-->', item)
+            #     im = Image.open(io.BytesIO(base64.b64decode(m.group(1))))
+            #     im_rgb = im.convert('RGB')
+            #     im_rgb.thumbnail((240,240))
+            #     buffer = os.path.join(root, subj, tr_cut(titl)+'.jpg')
+            #     im_rgb.save(buffer, format='JPEG')
+            #   except:
+            #     print('No image:', ff)
+            count += 1
         if doremove == '1':
           os.remove(os.path.join(root, name))
   print('Extracted:', count)

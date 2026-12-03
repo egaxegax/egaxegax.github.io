@@ -136,7 +136,7 @@ def main(path='.', outdir=''):
         text = re.sub(r'\t', ' ', text)
         text = re.sub(r' ', r' ', text)    # unicode space (html not trim)
         text = re.sub(r'\n', '  \n', text) # two spaces newline
-        text = re.sub(r'(^<\!--.*-->)\n[\t ]*\n*', r'\1\n', text) # revert comments
+        text = re.sub(r'(^<\!--.*-->)\n[\t ]*\n*', r'\1\n', text) # -blank lines
         open(os.path.join(root, fname + '.md'), 'w', encoding='utf-8', newline='\n').write(text)
         os.remove(os.path.join(root, name))
         name = fname + '.md'
@@ -230,7 +230,7 @@ def main(path='.', outdir=''):
     murls[iroot] += [surl +'/'+ sdir +'.html?'+ tr(f[1])+'/'+tr(f[2])]
     if sdir == 'foto':
       murls[iroot] += [surl +'/'+ sdir +'/'+ f[1] +'/'+ f[2]+ '.jpg']
-  print( '\n', cwd, ': Updated:', len(mfiles), 'Added:', len(added), 'Skipped:', tuple(k+':'+str(v) for k,v in skipped.items()) )
+  print( '\nUpdated:', len(mfiles), 'Added:', len(added), 'Skipped:', tuple(k+':'+str(v) for k,v in skipped.items()) )
 
   mroots_s = sorted(mroots)
   msubj_s = sorted(msubj)

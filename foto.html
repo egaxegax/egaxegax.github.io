@@ -59,34 +59,29 @@
       updateMetaTag('description', p.title[2]+', '+ p.subj);
       updateMetaTag('keywords', p.title[2]+', '+ p.subj + ', подборки фотографий');
     }
-    document.getElementById(p.id).innerHTML = '';
-    if(p.title[2] == 'README'){
-      document.getElementById(p.id).innerHTML += '<div id="'+p.id+'_readme" class="msgtext readme"></div>';
-      addTitlesRelsHtml(p, 'foto.html', '<p>Список всех страниц</p>', p.id+'_readme');
-    } else {
-      document.getElementById(p.id).innerHTML = 
-    '<div class="msgtext tcenter" style="padding:0"><a target="_blank" href="'+p.fullurl+'">'+
-      '<img class="foto" src="'+p.url+'" title="'+p.title[2]+'" alt="">'+
-    '</a></div>'+
-    '<div id="ya_rtb_'+p.i+'" class="bmarg mw_1 mh_sm"></div>'+
-    '<div class="msgfooter tcenter mw_f nowrap scroll">'+
-      '<table width="99%" class="collapse"><tr>'+
-        '<td width="100px"><div id="vklike'+(p.i)+'"></div></td>'+
-        '<td align="center">'+
-          '<a class="nodecor light" href="foto.html?'+tr(p.subj)+'/'+tr(p.title[2])+'">'+
-            ((window.innerWidth<800 && p.title[2].length>32) ? p.title[2].slice(0,28)+'...' : p.title[2])+
-          '</a>'+
-        '</td>'+
-        '<td width="100px" align="right">'+
-          '<span class="tooltip gray" title="снято '+buildDate(p.title[3])+'" onclick="this.innerHTML=this.title"> '+addIClock()+' </span>'+
-        '</td>'+
-      '</tr></table>'+
-    '</div>';
+    document.getElementById(p.id).innerHTML = 
+  '<div class="msgtext tcenter" style="padding:0"><a target="_blank" href="'+p.fullurl+'">'+
+    '<img class="foto" src="'+p.url+'" title="'+p.title[2]+'" alt="">'+
+  '</a></div>'+
+  '<div id="ya_rtb_'+p.i+'" class="bmarg mw_1 mh_sm"></div>'+
+  '<div class="msgfooter tcenter mw_f nowrap scroll">'+
+    '<table width="99%" class="collapse"><tr>'+
+      '<td width="100px"><div id="vklike'+(p.i)+'"></div></td>'+
+      '<td align="center">'+
+        '<a class="nodecor light" href="foto.html?'+tr(p.subj)+'/'+tr(p.title[2])+'">'+
+          ((window.innerWidth<800 && p.title[2].length>32) ? p.title[2].slice(0,28)+'...' : p.title[2])+
+        '</a>'+
+      '</td>'+
+      '<td width="100px" align="right">'+
+        '<span class="tooltip gray" title="снято '+buildDate(p.title[3])+'" onclick="this.innerHTML=this.title"> '+addIClock()+' </span>'+
+      '</td>'+
+    '</tr></table>'+
+  '</div>';
       // if(window.VK) if(!VK.IsInit) VK.IsInit = VK.init({ apiId: 4748959, onlyWidgets: true });
       // if(window.VK) if(VK.Widgets) VK.Widgets.Like('vklike'+p.i, {type: 'mini', height: 22});
       if(window.addYaRTB_Block) addYaRTB_Block(p.id, YA_RTB['inimage'], 'inImg');
       // if(p.ci && window.addYaRTB_Widget) addYaRTB_Widget('ya_rtb_wid', 'widget', ['картинки, фотки', p.root, p.subj]);
-      addTitlesRelsHtml(p, 'foto.html', '', 'page_content');
+      addTitlesRelsHtml(p, 'foto.html', 'page_content');
     }
   }
 

@@ -140,15 +140,19 @@ function addFinder(){ return '<div class="nowrap"><a class="nodecor gray" href="
 //
 function addLoader(bl){ return (bl ? '<div>&emsp;<img class="rounded loader" alt="" src="static/img/loader.gif"></div>' : ''); }
 //
-// return share button svg icon
+// return edit button icon
+//
+function addIEdit(){ return '<span class="">&#128393;</span>'; }
+//
+// return share button icon
 //
 function addIShare(){ return '<span class="bigger">&#9735;</span>'; }
 //
-// return clock button svg icon
+// return clock button icon
 //
 function addIClock(){ return '<span>&#128349;</span>'; }
 //
-// return refresh button svg icon
+// return refresh button icon
 //
 function addIRefresh(){ return '<span class="bigger">&#8635;</span>'; }
 //
@@ -233,7 +237,7 @@ function addTitlesRels(pp, subjects, titles, date_filter){
 //
 // return html for rels links
 //
-function addTitlesRelsHtml(p, page_html, hdr_text, pid){
+function addTitlesRelsHtml(p, page_html, pid){
   (p.title[5]||[]).map(function(tit,i){
     if(window.addYaRTB_Block && !document.getElementById('ya_rtb_'+p.i)) {
       document.getElementById('page_content').innerHTML += 
@@ -243,7 +247,12 @@ function addTitlesRelsHtml(p, page_html, hdr_text, pid){
       });
     }
     document.getElementById(pid).innerHTML += 
-  (document.getElementById('rels_links') ? '' : ('<div id="rels_links" class="hspace inlbl">'+(hdr_text||'')+'</div>') )+
+      (document.getElementById('rels_links') ? '' : (
+    '<div id="rels_links" class="table inlbl">'+
+      '<div class="tcell hspaced tright small" style="height:24px">'+
+        '<a href="padd.php">Добавить</a>'+
+      '</div>'+
+    '</div>'))+
   '<div class="msgtext mw_f scroll smaller1">'+
     '<div class="inlbl"><em style="padding-left:12px">'+tit[0]+'</em> &nbsp; <a class="light" href="'+page_html+'?'+tr(tit[0])+'/'+tr(tit[1])+'">'+tit[1]+'</a></div>'+
   '</div>';
