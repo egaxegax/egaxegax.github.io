@@ -30,7 +30,7 @@
 <div id="root">
 <div id="page_header">
 <div class="table">
-<div class="tcell vmid"><h1>Добавить новый пост</h1></div>
+<div class="tcell vmid"><h1 id="pheader">Добавить новый пост</h1></div>
 </div>
 </div>
 <div id="page_content">
@@ -41,10 +41,9 @@
 <input type="hidden" id="checkbot" name="checkbot">
 <label for="roots" class="inlbl" style="width:100px;margin:0 0 10px 0">Тема: </label><select id="roots" name="roots"></select><br>
 <label for="subj" class="inlbl" style="width:100px;margin:0 0 10px 0">Подтема: </label><select id="subj" name="subj"></select><br>
-<label for="name" class="inlbl" style="width:100px;margin:0 0 10px 0">Имя: </label><input type="text" id="name" name="name" size=20 style="text-align:left; width:250px" placeholder="Имя" required><br>
-<textarea id="content" name="content" rows="16" style="width:100%" placeholder="Текст поста" required></textarea><br>
-<!-- Простая капча -->
-<?php
+<label for="name" class="inlbl" style="width:100px;margin:0 0 10px 0">Название: </label><input type="text" id="titl" name="titl" size=10 style="text-align:left; width:280px" placeholder="Название" required><br>
+<div id="textcont"></div>
+<?php // Простая капча
 $a = rand(1, 9);
 $b = rand(1, 9);
 $_SESSION['captcha'] = $a + $b;
@@ -68,7 +67,43 @@ $_SESSION['captcha'] = $a + $b;
 </div>
 </div>
 <script>
-  function doSubmit(frm){
+  function doForm(u) {
+    xhr({url: u.ch+'/index.js?'+(+new Date())}, function(s){
+      eval(s);
+      window.PAGE = {};
+      PAGE.posts = TITLES.filter(function(tit){ return (tit[2] != 'about'); });
+      for(var alb in ROOTS){ E('roots').innerHTML += '<option class="'+alb+'" value="'+ROOTS[alb][0]+'">'+ROOTS[alb][0]+' ['+(TITLES.filter(function(f){ return (f[4] == alb); })).length+']</option>'; }
+      for(var p in urlParams()){
+        var pp = p.split('/');
+        if(pp.length>1){ // ?subj/title
+          if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == decodeURI(pp[0])) && (tr(tit[2])==decodeURI(pp[1])); })).length){
+            if (u.addcomment) {
+              E('pheader').innerHTML = 'Написать комментарий';
+              E('textcont').innerHTML = 
+            '<input type="hidden" id="addcomment" name="addcomment" value="1">'+
+            '<label for="name" class="inlbl" style="width:100px;margin:0 0 10px 0">Имя: </label><input type="text" id="name" name="name" size=10 style="text-align:left; width:280px" placeholder="Никнейм" required><br>'+
+            '<textarea id="content" name="content" rows="5" style="width:100%" placeholder="Ваш текст комментария" required></textarea><br>';
+              E('content').value = '<!--'+((new Date()).toISOString().slice(0, 19).replace('T', ' '))+'-->\n';
+            } else {
+              fetchPart({url: u.ch+'/'+ROOTS[PAGE.posts[0][4]][0]+'/'+'README.md', offset: PAGE.posts[0][1][0]+7, length: PAGE.posts[0][1][1]-8}, function(r,p,st){
+                if(st == 200 || st == 206) { // skip err
+                  E('textcont').innerHTML = 
+                '<textarea id="content" name="content" rows="20" style="width:100%" placeholder="Текст поста" required></textarea><br>';
+                  E('content').value = r;
+                }
+              });
+            }
+            E('ch').value = (u.ch);
+            E('roots').value = ROOTS[PAGE.posts[0][4]][0];
+            E('roots').onchange();
+            E('subj').value = SUBJ[PAGE.posts[0][0]][0];
+            E('titl').value = PAGE.posts[0][2];
+          }
+        }
+      }
+    });
+  };
+  function doSubmit(frm) {
     E('status').innerHTML = 'Отправка формы...';
     var xhr = new XMLHttpRequest();
     xhr.onload = function(){ E('status').innerHTML = xhr.responseText; }
@@ -81,40 +116,17 @@ $_SESSION['captcha'] = $a + $b;
     }
     return false;
   }
-  (function doForm(ch){
-    xhr({url: ch+'/index.js?'+(+new Date())}, function(s){
-      eval(s);
-      window.PAGE = {};
-      PAGE.posts = TITLES.filter(function(tit){ return (tit[2] != 'about'); });
-      for(var p in urlParams()){
-        var pp = p.split('/');
-        if(pp.length>1){ // ?subj/title
-          if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == decodeURI(pp[0])) && (tr(tit[2])==decodeURI(pp[1])); })).length){
-            fetchPart({url: ch+'/'+ROOTS[PAGE.posts[0][4]][0]+'/'+'README.md', offset: PAGE.posts[0][1][0]+7, length: PAGE.posts[0][1][1]-8}, function(r,p,st){
-              if(st == 200 || st == 206) { // skip err
-                E('ch').value = ch;
-                E('roots').value = ROOTS[PAGE.posts[0][4]][0];
-                E('roots').onchange();
-                E('subj').value = SUBJ[PAGE.posts[0][0]][0];
-                E('name').value = PAGE.posts[0][2]+'.md';
-                E('content').value = r;
-              }
-            });
-          }
-        }
+  E('roots').onchange = function(){
+    E('subj').innerHTML = '';
+    SUBJ.map(function(subj,ii){
+      if (subj[3] == E('roots').options[E('roots').selectedIndex].className) {
+        E('subj').innerHTML += '<option value="'+subj[0]+'">'+subj[0]+' ['+(TITLES.filter(function(f){ return (f[0] == ii); })).length+']</option>'; }
       }
-      E('roots').onchange = function(){
-        E('subj').innerHTML = '';
-        SUBJ.map(function(subj,ii){
-          if (subj[3] == E('roots').options[E('roots').selectedIndex].className) {
-            E('subj').innerHTML += '<option value="'+subj[0]+'">'+subj[0]+' ['+(TITLES.filter(function(f){ return (f[0] == ii); })).length+']</option>'; }
-          }
-        );
-      };
-      for(var alb in ROOTS){ E('roots').innerHTML += '<option class="'+alb+'" value="'+ROOTS[alb][0]+'">'+ROOTS[alb][0]+' ['+(TITLES.filter(function(f){ return (f[4] == alb); })).length+']</option>'; }
-      E('roots').onchange();
-    });
-  })(urlParams()['ch']||'posts');
+    );
+  };
+
+  doForm(urlParams());
+
 </script>
 </body>
 </html>

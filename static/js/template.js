@@ -237,7 +237,7 @@ function addTitlesRels(pp, subjects, titles, date_filter){
 //
 // return html for rels links
 //
-function addTitlesRelsHtml(p, page_html, pid){
+function addTitlesRelsHtml(p, ch, page_html, pid){
   (p.title[5]||[]).map(function(tit,i){
     if(window.addYaRTB_Block && !document.getElementById('ya_rtb_'+p.i)) {
       document.getElementById('page_content').innerHTML += 
@@ -250,7 +250,7 @@ function addTitlesRelsHtml(p, page_html, pid){
       (document.getElementById('rels_links') ? '' : (
     '<div id="rels_links" class="table inlbl">'+
       '<div class="tcell hspaced tright small" style="height:24px">'+
-        '<a href="padd.php">Добавить</a>'+
+        '<a href="padd.php'+window.location.search+'&ch='+ch+'&addcomment=1">Комментарии</a>'+
       '</div>'+
     '</div>'))+
   '<div class="msgtext mw_f scroll smaller1">'+

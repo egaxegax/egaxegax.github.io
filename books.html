@@ -13,7 +13,7 @@
 <link rel="icon" href="static/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="static/css/main.css?261206">
 <link rel="stylesheet" href="static/css/books.css?261206">
-<script src="static/js/template.js?2601021"></script>
+<script src="static/js/template.js?261206"></script>
 <script src="static/js/metrics.js?261121"></script>
 <script src="static/js/3rdparty/showdown.min.js?v2.1"></script>
 </head>
@@ -79,13 +79,13 @@
     '</p>'+
   (!isNaN(ci) ? 
     '<p class="descr">'+(r.slice(0,r.split(' ').slice(0, window.innerWidth<800 ? 20 : 40).join(' ').length)+'... '+
-      ' <a class="rfloat hspaced gray smaller1" href="books.html?'+tr(p.subj)+'/'+tr(p.title[2])+'"> Читать ещё... </a>')+'</p>'
+      ' <a class="rfloat hspaced light smaller1" href="books.html?'+tr(p.subj)+'/'+tr(p.title[2])+'"> Читать ещё... </a>')+'</p>'
     : 
     '<p class="descr">'+r+
       '<div><a class="hspaced" href="//yandex.ru/search/?text='+p.subj+' '+p.title[2]+' скачать читать ">Скачать и читать...</a></div>'+
     '</p>')+
   '</div>';
-    addTitlesRelsHtml(p, 'books.html', 'page_content');
+    addTitlesRelsHtml(p, 'books', 'books.html', 'page_content');
     // if(isNaN(ci) && window.addYaRTB_Widget) addYaRTB_Widget('ya_rtb_wid', 'widget', ['книги', (GENRES[p.root]||p.root)]);
   }
   
