@@ -2,6 +2,7 @@
 session_start();
 
 if (!$_POST['roots'] || !$_POST['subj'] || !$_POST['name'] || !$_POST['content']) {
+  // print_r($_POST);
   exit('Заполните все поля');
 }
 

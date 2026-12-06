@@ -142,7 +142,7 @@ function addLoader(bl){ return (bl ? '<div>&emsp;<img class="rounded loader" alt
 //
 // return edit button icon
 //
-function addIEdit(){ return '<span class="">&#128393;</span>'; }
+function addIEdit(){ return '<span class="bigger">&#10002;</span>'; }
 //
 // return share button icon
 //
@@ -389,3 +389,5 @@ function xyz2sct(X,Y,Z){
   }
   return sct;
 }
+// shortcuts
+const E = document.getElementById.bind(document);
