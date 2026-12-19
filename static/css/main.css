@@ -8,8 +8,8 @@
 .table { display:table; border-collapse:collapse; width:100%; }
 .tcell { display:table-cell; height:64px; padding:3px 0px 3px 12px; }
 .trow { display:table-row; }
-.msgtext { min-height:1em; padding:5px 5px; }
-.msgfooter { padding:3px 1px 1px 0; text-align:right; font-size:small; }
+.msgtext { min-height:1em; margin:5px 0; }
+.msgfooter { padding:3px 0 1px 0; text-align:right; font-size:small; }
 .msgtext dt { padding:5px 0; }
 .hspace { padding:0 12px; }
 .hspaced { padding:0 4px; }
@@ -24,7 +24,7 @@
 .rpad { padding:0 0 0 5px; }
 .nowrap { white-space:nowrap; }
 .rounded { border-radius:50%; }
-.rounded2 { border-radius:2%; }
+.rounded3 { border-radius:3px; }
 .rounded5 { border-radius:5px; }
 .lfloat { float:left; text-align:left; }
 .rfloat { float:right; text-align:right; }
@@ -87,5 +87,5 @@ pre { overflow:auto; font-size:smaller; }
 .mw_2 { max-width:820px; }
 .mw_3 { max-width:260px; }
 .mw_b { max-width:800px; }
-@media (min-width:800px){ .mw_f,.posts { min-width:800px; max-width:830px; } }
-@media (max-width:800px){ .mw_f,.posts { max-width:calc(100vw - 20px); } }
+@media (min-width:800px){ .mw_f,.posts { min-width:830px; max-width:830px; } }
+@media (max-width:800px){ .mw_f,.posts { max-width:calc(100vw - 25px); } }

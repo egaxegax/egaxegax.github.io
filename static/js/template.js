@@ -5,7 +5,7 @@ function xhr(p, clfunc, id){
   var xhr = new XMLHttpRequest();
   xhr.onreadystatechange = function() { 
     if (xhr.readyState == 4) {
-      if (id) document.getElementById(id).innerHTML = xhr.responseText;
+      if (id) E(id).innerHTML = xhr.responseText;
       if (clfunc) clfunc(xhr.status == 404 ? 'Page Not Found' : xhr.responseText, p, xhr.status);
     }
   };
@@ -122,15 +122,13 @@ function chStyle(p){
   }
 })()
 //
+// add comment iframe 
+//
+function addCommentWindow(ch) { return '<iframe style="border:0" src="paddcomm.php'+window.location.search+'&ch='+ch+'" height="150px" width="100%"></iframe>'; }
+//
 // find action
 //
-function actionFind(){
-  if(!document.getElementById('tfind').value){
-    document.getElementById('tfind').setCustomValidity("Заполните пустое поле");
-  }else{
-    window.location = window.location.pathname + '?find='+ document.getElementById('tfind').value;
-  }
-}
+function actionFind(){ if(!E('tfind').value) E('tfind').setCustomValidity("Заполните пустое поле"); else window.location = window.location.pathname + '?find='+ E('tfind').value; }
 //
 // return html for find input
 //
@@ -142,7 +140,7 @@ function addLoader(bl){ return (bl ? '<div>&emsp;<img class="rounded loader" alt
 //
 // return edit button icon
 //
-function addIEdit(){ return '<span class="bigger">&#10002;</span>'; }
+function addIEdit(){ return '<span class="">&#10002;</span>'; }
 //
 // return share button icon
 //
@@ -221,40 +219,35 @@ function addNotFound(){
 function addTitlesRels(pp, subjects, titles, date_filter){
   var msgs = titles.filter(function(tit){ return (tr(subjects[tit[0]][0])==decodeURI(pp[0])); }); // filter by subj
   if(!msgs.length) return msgs;
+  var comm = msgs.filter(function(tit){ return (tr(tit[2]).indexOf(decodeURI(pp[1])) != -1)&&(tit[2].slice(-8) == '_comment'); }); // filter comments
   msgs = msgs.filter(function(tit){ return (tr(tit[2])==decodeURI(pp[1])); }); // filter by titl
   if(!msgs.length) return msgs;
-  var rels_subj = titles.filter(function(tit){ return (tit[0] == msgs[0][0] && tit[1]!=msgs[0][1]); }).sort(function(a,b){ return arraySort(a[3],b[3]); });
-  var rels_root = titles.filter(function(tit){ return (tit[4] == msgs[0][4] && tit[0]!=msgs[0][0]); }).sort(function(a,b){ return arraySort(a[3],b[3]); });
+  var rels_subj = titles.filter(function(tit){ return (tit[0] == msgs[0][0] && tit[1]!=msgs[0][1])&&(tit[2].slice(-8) != '_comment'); }).sort(function(a,b){ return arraySort(a[3],b[3]); }); //-comments
+  var rels_root = titles.filter(function(tit){ return (tit[4] == msgs[0][4] && tit[0]!=msgs[0][0])&&(tit[2].slice(-8) != '_comment'); }).sort(function(a,b){ return arraySort(a[3],b[3]); }); //-comments
   if(date_filter) rels_subj = rels_subj.filter(function(tit){ return (tit[3]<=msgs[0][3]); });
   if(date_filter) rels_root = rels_root.filter(function(tit){ return (tit[3]<=msgs[0][3]); });
-  var more_titles = [rels_subj[rels_subj.length-1], rels_subj[rels_subj.length-2], rels_subj[rels_subj.length-3], rels_subj[rels_subj.length-4], rels_root[rels_root.length-1], rels_root[rels_root.length-2], rels_root[rels_root.length-3]];
-  msgs = msgs.map(function(tit){ 
-    return tit.concat([more_titles.map(function(r){ return r ? [ subjects[r[0]][0], r[2], r[1] ] : [] }).filter(function(r){ return r.length>0; }) ]);
-  });
+  var more_titles = [rels_subj[rels_subj.length-1], rels_subj[rels_subj.length-2], rels_subj[rels_subj.length-3], rels_root[rels_root.length-1]];
+  msgs = msgs.map(function(tit){ return tit.concat([more_titles.map(function(r){ return r ? [ subjects[r[0]][0], r[2], r[1] ] : [] }).filter(function(r){ return r.length>0; }) ]); });
+  msgs = msgs.concat(comm); //+comments
   // console.log(msgs);
   return msgs;
 }
 //
-// return html for rels links
+// return html for rels links + comments
 //
 function addTitlesRelsHtml(p, ch, page_html, pid){
   (p.title[5]||[]).map(function(tit,i){
-    if(window.addYaRTB_Block && !document.getElementById('ya_rtb_'+p.i)) {
-      document.getElementById('page_content').innerHTML += 
-    '<div id="ya_rtb_'+p.i+ '" style="height:100px"></div>';
+    if(window.addYaRTB_Block && !E('ya_rtb_'+p.i)) {
+      E('page_content').innerHTML += 
+    '<div id="ya_rtb_'+p.i+'" style="height:100px"></div>';
       document.querySelectorAll("link[href^='static/css/"+p.url.split('/')[0]+"']").forEach(function(e){
         addYaRTB_Block('ya_rtb_'+p.i, YA_RTB[p.url.split('/')[0]], '', e.href.search(p.url.split('/')[0]+'.dark.css')>-1);
       });
     }
-    document.getElementById(pid).innerHTML += 
-      (document.getElementById('rels_links') ? '' : (
-    '<div id="rels_links" class="table inlbl">'+
-      '<div class="tcell hspaced tright small" style="height:24px">'+
-        '<a href="padd.php'+window.location.search+'&ch='+ch+'&addcomment=1">Комментарии</a>'+
-      '</div>'+
-    '</div>'))+
-  '<div class="msgtext mw_f scroll smaller1">'+
-    '<div class="inlbl"><em style="padding-left:12px">'+tit[0]+'</em> &nbsp; <a class="light" href="'+page_html+'?'+tr(tit[0])+'/'+tr(tit[1])+'">'+tit[1]+'</a></div>'+
+    E(pid).innerHTML += 
+  (E('rels_links') ? '' : '<p id="rels_links" class="inlbl hspace small"><i>Смотри также</i></p>')+
+  '<div class="wrap" style="background:transparent">'+
+    '<div class="inlbl posts smaller1"><em>'+tit[0]+'</em> &nbsp; <a class="light" href="'+page_html+'?'+tr(tit[0])+'/'+tr(tit[1])+'">'+tit[1]+'</a></div>'+
   '</div>';
   });
 }
@@ -268,14 +261,14 @@ function fetchRSSFromXML(rssUrl, contId) {
         const titl = item.getElementsByTagName('title')[0].textContent;
         const link = item.getElementsByTagName('link')[0].textContent;
         const pdate = item.getElementsByTagName('pubDate')[0]?.textContent.split(/\s\+\d+/)[0];
-        if(i==0) document.getElementById(contId).innerHTML = '<h2 class="hspace">Новое с '+rssUrl.split('/')[2]+' на '+(new Date(pdate)).toLocaleString()+'</h2>';
+        if(i==0) E(contId).innerHTML = '<h2 class="hspace">Новое с '+rssUrl.split('/')[2]+' на '+(new Date(pdate)).toLocaleString()+'</h2>';
         cont += `
             <div class="rssn">
               <div><span class="smaller gray hspace">${('0'+(new Date(pdate)).getHours()).slice(-2)}:${('0'+(new Date(pdate)).getMinutes()).slice(-2)}</span>
                 <a class="nodecor" href="${link}"> ${titl}</a>
               </div>
             </div>`;
-        if(i==items.length-1) document.getElementById(contId).innerHTML += cont;
+        if(i==items.length-1) E(contId).innerHTML += cont;
       });
   });
 }
@@ -283,15 +276,15 @@ function fetchRSSFromXML(rssUrl, contId) {
 // fix header to non-scroll
 //
 function fixHeader(rtb_offset, offsTop){
-  document.getElementById('header').style.position = 'fixed';
-  offsTop = document.getElementById('header').offsetHeight;
-  if(window.addYaRTB_Block && document.getElementById('ya_rtb_hd')){
-    document.getElementById('ya_rtb_hd').style.position = 'fixed';
-    document.getElementById('ya_rtb_hd').style.top = offsTop+'px';
-    document.getElementById('ya_rtb_hd').style.width = '100%';
+  E('header').style.position = 'fixed';
+  offsTop = E('header').offsetHeight;
+  if(window.addYaRTB_Block && E('ya_rtb_hd')){
+    E('ya_rtb_hd').style.position = 'fixed';
+    E('ya_rtb_hd').style.top = offsTop+'px';
+    E('ya_rtb_hd').style.width = '100%';
     rtb_offset = rtb_offset||160;
   }
-  document.getElementById('page_header').style.paddingTop = String(
+  E('page_header').style.paddingTop = String(
     offsTop+ (rtb_offset||0)) + 'px';
 }
 //
@@ -306,19 +299,13 @@ function buildSubPath(roots, subjects, subjkey){
 // build date from 'ymdhms' to 'd.m.y h:m'
 //
 function buildDate(d, fmt){
-  if((d = String(d)).length>=12){
-    if (fmt) {
-      var ds = (new Intl.RelativeTimeFormat('ru', { numeric: 'auto' })).format(Math.round(((new Date(String(Number(d[2]+d[3]) + '/' + d[4]+d[5] + '/' + d[0]+d[1] + ' ' + d[6]+d[7] + ':' + d[8]+d[9] + ':' + d[10]+d[11]))) - (new Date())) / (1000 * 60 * 60 * 24)), 'day');
-      if (parseInt(ds)){
-        if (parseInt(ds) < 91) return 'недавно';
-        else if (parseInt(ds) < 365) return 'давно';
-        else return 'очень давно';
-      }
-      return ds;
-    }
-    else return d[4]+d[5]+'.'+d[2]+d[3]+'.'+d[0]+d[1]+'&nbsp;'+d[6]+d[7]+':'+d[8]+d[9];
-  }
-  return d;
+  if ((d=String(d)).length<12) return d;
+  if (!fmt) return d[4]+d[5]+'.'+d[2]+d[3]+'.'+(2000+Number(d[0]+d[1]))+'&nbsp;'+d[6]+d[7]+':'+d[8]+d[9];
+  var ds = (new Intl.RelativeTimeFormat('ru', {numeric: 'auto'})).format(Math.round(((new Date(String(Number(d[2]+d[3])+'/'+d[4]+d[5]+'/'+d[0]+d[1]+' '+d[6]+d[7]+':'+d[8]+d[9]+':'+d[10]+d[11]))) - (new Date())) / (1000*60*60*24)), 'day');
+  if (parseInt(ds.replace(/\s/g, '')) < 91) return 'недавно';
+  else if (parseInt(ds.replace(/\s/g, '')) < 365) return 'давно';
+  else if (parseInt(ds.replace(/\s/g, ''))) return 'очень давно';
+  else return ds;
 }
 //
 // update meta tags
