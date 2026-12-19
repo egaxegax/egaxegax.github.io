@@ -58,7 +58,7 @@ def addmdtoreadme(mdpath, ftime='', islastfile=0):
     if os.path.exists(readme): mdcache[rskey] = open(readme, encoding='utf-8', newline='\n').read()
     else:                      mdcache[rskey] = ''
   if '<!--n:'+ os.path.basename(os.path.dirname(mdpath)) +'/'+ name +':' in mdcache[rskey]:
-    print('.', end='')
+    # print('.', end='')
     os.remove(mdpath)
     addskipped('Duplicate')
     skip = 1
@@ -230,7 +230,7 @@ def main(path='.', outdir=''):
     murls[iroot] += [surl +'/'+ sdir +'.html?'+ tr(f[1])+'/'+tr(f[2])]
     if sdir == 'foto':
       murls[iroot] += [surl +'/'+ sdir +'/'+ f[1] +'/'+ f[2]+ '.jpg']
-  print( '\nUpdated:', len(mfiles), 'Added:', len(added), 'Skipped:', tuple(k+':'+str(v) for k,v in skipped.items()) )
+  print( 'Total:', len(mfiles), 'Added:', len(added), 'Duplicate:', skipped.get('Duplicate',0) , 'Skipped:', sum([v for v in skipped.values()]), (tuple(k+':'+str(v) for k,v in skipped.items())) )
 
   mroots_s = sorted(mroots)
   msubj_s = sorted(msubj)

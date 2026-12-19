@@ -116,7 +116,7 @@
     PAGE.per = 20;                  // blocks 1 page
     PAGE.num = urlParams().page||0; // start num page 
     PAGE.header = 'Найдено <b><i>'+SUBJ.length+'</i></b> авторов и <b><i>'+TITLES.length+'</i></b> книг в разных&emsp;'+
-  '<a class="nodecor" href="bgenres.html"><i>Жанрах</i></a></h1>';
+  '<a class="nodecor smaller1" href="bgenres.html"><i>Жанрах</i></a></h1>';
     PAGE.wrts = SUBJ.slice();
     if(urlParams().page){ // ?page
       document.title += ' - ' + urlParams().page;

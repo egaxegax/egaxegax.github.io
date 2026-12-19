@@ -17,9 +17,8 @@
 <script src="static/js/template.js?261206"></script>
 <script src="static/js/metrics.js?261121"></script>
 </head>
-<body onload="document.querySelector('.active').scrollIntoView()">
 <div id="header" class="scroll nowrap tcenter smaller">
-<a title="Заметки и посты" href="index.html" class="active"><em>ЗАМЕТКИ</em></a>
+<a title="Заметки и посты" href="index.html"><em>ЗАМЕТКИ</em></a>
 <a title="Книги для чтения" href="books.html"><em>КНИГИ</em></a>
 <a title="Аккорды, песни, стихи" href="songs.html"><em>АККОРДЫ</em></a>
 <a title="Фотки и картинки" href="foto.html"><em>ФОТКИ</em></a>
@@ -39,9 +38,9 @@
 <form id="form" action="post.php" method="post" class="mw_f" enctype="multipart/form-data" onsubmit="return doSubmit(this);">
 <input type="hidden" id="ch" name="ch">
 <input type="hidden" id="checkbot" name="checkbot">
-<label for="roots" class="inlbl" style="width:100px;margin:0 0 10px 0">Тема: </label><select id="roots" name="roots"></select><br>
-<label for="subj" class="inlbl" style="width:100px;margin:0 0 10px 0">Подтема: </label><select id="subj" name="subj"></select><br>
-<label for="name" class="inlbl" style="width:100px;margin:0 0 10px 0">Название: </label><input type="text" id="titl" name="titl" size=10 style="text-align:left; width:280px" placeholder="Название" required><br>
+<label for="roots" class="inlbl" style="width:100px;margin:0 0 10px 0">Тема: </label><select id="roots" name="roots" style="width:50%"></select><br>
+<label for="subj" class="inlbl" style="width:100px;margin:0 0 10px 0">Подтема: </label><select id="subj" name="subj" style="width:50%"></select><br>
+<label for="name" class="inlbl" style="width:100px;margin:0 0 10px 0">Название: </label><input type="text" id="titl" name="titl" size=10 style="text-align:left; width:50%" placeholder="Название" required><br>
 <div id="textcont"></div>
 <?php // Простая капча
 $a = rand(1, 9);
@@ -77,22 +76,13 @@ $_SESSION['captcha'] = $a + $b;
         var pp = p.split('/');
         if(pp.length>1){ // ?subj/title
           if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == decodeURI(pp[0])) && (tr(tit[2])==decodeURI(pp[1])); })).length){
-            if (u.addcomment) {
-              E('pheader').innerHTML = 'Написать комментарий';
-              E('textcont').innerHTML = 
-            '<input type="hidden" id="addcomment" name="addcomment" value="1">'+
-            '<label for="name" class="inlbl" style="width:100px;margin:0 0 10px 0">Имя: </label><input type="text" id="name" name="name" size=10 style="text-align:left; width:280px" placeholder="Никнейм" required><br>'+
-            '<textarea id="content" name="content" rows="5" style="width:100%" placeholder="Ваш текст комментария" required></textarea><br>';
-              E('content').value = '<!--'+((new Date()).toISOString().slice(0, 19).replace('T', ' '))+'-->\n';
-            } else {
-              fetchPart({url: u.ch+'/'+ROOTS[PAGE.posts[0][4]][0]+'/'+'README.md', offset: PAGE.posts[0][1][0]+7, length: PAGE.posts[0][1][1]-8}, function(r,p,st){
-                if(st == 200 || st == 206) { // skip err
-                  E('textcont').innerHTML = 
-                '<textarea id="content" name="content" rows="20" style="width:100%" placeholder="Текст поста" required></textarea><br>';
-                  E('content').value = r;
-                }
-              });
-            }
+            fetchPart({url: u.ch+'/'+ROOTS[PAGE.posts[0][4]][0]+'/'+'README.md', offset: PAGE.posts[0][1][0]+7, length: PAGE.posts[0][1][1]-8}, function(r,p,st){
+              if(st == 200 || st == 206) { // skip err
+                E('textcont').innerHTML = 
+              '<textarea id="content" name="content" rows="20" style="width:100%" placeholder="Текст поста" required></textarea><br>';
+                E('content').value = r;
+              }
+            });
             E('ch').value = (u.ch);
             E('roots').value = ROOTS[PAGE.posts[0][4]][0];
             E('roots').onchange();

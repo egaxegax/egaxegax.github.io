@@ -167,7 +167,7 @@
     PAGE.view = 'last';
     PAGE.per = 3;
     PAGE.num = urlParams().page||0;
-    PAGE.header = '<div class="tcell vmid"><h1>Описаний <b><i>'+TITLES.length+'</i></b> по разным&emsp;<a class="nodecor" href="bwrts.html"><i>Авторам</i></a>&nbsp; <a class="nodecor" href="bgenres.html"><i>Жанрам</i></a></h1></div>';
+    PAGE.header = '<div class="tcell vmid"><h1>Описаний <b><i>'+TITLES.length+'</i></b> по разным&emsp;<a class="nodecor smaller1" href="bwrts.html"><i>Авторам</i></a>&nbsp; <a class="nodecor smaller1" href="bgenres.html"><i>Жанрам</i></a></h1></div>';
     PAGE.books = TITLES.filter(function(tit){ return (tit[2] != 'about'); });
     PAGE.doctitle = 'Подборка описаний книг самых разных жанров - ' + document.title;
     for(var p in urlParams()){
@@ -178,7 +178,7 @@
         if((PAGE.books = PAGE.books.filter(function(tit){ return SUBJ[tit[0]][0].search(eval("/"+decodeURI(urlParams().find)+"/i"))>-1 || tit[2].search(eval("/"+decodeURI(urlParams().find)+"/i"))>-1; })).length){
           // PAGE.books = PAGE.books.sort(function(a,b){ return arraySort(a[2],b[2]); });
           PAGE.view = 'last';
-          PAGE.header = '<div class="tcell vmid">Поиск: <i>'+decodeURI(urlParams().find)+'</i> &emsp; <i class="light">('+PAGE.books.length+')</i>&emsp;<a class="nodecor" href="bwrts.html"><i>Авторы</i></a>&nbsp; <a class="nodecor" href="bgenres.html"><i>Жанры</i></a></h1></div>';
+          PAGE.header = '<div class="tcell vmid">Поиск: <i>'+decodeURI(urlParams().find)+'</i> &emsp; <i class="light">('+PAGE.books.length+')</i>&emsp;<a class="nodecor smaller1" href="bwrts.html"><i>Авторы</i></a>&nbsp; <a class="nodecor smaller1" href="bgenres.html"><i>Жанры</i></a></h1></div>';
           PAGE.doctitle = PAGE.books[0][2] + ', ' + SUBJ[PAGE.books[0][0]][0] + ', поиск - ' + document.title;
           PAGE.per = 10;
         }
@@ -186,7 +186,7 @@
         // skip ya.ru search
       }else if(pp.length>1){ // ?wrt/book
         if((PAGE.books = addTitlesRels(pp, SUBJ, PAGE.books)).length){
-          PAGE.header = '<div class="tcell vmid"><a class="nodecor large" href="books.html?'+tr(SUBJ[PAGE.books[0][0]][0])+'">'+SUBJ[PAGE.books[0][0]][0]+'</a><h1><a class="nodecor dark large">'+PAGE.books[0][2]+'</a>&emsp;<a class="nodecor" href="bwrts.html"><i>Авторы</i></a>&nbsp; <a class="nodecor" href="bgenres.html"><i>Жанры</i></a></h1></div>';
+          PAGE.header = '<div class="tcell vmid"><a class="nodecor large" href="books.html?'+tr(SUBJ[PAGE.books[0][0]][0])+'">'+SUBJ[PAGE.books[0][0]][0]+'</a><h1><a class="nodecor dark large">'+PAGE.books[0][2]+'</a>&emsp;<a class="nodecor smaller1" href="bwrts.html"><i>Авторы</i></a>&nbsp; <a class="nodecor smaller1" href="bgenres.html"><i>Жанры</i></a></h1></div>';
           PAGE.doctitle = PAGE.books[0][2] + ', ' + SUBJ[PAGE.books[0][0]][0] + ' - ' + document.title;
           PAGE.view = 'book';
         }
@@ -196,7 +196,7 @@
           gnr = PAGE.books.filter(function(tit){ return (tr(ROOTS[tit[4]][0]) == pp[0]); }),// filter by genres
           wrt = PAGE.books.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == pp[0]); })  // filter by writer
         )).length){ 
-          PAGE.header = '<div class="tcell vmid"><h1><a class="nodecor large dark" href="'+(wrt.length ? 'books.html?'+tr(SUBJ[PAGE.books[0][0]][0]) : '') + '">'+(wrt.length ? SUBJ[PAGE.books[0][0]][0] : GENRES[ROOTS[PAGE.books[0][4]][0]]||ROOTS[PAGE.books[0][4]][0])+'</a> &nbsp; <i class="hspaced light">('+PAGE.books.length+')</i>&emsp;<a class="nodecor" href="bwrts.html"><i>Авторы</i></a>&nbsp; <a class="nodecor" href="bgenres.html"><i>Жанры</i></a></h1></div>';
+          PAGE.header = '<div class="tcell vmid"><h1><a class="nodecor large dark" href="'+(wrt.length ? 'books.html?'+tr(SUBJ[PAGE.books[0][0]][0]) : '') + '">'+(wrt.length ? SUBJ[PAGE.books[0][0]][0] : GENRES[ROOTS[PAGE.books[0][4]][0]]||ROOTS[PAGE.books[0][4]][0])+'</a> &nbsp; <i class="hspaced light">('+PAGE.books.length+')</i>&emsp;<a class="nodecor smaller1" href="bwrts.html"><i>Авторы</i></a>&nbsp; <a class="nodecor smaller1" href="bgenres.html"><i>Жанры</i></a></h1></div>';
           // PAGE.books = PAGE.books.sort(function(a,b){ return arraySort(a[2],b[2]); });
           PAGE.view = 'list';
           if(gnr.length>0){

@@ -92,7 +92,7 @@
     PAGE.num = urlParams().page||0; // start num page 
     PAGE.gnrs = ROOTS;
     PAGE.header = 
-  'Найдено <b><i>'+PAGE.gnrs.length+'</b></i> книжных жанров разных&emsp;<a class="nodecor" href="bwrts.html"><i>Авторов</i></a>';
+  'Найдено <b><i>'+PAGE.gnrs.length+'</b></i> книжных жанров разных&emsp;<a class="nodecor smaller1" href="bwrts.html"><i>Авторов</i></a>';
     for(var p in urlParams()){
       var pp = p.split('/');
       if(p == 'page' && urlParams().page){ // ?page

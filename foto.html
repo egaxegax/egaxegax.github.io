@@ -73,7 +73,7 @@
           ((window.innerWidth<800 && p.title[2].length>32) ? p.title[2].slice(0,28)+'...' : p.title[2])+
         '</a>'+
       '</td>'+
-      '<td width="100px" align="right"><span class="decor hspacer tooltip gray" title="Добавлено '+buildDate(p.title[3])+'" onclick="this.innerHTML=this.title"> '+buildDate(p.title[3],1)+' </span></td>'+
+      '<td width="100px" align="right"><span class="decor tooltip gray" title="Добавлено '+buildDate(p.title[3])+'" onclick="this.innerHTML=this.title"> '+buildDate(p.title[3],1)+' </span></td>'+
     '</tr></table>'+
   '</div>';
     // if(window.VK) if(!VK.IsInit) VK.IsInit = VK.init({ apiId: 4748959, onlyWidgets: true });
@@ -156,7 +156,7 @@
         PAGE.doctitle += ' - ' + urlParams().page; // skip paginate
       }else if(p == 'list' && urlParams().list){ // ?list
         if((PAGE.fotos = PAGE.fotos.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == decodeURI(urlParams().list)); })).length){
-          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.fotos[0][0]) + '<i class="hspace light">('+ PAGE.fotos.length +')</i><a class="nodecor" href="foto.html?list='+tr(SUBJ[PAGE.fotos[0][0]][0])+'"><i>Все</i></a></h1>';
+          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.fotos[0][0]) + '<i class="hspace light">('+ PAGE.fotos.length +')</i><a class="nodecor smaller1" href="foto.html?list='+tr(SUBJ[PAGE.fotos[0][0]][0])+'"><i>Все</i></a></h1>';
           PAGE.about = TITLES.filter(function(tit){ return (tit[0] == PAGE.fotos[0][0]) && (tit[4] == PAGE.fotos[0][4]) && (tit[2] == 'about'); });
           PAGE.fotos = PAGE.about.concat(PAGE.fotos); // +about page
           PAGE.doctitle = SUBJ[PAGE.fotos[0][0]][0] + ' - '+ document.title;
@@ -167,13 +167,13 @@
         // skip ya.ru search
       }else if(pp.length>1){ // ?alb/foto
         if((PAGE.fotos = addTitlesRels(pp, SUBJ, PAGE.fotos)).length){
-          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.fotos[0][0]) +'&emsp;<a class="nodecor" href="foto.html?list='+tr(SUBJ[PAGE.fotos[0][0]][0])+'"><i>Все</i></a></h1>';
+          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.fotos[0][0]) +'&emsp;<a class="nodecor smaller1" href="foto.html?list='+tr(SUBJ[PAGE.fotos[0][0]][0])+'"><i>Все</i></a></h1>';
           PAGE.doctitle = PAGE.fotos[0][2] + ' / '+ SUBJ[PAGE.fotos[0][0]][0] +' - '+ document.title;
           SUBJ.map(function(s, i, items){ if (tr(items[i][0]) == tr(decodeURI(pp[0]))) PAGE.album = i; });
         }
       }else if(pp.length>0){ // ?alb
         if((PAGE.fotos = PAGE.fotos.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == tr(decodeURI(pp[0]))); })).length){
-          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.fotos[0][0]) + '<i class="hspace light">('+ PAGE.fotos.length +')</i><a class="nodecor" href="foto.html?list='+tr(SUBJ[PAGE.fotos[0][0]][0])+'"><i>Все</i></a></h1>';
+          PAGE.header = '<h1>'+buildSubPath(ROOTS, SUBJ, PAGE.fotos[0][0]) + '<i class="hspace light">('+ PAGE.fotos.length +')</i><a class="nodecor smaller1" href="foto.html?list='+tr(SUBJ[PAGE.fotos[0][0]][0])+'"><i>Все</i></a></h1>';
           PAGE.doctitle = SUBJ[PAGE.fotos[0][0]][0] + ' - '+ document.title;
           SUBJ.map(function(s, i, items){ if (tr(items[i][0]) == tr(decodeURI(pp[0]))) PAGE.album = i; });
         }
