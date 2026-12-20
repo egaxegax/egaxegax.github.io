@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-foreach (['roots', 'subj', 'titl', 'content'] as $f) {
+foreach (['ch', 'roots', 'subj', 'titl', 'content'] as $f) {
   if (!isset($_POST[$f]) || !trim($_POST[$f])) exit('Заполните поле ' . $f);
 }
 
@@ -13,7 +13,7 @@ unset($_SESSION['captcha']);
 $uploadDir = __DIR__ . '/' . $_POST['ch'] . '/' . $_POST['roots'] . '/' . $_POST['subj'] . '/';
 is_dir($uploadDir) || mkdir($uploadDir, 0777, true);
 
-$ext = $_POST['addcomment'] ? ('_' . $_POST['name'] . '_comment.md') : ('.md');
+$ext = isset($_POST['addcomment']) ? ('_' . $_POST['name'] . '_comment.md') : ('.md');
 
 if (file_put_contents($fn=($uploadDir . $_POST['titl'] . $ext), $_POST['content'])) {
   chmod($fn, 0666);

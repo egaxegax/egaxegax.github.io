@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="static/css/main.css?261215">
 <link rel="stylesheet" href="static/css/markdown.css">
 <link rel="stylesheet" href="static/css/posts.css?261130">
-<script src="static/js/template.js?261218"></script>
+<script src="static/js/template.js?261220"></script>
 <script src="static/js/metrics.js?261203"></script>
 <script src="static/js/3rdparty/showdown.min.js?v2.1"></script>
 </head>
@@ -61,7 +61,7 @@
         html = converter.makeHtml(r);
     document.getElementById(p.id).innerHTML += 
   '<div class="inlbl posts scroll smaller">'+
-    '<div class="small gray"><i><b><a class="nodecor light" href="index.html?'+tr(p.subj)+'/'+tr(p.title[2].split('_')[0])+'">'+p.title[2].split('_').slice(-2)[0]+'</a></b> написал </i><span class="decor" title="'+buildDate(p.title[3])+'" onclick="this.innerHTML=this.title">'+buildDate(p.title[3],1)+'</span></div>'+html+
+    '<div class="small gray"><i><b><a class="nodecor light" href="index.html?'+tr(p.subj)+'/'+tr(p.title[2].split('_').slice(0,-2).join('_'))+'">'+p.title[2].split('_').slice(-2)[0]+'</a></b> написал </i><span class="decor" title="'+buildDate(p.title[3])+'" onclick="this.innerHTML=this.title">'+buildDate(p.title[3],1)+'</span></div>'+html+
   '</div>';
     return 'wrap comment';
   }
@@ -136,7 +136,7 @@
     document.getElementById('page_content').innerHTML += 
   (document.getElementById('ptext') ? '' : '<div id="ptext"></div>');
     document.getElementById('page_content').innerHTML += 
-  (document.getElementById('pcomm') ? '' : (page.view == 'post' ? '<p id="pcomm" class="small"><i><a class="hspace decor gray tooltip" onclick="E(\'pcommform\').innerHTML=addCommentWindow(\'posts\')">Добавить коммент</a></i><i><a class="hspace gray tooltip" href=padd.php'+window.location.search+'&ch=posts>Добавить пост</a></i></p><p id="pcommform" class="small"></p>' : ''));
+  (document.getElementById('pcomm') ? '' : '<p id="pcomm" class="small"><i><a class="hspace decor gray tooltip" onclick="E(\'pcommform\').innerHTML=addCommentWindow(\'posts\')">Добавить коммент</a></i><i><a class="hspace gray tooltip" href="padd.php?'+urlBuild({ch:'posts'})+'">Добавить пост</a></i></p><p id="pcommform" class="small"></p>');
     for(var i=0; i<page.titles.length; i++){
       var subj = subjects[page.titles[i][0]][0],
           root = roots[page.titles[i][4]][0],
@@ -160,18 +160,19 @@
     return page.titles.length == 0;
   }
 
-  function addSubjContent(roots, subj, indexpage){
+  function addSubjContent(roots, subj, titles, indexpage){
     if(window.innerWidth < 1150) return;
-    var subdir = '', tmpl = '';
-    subj.slice().sort( function(a,b){ return arraySort(a[2], b[2], 1, 1); } ).forEach(function(e){
+    var subdir = '', tmpl = '',
+        subj_comm = subj.map( function(e,ii){ return e.concat([ii]); } );
+    subj_comm.sort( function(a,b){ return arraySort(a[2], b[2], 1, 1); } ).forEach(function(e){
       if (roots[e[3]][0] != '.'){
         subdir = '<div class="smaller"><em>'+roots[e[3]][0]+'</em></div>';
       }
       tmpl += '<table width="100%"><tr>'+
     '<td width="80%" class="hspaced" style="padding:3px 0">'+
-      '<a class="nodecor dark" href="'+indexpage+'?'+tr(e[0])+'">'+subdir+e[0]+'</a>'+
+      '<a class="nodecor dark" href="index.html?'+tr(e[0])+'">'+subdir+e[0]+'</a>'+
     '</td>'+
-    '<td width="20%" align="right"><b><i class="smaller">'+e[1]+'</i></b>'+
+    '<td width="20%" align="right"><i class="smaller"><b>'+e[1]+'</b> ('+(titles.filter(function(tit){ return (e[4] == tit[0])&&(tit[2].slice(-8) == '_comment'); }).length)+') </i>'+
       '<div class="decor nowrap tooltip pink small" title="обновлено '+buildDate(e[2])+'"><i>'+buildDate(e[2],1)+'</i></div>'+
     '</td>'+
     '</tr></table>';
@@ -242,7 +243,7 @@
     document.getElementById('page_header').innerHTML = '<div class="table"><div class="tcell vmid">'+PAGE.header+'</div><div class="tcell tright nopad vmid" style="width:100px">'+addFinder("posts")+'</div></div>';
     document.getElementById('page_content').innerHTML = '';
     addPageContent(ROOTS, SUBJ, PAGE, 1);
-    addSubjContent(ROOTS, SUBJ,'index.html');
+    addSubjContent(ROOTS, SUBJ, TITLES);
     document.addEventListener('scroll', function(){ // infinite scroll
       if(!PAGE.lock && (window.pageYOffset + window.innerHeight) > document.getElementById('root').offsetHeight*0.95){
         addPageContent(ROOTS, SUBJ, PAGE);

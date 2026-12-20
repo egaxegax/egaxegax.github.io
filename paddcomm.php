@@ -13,6 +13,7 @@
 <title>Заметки - Добавить пост / Сайт egax</title>
 <link rel="icon" href="static/img/icon.svg" type="image/svg+xml">
 <script src="static/js/template.js?261206"></script>
+<style>.rounded { border-radius:50%; }</style>
 </head>
 <body>
 <div id="root">
@@ -29,6 +30,7 @@ $_SESSION['captcha'] = $a + $b;
     xhr({url: u.ch+'/index.js?'+(+new Date())}, function(s){
       eval(s);
       window.PAGE = {};
+      E('page_content').innerHTML = '';
       for(var p in urlParams()){
         var pp = p.split('/');
         if(pp.length>1){ // ?subj/title
@@ -75,6 +77,7 @@ $_SESSION['captcha'] = $a + $b;
     return false;
   }
 
+  E('page_content').innerHTML = '<div>'+addLoader(1)+'</div>';
   doForm(urlParams());
 
 </script>

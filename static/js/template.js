@@ -124,7 +124,7 @@ function chStyle(p){
 //
 // add comment iframe 
 //
-function addCommentWindow(ch) { return '<iframe style="border:0" src="paddcomm.php'+window.location.search+'&ch='+ch+'" height="150px" width="100%"></iframe>'; }
+function addCommentWindow(ch) { return '<iframe style="border:0" src="paddcomm.php?'+urlBuild({ch:ch})+'" height="150px" width="100%"></iframe>'; }
 //
 // find action
 //

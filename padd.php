@@ -41,7 +41,7 @@
 <label for="roots" class="inlbl" style="width:100px;margin:0 0 10px 0">Тема: </label><select id="roots" name="roots" style="width:50%"></select><br>
 <label for="subj" class="inlbl" style="width:100px;margin:0 0 10px 0">Подтема: </label><select id="subj" name="subj" style="width:50%"></select><br>
 <label for="name" class="inlbl" style="width:100px;margin:0 0 10px 0">Название: </label><input type="text" id="titl" name="titl" size=10 style="text-align:left; width:50%" placeholder="Название" required><br>
-<div id="textcont"></div>
+<textarea id="content" name="content" rows="16" style="width:90%" placeholder="Текст поста" required></textarea>
 <?php // Простая капча
 $a = rand(1, 9);
 $b = rand(1, 9);
@@ -49,8 +49,8 @@ $_SESSION['captcha'] = $a + $b;
 ?>
 <div class="inlbl table">
 <label class="inlbl" style="width:100px;margin:10px 0 10px 0">Число <?= $a ?>+<?= $b ?>=</label><input type="number" name="captcha">&nbsp;
-<button type="submit">Добавить</button>
-<span class="tcell tright"><button onclick="window.location.reload()">Обновить</button></span>
+<button id="bsubmit" type="submit">Добавить</button> &nbsp; 
+<button onclick="window.location.reload()">Обновить</button>
 </div>
 </form>
 </div>
@@ -72,22 +72,25 @@ $_SESSION['captcha'] = $a + $b;
       window.PAGE = {};
       PAGE.posts = TITLES.filter(function(tit){ return (tit[2] != 'about'); });
       for(var alb in ROOTS){ E('roots').innerHTML += '<option class="'+alb+'" value="'+ROOTS[alb][0]+'">'+ROOTS[alb][0]+' ['+(TITLES.filter(function(f){ return (f[4] == alb); })).length+']</option>'; }
+      E('roots').onchange();
+      E('ch').value = (u.ch);
       for(var p in urlParams()){
         var pp = p.split('/');
-        if(pp.length>1){ // ?subj/title
-          if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == decodeURI(pp[0])) && (tr(tit[2])==decodeURI(pp[1])); })).length){
-            fetchPart({url: u.ch+'/'+ROOTS[PAGE.posts[0][4]][0]+'/'+'README.md', offset: PAGE.posts[0][1][0]+7, length: PAGE.posts[0][1][1]-8}, function(r,p,st){
-              if(st == 200 || st == 206) { // skip err
-                E('textcont').innerHTML = 
-              '<textarea id="content" name="content" rows="20" style="width:100%" placeholder="Текст поста" required></textarea><br>';
-                E('content').value = r;
-              }
-            });
-            E('ch').value = (u.ch);
+        if(pp.length>0) { // ?subj
+          if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(SUBJ[tit[0]][0]) == pp[0]); })).length){
             E('roots').value = ROOTS[PAGE.posts[0][4]][0];
             E('roots').onchange();
             E('subj').value = SUBJ[PAGE.posts[0][0]][0];
+          }
+        }
+        if(pp.length>1) { // ?subj/titl
+          if((PAGE.posts = PAGE.posts.filter(function(tit){ return (tr(tit[2])==decodeURI(pp[1])); })).length){
             E('titl').value = PAGE.posts[0][2];
+            fetchPart({url: u.ch+'/'+ROOTS[PAGE.posts[0][4]][0]+'/'+'README.md', offset: PAGE.posts[0][1][0]+7, length: PAGE.posts[0][1][1]-8}, function(r,p,st){
+              if(st == 200 || st == 206) { // skip err
+                E('content').value = r;
+              }
+            });
           }
         }
       }
@@ -95,6 +98,7 @@ $_SESSION['captcha'] = $a + $b;
   };
   function doSubmit(frm) {
     E('status').innerHTML = 'Отправка формы...';
+    E('bsubmit').disabled = true;
     var xhr = new XMLHttpRequest();
     xhr.onload = function(){ E('status').innerHTML = xhr.responseText; }
     xhr.open(frm.method, frm.getAttribute("action"));
